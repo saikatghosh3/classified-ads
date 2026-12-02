@@ -1,0 +1,158 @@
+// Prisma schema for the classifiedAds MySQL database.
+// The public site and the admin panel both read/write this database.
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "mysql"
+  url      = env("DATABASE_URL")
+}
+
+// ---------------------------------------------------------------------------
+// Registered site users
+// ---------------------------------------------------------------------------
+model User {
+  id           Int      @id @default(autoincrement())
+  name         String   @db.VarChar(120)
+  email        String   @unique @db.VarChar(190)
+  passwordHash String   @db.VarChar(255)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  @@map("user")
+}
+
+// ---------------------------------------------------------------------------
+// Catalogue structure (categories + subcategories)
+// ---------------------------------------------------------------------------
+model Category {
+  id            Int           @id @default(autoincrement())
+  name          String        @db.VarChar(120)
+  slug          String        @unique @db.VarChar(120)
+  icon          String        @default("car") @db.VarChar(40)
+  color         String        @default("green") @db.VarChar(40)
+  orderIndex    Int           @default(0)
+  createdAt     DateTime      @default(now())
+  subcategories Subcategory[]
+
+  @@map("category")
+}
+
+model Subcategory {
+  id         Int      @id @default(autoincrement())
+  name       String   @db.VarChar(120)
+  slug       String   @db.VarChar(120)
+  orderIndex Int      @default(0)
+  categoryId Int
+  category   Category @relation(fields: [categoryId], references: [id], onDelete: Cascade)
+
+  @@unique([categoryId, slug])
+  @@index([categoryId, orderIndex])
+  @@map("subcategory")
+}
+
+// ---------------------------------------------------------------------------
+// Locations
+// ---------------------------------------------------------------------------
+model Location {
+  id           Int               @id @default(autoincrement())
+  name         String            @db.VarChar(160)
+  slug         String            @unique @db.VarChar(160)
+  groupName    String            @default("Popular US Cities") @db.VarChar(60)
+  groupOrder   Int               @default(0)
+  orderIndex   Int               @default(0)
+  createdAt    DateTime          @default(now())
+  listingLinks ListingLocation[]
+
+  @@map("location")
+}
+
+// State -> City mapping used by the "Choose Your City" page.
+model CityState {
+  id         Int    @id @default(autoincrement())
+  state      String @db.VarChar(120)
+  city       String @db.VarChar(160)
+  stateOrder Int    @default(0)
+  cityOrder  Int    @default(0)
+
+  @@unique([state, city])
+  @@index([state])
+  @@map("citystate")
+}
+
+// Nearby locations sidebar, keyed by a location slug.
+model NearbyLink {
+  id           Int    @id @default(autoincrement())
+  locationSlug String @db.VarChar(160)
+  name         String @db.VarChar(160)
+  slug         String @db.VarChar(160)
+  state        String @default("") @db.VarChar(120)
+  orderIndex   Int    @default(0)
+
+  @@index([locationSlug])
+  @@map("nearbylink")
+}
+
+// ---------------------------------------------------------------------------
+// Listings (ads)
+// ---------------------------------------------------------------------------
+// status: APPROVED (visible publicly), PENDING (awaiting admin approval),
+//         REJECTED (hidden). priority controls ordering: higher shows first.
+model Listing {
+  id            String            @id @db.VarChar(40)
+  sub           String            @default("") @db.VarChar(120)
+  title         String            @db.VarChar(255)
+  price         String            @default("") @db.VarChar(60)
+  summary       String            @default("") @db.VarChar(1000)
+  description   String            @db.Text
+  city          String            @default("") @db.VarChar(160)
+  zip           String            @default("") @db.VarChar(20)
+  phone         String            @default("") @db.VarChar(60)
+  phonePublic   Boolean           @default(true)
+  contactName   String            @default("") @db.VarChar(120)
+  email         String            @default("") @db.VarChar(190)
+  image         String            @default("") @db.VarChar(500)
+  postedIn      String            @default("") @db.VarChar(160)
+  created       String            @default("") @db.VarChar(60)
+  updated       String            @default("") @db.VarChar(60)
+  expires       String            @default("") @db.VarChar(60)
+  views         String            @default("0") @db.VarChar(40)
+  categorySlug  String            @db.VarChar(120)
+  status        String            @default("APPROVED") @db.VarChar(20)
+  priority      Int               @default(0)
+  orderIndex    Int               @default(0)
+  createdAt     DateTime          @default(now())
+  updatedAt     DateTime          @updatedAt
+  locationLinks ListingLocation[]
+
+  @@index([categorySlug, sub, status])
+  @@index([status, priority])
+  @@map("listing")
+}
+
+model ListingLocation {
+  id           Int      @id @default(autoincrement())
+  listingId    String   @db.VarChar(40)
+  locationSlug String   @db.VarChar(160)
+  listing      Listing  @relation(fields: [listingId], references: [id], onDelete: Cascade)
+  location     Location @relation(fields: [locationSlug], references: [slug], onDelete: Cascade)
+
+  @@unique([listingId, locationSlug])
+  @@index([locationSlug])
+  @@map("listinglocation")
+}
+
+// ---------------------------------------------------------------------------
+// Authentication rate limiting (fixed-window counters, shared across instances)
+// ---------------------------------------------------------------------------
+model AuthRateLimit {
+  key         String   @id @db.VarChar(255)
+  count       Int      @default(0)
+  windowStart DateTime
+  updatedAt   DateTime @updatedAt
+
+  @@index([windowStart])
+  @@map("authratelimit")
+}

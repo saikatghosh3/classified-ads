@@ -1,0 +1,4608 @@
+{
+  "listings": [
+    {
+      "id": "gen30000",
+      "sub": "commercial-real-estate",
+      "title": "Office Building 5000 SqFt",
+      "price": "$1,074,000",
+      "summary": "Office Building 5000 SqFt in Baltimore, MD. Great condition. Serious inquiries only.",
+      "city": "Baltimore, MD",
+      "phone": "(410) 555-4000",
+      "created": "January 21, 2026",
+      "updated": "April 4, 2026",
+      "expires": "July 3, 2027",
+      "views": "100",
+      "description": "Prime Office Building 5000 SqFt located in Baltimore, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30001",
+      "sub": "commercial-real-estate",
+      "title": "Retail Strip Center 8 Units",
+      "price": "$1,074,073",
+      "summary": "Retail Strip Center 8 Units in Columbia, MD. Great condition. Serious inquiries only.",
+      "city": "Columbia, MD",
+      "phone": "(301) 555-4007",
+      "created": "April 4, 2026",
+      "updated": "July 15, 2026",
+      "expires": "October 14, 2027",
+      "views": "237",
+      "description": "Prime Retail Strip Center 8 Units located in Columbia, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30002",
+      "sub": "commercial-real-estate",
+      "title": "Warehouse 10000 SqFt",
+      "price": "$1,074,146",
+      "summary": "Warehouse 10000 SqFt in Annapolis, MD. Great condition. Serious inquiries only.",
+      "city": "Annapolis, MD",
+      "phone": "(240) 555-4014",
+      "created": "July 15, 2026",
+      "updated": "October 26, 2026",
+      "expires": "January 25, 2027",
+      "views": "374",
+      "description": "Prime Warehouse 10000 SqFt located in Annapolis, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30003",
+      "sub": "commercial-real-estate",
+      "title": "Restaurant Building Turnkey",
+      "price": "$1,074,219",
+      "summary": "Restaurant Building Turnkey in Frederick, MD. Great condition. Serious inquiries only.",
+      "city": "Frederick, MD",
+      "phone": "(302) 555-4021",
+      "created": "October 26, 2026",
+      "updated": "January 9, 2026",
+      "expires": "April 8, 2027",
+      "views": "511",
+      "description": "Prime Restaurant Building Turnkey located in Frederick, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30004",
+      "sub": "commercial-real-estate",
+      "title": "Vacant Commercial Land 2ac",
+      "price": "$1,074,292",
+      "summary": "Vacant Commercial Land 2ac in Towson, MD. Great condition. Serious inquiries only.",
+      "city": "Towson, MD",
+      "phone": "(717) 555-4028",
+      "created": "January 9, 2026",
+      "updated": "April 20, 2026",
+      "expires": "July 19, 2027",
+      "views": "648",
+      "description": "Prime Vacant Commercial Land 2ac located in Towson, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30005",
+      "sub": "commercial-real-estate",
+      "title": "Medical Office Building",
+      "price": "$1,074,365",
+      "summary": "Medical Office Building in Rockville, MD. Great condition. Serious inquiries only.",
+      "city": "Rockville, MD",
+      "phone": "(202) 555-4035",
+      "created": "April 20, 2026",
+      "updated": "July 3, 2026",
+      "expires": "October 2, 2027",
+      "views": "785",
+      "description": "Prime Medical Office Building located in Rockville, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30006",
+      "sub": "commercial-real-estate",
+      "title": "Gas Station & Convenience",
+      "price": "$1,074,438",
+      "summary": "Gas Station & Convenience in Glen Burnie, MD. Great condition. Serious inquiries only.",
+      "city": "Glen Burnie, MD",
+      "phone": "(410) 555-4042",
+      "created": "July 3, 2026",
+      "updated": "October 14, 2026",
+      "expires": "January 13, 2027",
+      "views": "922",
+      "description": "Prime Gas Station & Convenience located in Glen Burnie, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30007",
+      "sub": "commercial-real-estate",
+      "title": "Mixed-Use Building",
+      "price": "$1,074,511",
+      "summary": "Mixed-Use Building in Ellicott City, MD. Great condition. Serious inquiries only.",
+      "city": "Ellicott City, MD",
+      "phone": "(301) 555-4049",
+      "created": "October 14, 2026",
+      "updated": "January 25, 2026",
+      "expires": "April 24, 2027",
+      "views": "1059",
+      "description": "Prime Mixed-Use Building located in Ellicott City, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30008",
+      "sub": "commercial-real-estate",
+      "title": "Self-Storage 100 Units",
+      "price": "$1,074,584",
+      "summary": "Self-Storage 100 Units in Catonsville, MD. Great condition. Serious inquiries only.",
+      "city": "Catonsville, MD",
+      "phone": "(240) 555-4056",
+      "created": "January 25, 2026",
+      "updated": "April 8, 2026",
+      "expires": "July 7, 2027",
+      "views": "1196",
+      "description": "Prime Self-Storage 100 Units located in Catonsville, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30009",
+      "sub": "commercial-real-estate",
+      "title": "Farm Land 50 Acres Irrigated",
+      "price": "$1,074,657",
+      "summary": "Farm Land 50 Acres Irrigated in Silver Spring, MD. Great condition. Serious inquiries only.",
+      "city": "Silver Spring, MD",
+      "phone": "(302) 555-4063",
+      "created": "April 8, 2026",
+      "updated": "July 19, 2026",
+      "expires": "October 18, 2027",
+      "views": "1333",
+      "description": "Prime Farm Land 50 Acres Irrigated located in Silver Spring, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30010",
+      "sub": "commercial-real-estate",
+      "title": "Auto Repair Shop 3 Bay",
+      "price": "$1,074,730",
+      "summary": "Auto Repair Shop 3 Bay in Bethesda, MD. Great condition. Serious inquiries only.",
+      "city": "Bethesda, MD",
+      "phone": "(717) 555-4070",
+      "created": "July 19, 2026",
+      "updated": "October 2, 2026",
+      "expires": "January 1, 2027",
+      "views": "1470",
+      "description": "Prime Auto Repair Shop 3 Bay located in Bethesda, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30011",
+      "sub": "commercial-real-estate",
+      "title": "Church Building 3000 SqFt",
+      "price": "$1,074,803",
+      "summary": "Church Building 3000 SqFt in Hagerstown, MD. Great condition. Serious inquiries only.",
+      "city": "Hagerstown, MD",
+      "phone": "(202) 555-4077",
+      "created": "October 2, 2026",
+      "updated": "January 13, 2026",
+      "expires": "April 12, 2027",
+      "views": "1607",
+      "description": "Prime Church Building 3000 SqFt located in Hagerstown, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30012",
+      "sub": "commercial-real-estate",
+      "title": "Office Building 5000 SqFt",
+      "price": "$1,074,876",
+      "summary": "Office Building 5000 SqFt in Dundalk, MD. Great condition. Serious inquiries only.",
+      "city": "Dundalk, MD",
+      "phone": "(410) 555-4084",
+      "created": "January 13, 2026",
+      "updated": "April 24, 2026",
+      "expires": "July 23, 2027",
+      "views": "1744",
+      "description": "Prime Office Building 5000 SqFt located in Dundalk, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30013",
+      "sub": "commercial-real-estate",
+      "title": "Retail Strip Center 8 Units",
+      "price": "$1,074,949",
+      "summary": "Retail Strip Center 8 Units in Gaithersburg, MD. Great condition. Serious inquiries only.",
+      "city": "Gaithersburg, MD",
+      "phone": "(301) 555-4091",
+      "created": "April 24, 2026",
+      "updated": "July 7, 2026",
+      "expires": "October 6, 2027",
+      "views": "1881",
+      "description": "Prime Retail Strip Center 8 Units located in Gaithersburg, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30100",
+      "sub": "condos-for-sale",
+      "title": "2BR Renovated Pool Community",
+      "price": "$1,081,300",
+      "summary": "2BR Renovated Pool Community in Baltimore, MD. Great condition. Serious inquiries only.",
+      "city": "Baltimore, MD",
+      "phone": "(717) 555-4700",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "3800",
+      "description": "Prime 2BR Renovated Pool Community located in Baltimore, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30101",
+      "sub": "condos-for-sale",
+      "title": "1BR Downtown Walkable",
+      "price": "$1,081,373",
+      "summary": "1BR Downtown Walkable in Columbia, MD. Great condition. Serious inquiries only.",
+      "city": "Columbia, MD",
+      "phone": "(202) 555-4707",
+      "created": "April 12, 2026",
+      "updated": "July 23, 2026",
+      "expires": "October 22, 2027",
+      "views": "3937",
+      "description": "Prime 1BR Downtown Walkable located in Columbia, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30102",
+      "sub": "condos-for-sale",
+      "title": "3BR Townhouse Style Garage",
+      "price": "$1,081,446",
+      "summary": "3BR Townhouse Style Garage in Annapolis, MD. Great condition. Serious inquiries only.",
+      "city": "Annapolis, MD",
+      "phone": "(410) 555-4714",
+      "created": "July 23, 2026",
+      "updated": "October 6, 2026",
+      "expires": "January 5, 2027",
+      "views": "4074",
+      "description": "Prime 3BR Townhouse Style Garage located in Annapolis, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30103",
+      "sub": "condos-for-sale",
+      "title": "2BR Waterfront Boat Slip",
+      "price": "$1,081,519",
+      "summary": "2BR Waterfront Boat Slip in Frederick, MD. Great condition. Serious inquiries only.",
+      "city": "Frederick, MD",
+      "phone": "(301) 555-4721",
+      "created": "October 6, 2026",
+      "updated": "January 17, 2026",
+      "expires": "April 16, 2027",
+      "views": "4211",
+      "description": "Prime 2BR Waterfront Boat Slip located in Frederick, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30104",
+      "sub": "condos-for-sale",
+      "title": "1BR Golf Course Views",
+      "price": "$1,081,592",
+      "summary": "1BR Golf Course Views in Towson, MD. Great condition. Serious inquiries only.",
+      "city": "Towson, MD",
+      "phone": "(240) 555-4728",
+      "created": "January 17, 2026",
+      "updated": "April 28, 2026",
+      "expires": "July 27, 2027",
+      "views": "4348",
+      "description": "Prime 1BR Golf Course Views located in Towson, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30105",
+      "sub": "condos-for-sale",
+      "title": "Penthouse 3BR City Views",
+      "price": "$1,081,665",
+      "summary": "Penthouse 3BR City Views in Rockville, MD. Great condition. Serious inquiries only.",
+      "city": "Rockville, MD",
+      "phone": "(302) 555-4735",
+      "created": "April 28, 2026",
+      "updated": "July 11, 2026",
+      "expires": "October 10, 2027",
+      "views": "4485",
+      "description": "Prime Penthouse 3BR City Views located in Rockville, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30106",
+      "sub": "condos-for-sale",
+      "title": "2BR Near University",
+      "price": "$1,081,738",
+      "summary": "2BR Near University in Glen Burnie, MD. Great condition. Serious inquiries only.",
+      "city": "Glen Burnie, MD",
+      "phone": "(717) 555-4742",
+      "created": "July 11, 2026",
+      "updated": "October 22, 2026",
+      "expires": "January 21, 2027",
+      "views": "4622",
+      "description": "Prime 2BR Near University located in Glen Burnie, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30107",
+      "sub": "condos-for-sale",
+      "title": "Studio Affordable Investment",
+      "price": "$1,081,811",
+      "summary": "Studio Affordable Investment in Ellicott City, MD. Great condition. Serious inquiries only.",
+      "city": "Ellicott City, MD",
+      "phone": "(202) 555-4749",
+      "created": "October 22, 2026",
+      "updated": "January 5, 2026",
+      "expires": "April 4, 2027",
+      "views": "4759",
+      "description": "Prime Studio Affordable Investment located in Ellicott City, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30108",
+      "sub": "condos-for-sale",
+      "title": "2BR Mountain Views",
+      "price": "$1,081,884",
+      "summary": "2BR Mountain Views in Catonsville, MD. Great condition. Serious inquiries only.",
+      "city": "Catonsville, MD",
+      "phone": "(410) 555-4756",
+      "created": "January 5, 2026",
+      "updated": "April 16, 2026",
+      "expires": "July 15, 2027",
+      "views": "4896",
+      "description": "Prime 2BR Mountain Views located in Catonsville, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30109",
+      "sub": "condos-for-sale",
+      "title": "3BR Family Size Garage",
+      "price": "$1,081,957",
+      "summary": "3BR Family Size Garage in Silver Spring, MD. Great condition. Serious inquiries only.",
+      "city": "Silver Spring, MD",
+      "phone": "(301) 555-4763",
+      "created": "April 16, 2026",
+      "updated": "July 27, 2026",
+      "expires": "October 26, 2027",
+      "views": "5033",
+      "description": "Prime 3BR Family Size Garage located in Silver Spring, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30110",
+      "sub": "condos-for-sale",
+      "title": "1BR Beach Block",
+      "price": "$1,082,030",
+      "summary": "1BR Beach Block in Bethesda, MD. Great condition. Serious inquiries only.",
+      "city": "Bethesda, MD",
+      "phone": "(240) 555-4770",
+      "created": "July 27, 2026",
+      "updated": "October 10, 2026",
+      "expires": "January 9, 2027",
+      "views": "170",
+      "description": "Prime 1BR Beach Block located in Bethesda, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30111",
+      "sub": "condos-for-sale",
+      "title": "2BR Historic Building",
+      "price": "$1,082,103",
+      "summary": "2BR Historic Building in Hagerstown, MD. Great condition. Serious inquiries only.",
+      "city": "Hagerstown, MD",
+      "phone": "(302) 555-4777",
+      "created": "October 10, 2026",
+      "updated": "January 21, 2026",
+      "expires": "April 20, 2027",
+      "views": "307",
+      "description": "Prime 2BR Historic Building located in Hagerstown, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30112",
+      "sub": "condos-for-sale",
+      "title": "2BR Renovated Pool Community",
+      "price": "$1,082,176",
+      "summary": "2BR Renovated Pool Community in Dundalk, MD. Great condition. Serious inquiries only.",
+      "city": "Dundalk, MD",
+      "phone": "(717) 555-4784",
+      "created": "January 21, 2026",
+      "updated": "April 4, 2026",
+      "expires": "July 3, 2027",
+      "views": "444",
+      "description": "Prime 2BR Renovated Pool Community located in Dundalk, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30113",
+      "sub": "condos-for-sale",
+      "title": "1BR Downtown Walkable",
+      "price": "$1,082,249",
+      "summary": "1BR Downtown Walkable in Gaithersburg, MD. Great condition. Serious inquiries only.",
+      "city": "Gaithersburg, MD",
+      "phone": "(202) 555-4791",
+      "created": "April 4, 2026",
+      "updated": "July 15, 2026",
+      "expires": "October 14, 2027",
+      "views": "581",
+      "description": "Prime 1BR Downtown Walkable located in Gaithersburg, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30200",
+      "sub": "farms-ranches",
+      "title": "100 Acre Working Farm",
+      "price": "$1,088,600",
+      "summary": "100 Acre Working Farm in Baltimore, MD. Great condition. Serious inquiries only.",
+      "city": "Baltimore, MD",
+      "phone": "(240) 555-5400",
+      "created": "January 9, 2026",
+      "updated": "April 20, 2026",
+      "expires": "July 19, 2027",
+      "views": "2500",
+      "description": "Prime 100 Acre Working Farm located in Baltimore, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30201",
+      "sub": "farms-ranches",
+      "title": "50 Acre Horse Farm 6 Stall",
+      "price": "$1,088,673",
+      "summary": "50 Acre Horse Farm 6 Stall in Columbia, MD. Great condition. Serious inquiries only.",
+      "city": "Columbia, MD",
+      "phone": "(302) 555-5407",
+      "created": "April 20, 2026",
+      "updated": "July 3, 2026",
+      "expires": "October 2, 2027",
+      "views": "2637",
+      "description": "Prime 50 Acre Horse Farm 6 Stall located in Columbia, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30202",
+      "sub": "farms-ranches",
+      "title": "200 Acre Crop Irrigated",
+      "price": "$1,088,746",
+      "summary": "200 Acre Crop Irrigated in Annapolis, MD. Great condition. Serious inquiries only.",
+      "city": "Annapolis, MD",
+      "phone": "(717) 555-5414",
+      "created": "July 3, 2026",
+      "updated": "October 14, 2026",
+      "expires": "January 13, 2027",
+      "views": "2774",
+      "description": "Prime 200 Acre Crop Irrigated located in Annapolis, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30203",
+      "sub": "farms-ranches",
+      "title": "25 Acre Hobby Farm Fixer",
+      "price": "$1,088,819",
+      "summary": "25 Acre Hobby Farm Fixer in Frederick, MD. Great condition. Serious inquiries only.",
+      "city": "Frederick, MD",
+      "phone": "(202) 555-5421",
+      "created": "October 14, 2026",
+      "updated": "January 25, 2026",
+      "expires": "April 24, 2027",
+      "views": "2911",
+      "description": "Prime 25 Acre Hobby Farm Fixer located in Frederick, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30204",
+      "sub": "farms-ranches",
+      "title": "75 Acre Cattle Ranch",
+      "price": "$1,088,892",
+      "summary": "75 Acre Cattle Ranch in Towson, MD. Great condition. Serious inquiries only.",
+      "city": "Towson, MD",
+      "phone": "(410) 555-5428",
+      "created": "January 25, 2026",
+      "updated": "April 8, 2026",
+      "expires": "July 7, 2027",
+      "views": "3048",
+      "description": "Prime 75 Acre Cattle Ranch located in Towson, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30205",
+      "sub": "farms-ranches",
+      "title": "10 Acre Organic Certified",
+      "price": "$1,088,965",
+      "summary": "10 Acre Organic Certified in Rockville, MD. Great condition. Serious inquiries only.",
+      "city": "Rockville, MD",
+      "phone": "(301) 555-5435",
+      "created": "April 8, 2026",
+      "updated": "July 19, 2026",
+      "expires": "October 18, 2027",
+      "views": "3185",
+      "description": "Prime 10 Acre Organic Certified located in Rockville, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30206",
+      "sub": "farms-ranches",
+      "title": "150 Acre Mixed Farm",
+      "price": "$1,089,038",
+      "summary": "150 Acre Mixed Farm in Glen Burnie, MD. Great condition. Serious inquiries only.",
+      "city": "Glen Burnie, MD",
+      "phone": "(240) 555-5442",
+      "created": "July 19, 2026",
+      "updated": "October 2, 2026",
+      "expires": "January 1, 2027",
+      "views": "3322",
+      "description": "Prime 150 Acre Mixed Farm located in Glen Burnie, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30207",
+      "sub": "farms-ranches",
+      "title": "30 Acre Vineyard Established",
+      "price": "$1,089,111",
+      "summary": "30 Acre Vineyard Established in Ellicott City, MD. Great condition. Serious inquiries only.",
+      "city": "Ellicott City, MD",
+      "phone": "(302) 555-5449",
+      "created": "October 2, 2026",
+      "updated": "January 13, 2026",
+      "expires": "April 12, 2027",
+      "views": "3459",
+      "description": "Prime 30 Acre Vineyard Established located in Ellicott City, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30208",
+      "sub": "farms-ranches",
+      "title": "40 Acre Timberland",
+      "price": "$1,089,184",
+      "summary": "40 Acre Timberland in Catonsville, MD. Great condition. Serious inquiries only.",
+      "city": "Catonsville, MD",
+      "phone": "(717) 555-5456",
+      "created": "January 13, 2026",
+      "updated": "April 24, 2026",
+      "expires": "July 23, 2027",
+      "views": "3596",
+      "description": "Prime 40 Acre Timberland located in Catonsville, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30209",
+      "sub": "farms-ranches",
+      "title": "5 Acre Mini Farm Near Town",
+      "price": "$1,089,257",
+      "summary": "5 Acre Mini Farm Near Town in Silver Spring, MD. Great condition. Serious inquiries only.",
+      "city": "Silver Spring, MD",
+      "phone": "(202) 555-5463",
+      "created": "April 24, 2026",
+      "updated": "July 7, 2026",
+      "expires": "October 6, 2027",
+      "views": "3733",
+      "description": "Prime 5 Acre Mini Farm Near Town located in Silver Spring, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30210",
+      "sub": "farms-ranches",
+      "title": "60 Acre Orchard Peach Apple",
+      "price": "$1,089,330",
+      "summary": "60 Acre Orchard Peach Apple in Bethesda, MD. Great condition. Serious inquiries only.",
+      "city": "Bethesda, MD",
+      "phone": "(410) 555-5470",
+      "created": "July 7, 2026",
+      "updated": "October 18, 2026",
+      "expires": "January 17, 2027",
+      "views": "3870",
+      "description": "Prime 60 Acre Orchard Peach Apple located in Bethesda, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30211",
+      "sub": "farms-ranches",
+      "title": "250 Acre Ranch Mountain Views",
+      "price": "$1,089,403",
+      "summary": "250 Acre Ranch Mountain Views in Hagerstown, MD. Great condition. Serious inquiries only.",
+      "city": "Hagerstown, MD",
+      "phone": "(301) 555-5477",
+      "created": "October 18, 2026",
+      "updated": "January 1, 2026",
+      "expires": "April 28, 2027",
+      "views": "4007",
+      "description": "Prime 250 Acre Ranch Mountain Views located in Hagerstown, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30212",
+      "sub": "farms-ranches",
+      "title": "100 Acre Working Farm",
+      "price": "$1,089,476",
+      "summary": "100 Acre Working Farm in Dundalk, MD. Great condition. Serious inquiries only.",
+      "city": "Dundalk, MD",
+      "phone": "(240) 555-5484",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "4144",
+      "description": "Prime 100 Acre Working Farm located in Dundalk, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30213",
+      "sub": "farms-ranches",
+      "title": "50 Acre Horse Farm 6 Stall",
+      "price": "$1,089,549",
+      "summary": "50 Acre Horse Farm 6 Stall in Gaithersburg, MD. Great condition. Serious inquiries only.",
+      "city": "Gaithersburg, MD",
+      "phone": "(302) 555-5491",
+      "created": "April 12, 2026",
+      "updated": "July 23, 2026",
+      "expires": "October 22, 2027",
+      "views": "4281",
+      "description": "Prime 50 Acre Horse Farm 6 Stall located in Gaithersburg, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30300",
+      "sub": "homes-for-sale",
+      "title": "3BR Ranch Updated Move-In",
+      "price": "$1,095,900",
+      "summary": "3BR Ranch Updated Move-In in Baltimore, MD. Great condition. Serious inquiries only.",
+      "city": "Baltimore, MD",
+      "phone": "(410) 555-6100",
+      "created": "January 17, 2026",
+      "updated": "April 28, 2026",
+      "expires": "July 27, 2027",
+      "views": "1200",
+      "description": "Prime 3BR Ranch Updated Move-In located in Baltimore, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30301",
+      "sub": "homes-for-sale",
+      "title": "4BR Colonial Pool Large Lot",
+      "price": "$1,095,973",
+      "summary": "4BR Colonial Pool Large Lot in Columbia, MD. Great condition. Serious inquiries only.",
+      "city": "Columbia, MD",
+      "phone": "(301) 555-6107",
+      "created": "April 28, 2026",
+      "updated": "July 11, 2026",
+      "expires": "October 10, 2027",
+      "views": "1337",
+      "description": "Prime 4BR Colonial Pool Large Lot located in Columbia, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30302",
+      "sub": "homes-for-sale",
+      "title": "2BR Bungalow Charming",
+      "price": "$1,096,046",
+      "summary": "2BR Bungalow Charming in Annapolis, MD. Great condition. Serious inquiries only.",
+      "city": "Annapolis, MD",
+      "phone": "(240) 555-6114",
+      "created": "July 11, 2026",
+      "updated": "October 22, 2026",
+      "expires": "January 21, 2027",
+      "views": "1474",
+      "description": "Prime 2BR Bungalow Charming located in Annapolis, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30303",
+      "sub": "homes-for-sale",
+      "title": "5BR Split-Level Family",
+      "price": "$1,096,119",
+      "summary": "5BR Split-Level Family in Frederick, MD. Great condition. Serious inquiries only.",
+      "city": "Frederick, MD",
+      "phone": "(302) 555-6121",
+      "created": "October 22, 2026",
+      "updated": "January 5, 2026",
+      "expires": "April 4, 2027",
+      "views": "1611",
+      "description": "Prime 5BR Split-Level Family located in Frederick, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30304",
+      "sub": "homes-for-sale",
+      "title": "3BR Craftsman Historic",
+      "price": "$1,096,192",
+      "summary": "3BR Craftsman Historic in Towson, MD. Great condition. Serious inquiries only.",
+      "city": "Towson, MD",
+      "phone": "(717) 555-6128",
+      "created": "January 5, 2026",
+      "updated": "April 16, 2026",
+      "expires": "July 15, 2027",
+      "views": "1748",
+      "description": "Prime 3BR Craftsman Historic located in Towson, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30305",
+      "sub": "homes-for-sale",
+      "title": "2BR Modern Farmhouse New",
+      "price": "$1,096,265",
+      "summary": "2BR Modern Farmhouse New in Rockville, MD. Great condition. Serious inquiries only.",
+      "city": "Rockville, MD",
+      "phone": "(202) 555-6135",
+      "created": "April 16, 2026",
+      "updated": "July 27, 2026",
+      "expires": "October 26, 2027",
+      "views": "1885",
+      "description": "Prime 2BR Modern Farmhouse New located in Rockville, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30306",
+      "sub": "homes-for-sale",
+      "title": "4BR Cape Cod Established",
+      "price": "$1,096,338",
+      "summary": "4BR Cape Cod Established in Glen Burnie, MD. Great condition. Serious inquiries only.",
+      "city": "Glen Burnie, MD",
+      "phone": "(410) 555-6142",
+      "created": "July 27, 2026",
+      "updated": "October 10, 2026",
+      "expires": "January 9, 2027",
+      "views": "2022",
+      "description": "Prime 4BR Cape Cod Established located in Glen Burnie, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30307",
+      "sub": "homes-for-sale",
+      "title": "3BR Contemporary Wooded",
+      "price": "$1,096,411",
+      "summary": "3BR Contemporary Wooded in Ellicott City, MD. Great condition. Serious inquiries only.",
+      "city": "Ellicott City, MD",
+      "phone": "(301) 555-6149",
+      "created": "October 10, 2026",
+      "updated": "January 21, 2026",
+      "expires": "April 20, 2027",
+      "views": "2159",
+      "description": "Prime 3BR Contemporary Wooded located in Ellicott City, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30308",
+      "sub": "homes-for-sale",
+      "title": "2BR Cottage Near Downtown",
+      "price": "$1,096,484",
+      "summary": "2BR Cottage Near Downtown in Catonsville, MD. Great condition. Serious inquiries only.",
+      "city": "Catonsville, MD",
+      "phone": "(240) 555-6156",
+      "created": "January 21, 2026",
+      "updated": "April 4, 2026",
+      "expires": "July 3, 2027",
+      "views": "2296",
+      "description": "Prime 2BR Cottage Near Downtown located in Catonsville, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30309",
+      "sub": "homes-for-sale",
+      "title": "4BR Colonial Waterfront",
+      "price": "$1,096,557",
+      "summary": "4BR Colonial Waterfront in Silver Spring, MD. Great condition. Serious inquiries only.",
+      "city": "Silver Spring, MD",
+      "phone": "(302) 555-6163",
+      "created": "April 4, 2026",
+      "updated": "July 15, 2026",
+      "expires": "October 14, 2027",
+      "views": "2433",
+      "description": "Prime 4BR Colonial Waterfront located in Silver Spring, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30310",
+      "sub": "homes-for-sale",
+      "title": "3BR Rambler Accessible",
+      "price": "$1,096,630",
+      "summary": "3BR Rambler Accessible in Bethesda, MD. Great condition. Serious inquiries only.",
+      "city": "Bethesda, MD",
+      "phone": "(717) 555-6170",
+      "created": "July 15, 2026",
+      "updated": "October 26, 2026",
+      "expires": "January 25, 2027",
+      "views": "2570",
+      "description": "Prime 3BR Rambler Accessible located in Bethesda, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30311",
+      "sub": "homes-for-sale",
+      "title": "6BR Estate Pool Tennis",
+      "price": "$1,096,703",
+      "summary": "6BR Estate Pool Tennis in Hagerstown, MD. Great condition. Serious inquiries only.",
+      "city": "Hagerstown, MD",
+      "phone": "(202) 555-6177",
+      "created": "October 26, 2026",
+      "updated": "January 9, 2026",
+      "expires": "April 8, 2027",
+      "views": "2707",
+      "description": "Prime 6BR Estate Pool Tennis located in Hagerstown, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30312",
+      "sub": "homes-for-sale",
+      "title": "3BR Ranch Updated Move-In",
+      "price": "$1,096,776",
+      "summary": "3BR Ranch Updated Move-In in Dundalk, MD. Great condition. Serious inquiries only.",
+      "city": "Dundalk, MD",
+      "phone": "(410) 555-6184",
+      "created": "January 9, 2026",
+      "updated": "April 20, 2026",
+      "expires": "July 19, 2027",
+      "views": "2844",
+      "description": "Prime 3BR Ranch Updated Move-In located in Dundalk, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30313",
+      "sub": "homes-for-sale",
+      "title": "4BR Colonial Pool Large Lot",
+      "price": "$1,096,849",
+      "summary": "4BR Colonial Pool Large Lot in Gaithersburg, MD. Great condition. Serious inquiries only.",
+      "city": "Gaithersburg, MD",
+      "phone": "(301) 555-6191",
+      "created": "April 20, 2026",
+      "updated": "July 3, 2026",
+      "expires": "October 2, 2027",
+      "views": "2981",
+      "description": "Prime 4BR Colonial Pool Large Lot located in Gaithersburg, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30400",
+      "sub": "land-for-sale",
+      "title": "5 Acres Residential Well Septic",
+      "price": "$1,103,200",
+      "summary": "5 Acres Residential Well Septic in Baltimore, MD. Great condition. Serious inquiries only.",
+      "city": "Baltimore, MD",
+      "phone": "(717) 555-6800",
+      "created": "January 25, 2026",
+      "updated": "April 8, 2026",
+      "expires": "July 7, 2027",
+      "views": "4900",
+      "description": "Prime 5 Acres Residential Well Septic located in Baltimore, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30401",
+      "sub": "land-for-sale",
+      "title": "10 Acres Agricultural Pond",
+      "price": "$1,103,273",
+      "summary": "10 Acres Agricultural Pond in Columbia, MD. Great condition. Serious inquiries only.",
+      "city": "Columbia, MD",
+      "phone": "(202) 555-6807",
+      "created": "April 8, 2026",
+      "updated": "July 19, 2026",
+      "expires": "October 18, 2027",
+      "views": "5037",
+      "description": "Prime 10 Acres Agricultural Pond located in Columbia, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30402",
+      "sub": "land-for-sale",
+      "title": "2 Acres Subdivision Lot",
+      "price": "$1,103,346",
+      "summary": "2 Acres Subdivision Lot in Annapolis, MD. Great condition. Serious inquiries only.",
+      "city": "Annapolis, MD",
+      "phone": "(410) 555-6814",
+      "created": "July 19, 2026",
+      "updated": "October 2, 2026",
+      "expires": "January 1, 2027",
+      "views": "174",
+      "description": "Prime 2 Acres Subdivision Lot located in Annapolis, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30403",
+      "sub": "land-for-sale",
+      "title": "20 Acres Wooded Hunting",
+      "price": "$1,103,419",
+      "summary": "20 Acres Wooded Hunting in Frederick, MD. Great condition. Serious inquiries only.",
+      "city": "Frederick, MD",
+      "phone": "(301) 555-6821",
+      "created": "October 2, 2026",
+      "updated": "January 13, 2026",
+      "expires": "April 12, 2027",
+      "views": "311",
+      "description": "Prime 20 Acres Wooded Hunting located in Frederick, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30404",
+      "sub": "land-for-sale",
+      "title": "1 Acre Corner Commercial",
+      "price": "$1,103,492",
+      "summary": "1 Acre Corner Commercial in Towson, MD. Great condition. Serious inquiries only.",
+      "city": "Towson, MD",
+      "phone": "(240) 555-6828",
+      "created": "January 13, 2026",
+      "updated": "April 24, 2026",
+      "expires": "July 23, 2027",
+      "views": "448",
+      "description": "Prime 1 Acre Corner Commercial located in Towson, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30405",
+      "sub": "land-for-sale",
+      "title": "50 Acres Mountain Views",
+      "price": "$1,103,565",
+      "summary": "50 Acres Mountain Views in Rockville, MD. Great condition. Serious inquiries only.",
+      "city": "Rockville, MD",
+      "phone": "(302) 555-6835",
+      "created": "April 24, 2026",
+      "updated": "July 7, 2026",
+      "expires": "October 6, 2027",
+      "views": "585",
+      "description": "Prime 50 Acres Mountain Views located in Rockville, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30406",
+      "sub": "land-for-sale",
+      "title": "3 Acres Lakefront Boat",
+      "price": "$1,103,638",
+      "summary": "3 Acres Lakefront Boat in Glen Burnie, MD. Great condition. Serious inquiries only.",
+      "city": "Glen Burnie, MD",
+      "phone": "(717) 555-6842",
+      "created": "July 7, 2026",
+      "updated": "October 18, 2026",
+      "expires": "January 17, 2027",
+      "views": "722",
+      "description": "Prime 3 Acres Lakefront Boat located in Glen Burnie, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30407",
+      "sub": "land-for-sale",
+      "title": "100 Acres Timber Investment",
+      "price": "$1,103,711",
+      "summary": "100 Acres Timber Investment in Ellicott City, MD. Great condition. Serious inquiries only.",
+      "city": "Ellicott City, MD",
+      "phone": "(202) 555-6849",
+      "created": "October 18, 2026",
+      "updated": "January 1, 2026",
+      "expires": "April 28, 2027",
+      "views": "859",
+      "description": "Prime 100 Acres Timber Investment located in Ellicott City, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30408",
+      "sub": "land-for-sale",
+      "title": "1 Acre Residential Cleared",
+      "price": "$1,103,784",
+      "summary": "1 Acre Residential Cleared in Catonsville, MD. Great condition. Serious inquiries only.",
+      "city": "Catonsville, MD",
+      "phone": "(410) 555-6856",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "996",
+      "description": "Prime 1 Acre Residential Cleared located in Catonsville, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30409",
+      "sub": "land-for-sale",
+      "title": "5 Acres Near State Park",
+      "price": "$1,103,857",
+      "summary": "5 Acres Near State Park in Silver Spring, MD. Great condition. Serious inquiries only.",
+      "city": "Silver Spring, MD",
+      "phone": "(301) 555-6863",
+      "created": "April 12, 2026",
+      "updated": "July 23, 2026",
+      "expires": "October 22, 2027",
+      "views": "1133",
+      "description": "Prime 5 Acres Near State Park located in Silver Spring, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30410",
+      "sub": "land-for-sale",
+      "title": "10 Acres River Frontage",
+      "price": "$1,103,930",
+      "summary": "10 Acres River Frontage in Bethesda, MD. Great condition. Serious inquiries only.",
+      "city": "Bethesda, MD",
+      "phone": "(240) 555-6870",
+      "created": "July 23, 2026",
+      "updated": "October 6, 2026",
+      "expires": "January 5, 2027",
+      "views": "1270",
+      "description": "Prime 10 Acres River Frontage located in Bethesda, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30411",
+      "sub": "land-for-sale",
+      "title": "35 Acres Farmstead Old House",
+      "price": "$1,104,003",
+      "summary": "35 Acres Farmstead Old House in Hagerstown, MD. Great condition. Serious inquiries only.",
+      "city": "Hagerstown, MD",
+      "phone": "(302) 555-6877",
+      "created": "October 6, 2026",
+      "updated": "January 17, 2026",
+      "expires": "April 16, 2027",
+      "views": "1407",
+      "description": "Prime 35 Acres Farmstead Old House located in Hagerstown, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30412",
+      "sub": "land-for-sale",
+      "title": "5 Acres Residential Well Septic",
+      "price": "$1,104,076",
+      "summary": "5 Acres Residential Well Septic in Dundalk, MD. Great condition. Serious inquiries only.",
+      "city": "Dundalk, MD",
+      "phone": "(717) 555-6884",
+      "created": "January 17, 2026",
+      "updated": "April 28, 2026",
+      "expires": "July 27, 2027",
+      "views": "1544",
+      "description": "Prime 5 Acres Residential Well Septic located in Dundalk, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30413",
+      "sub": "land-for-sale",
+      "title": "10 Acres Agricultural Pond",
+      "price": "$1,104,149",
+      "summary": "10 Acres Agricultural Pond in Gaithersburg, MD. Great condition. Serious inquiries only.",
+      "city": "Gaithersburg, MD",
+      "phone": "(202) 555-6891",
+      "created": "April 28, 2026",
+      "updated": "July 11, 2026",
+      "expires": "October 10, 2027",
+      "views": "1681",
+      "description": "Prime 10 Acres Agricultural Pond located in Gaithersburg, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30500",
+      "sub": "manufactured-homes",
+      "title": "3BR Double Wide Updated On Land",
+      "price": "$1,110,500",
+      "summary": "3BR Double Wide Updated On Land in Baltimore, MD. Great condition. Serious inquiries only.",
+      "city": "Baltimore, MD",
+      "phone": "(240) 555-7500",
+      "created": "January 5, 2026",
+      "updated": "April 16, 2026",
+      "expires": "July 15, 2027",
+      "views": "3600",
+      "description": "Prime 3BR Double Wide Updated On Land located in Baltimore, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30501",
+      "sub": "manufactured-homes",
+      "title": "2BR Single Wide 55+",
+      "price": "$1,110,573",
+      "summary": "2BR Single Wide 55+ in Columbia, MD. Great condition. Serious inquiries only.",
+      "city": "Columbia, MD",
+      "phone": "(302) 555-7507",
+      "created": "April 16, 2026",
+      "updated": "July 27, 2026",
+      "expires": "October 26, 2027",
+      "views": "3737",
+      "description": "Prime 2BR Single Wide 55+ located in Columbia, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30502",
+      "sub": "manufactured-homes",
+      "title": "4BR Manufactured Family Lot",
+      "price": "$1,110,646",
+      "summary": "4BR Manufactured Family Lot in Annapolis, MD. Great condition. Serious inquiries only.",
+      "city": "Annapolis, MD",
+      "phone": "(717) 555-7514",
+      "created": "July 27, 2026",
+      "updated": "October 10, 2026",
+      "expires": "January 9, 2027",
+      "views": "3874",
+      "description": "Prime 4BR Manufactured Family Lot located in Annapolis, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30503",
+      "sub": "manufactured-homes",
+      "title": "2BR Single Wide Land Incl",
+      "price": "$1,110,719",
+      "summary": "2BR Single Wide Land Incl in Frederick, MD. Great condition. Serious inquiries only.",
+      "city": "Frederick, MD",
+      "phone": "(202) 555-7521",
+      "created": "October 10, 2026",
+      "updated": "January 21, 2026",
+      "expires": "April 20, 2027",
+      "views": "4011",
+      "description": "Prime 2BR Single Wide Land Incl located in Frederick, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30504",
+      "sub": "manufactured-homes",
+      "title": "3BR Newer 2021 Model",
+      "price": "$1,110,792",
+      "summary": "3BR Newer 2021 Model in Towson, MD. Great condition. Serious inquiries only.",
+      "city": "Towson, MD",
+      "phone": "(410) 555-7528",
+      "created": "January 21, 2026",
+      "updated": "April 4, 2026",
+      "expires": "July 3, 2027",
+      "views": "4148",
+      "description": "Prime 3BR Newer 2021 Model located in Towson, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30505",
+      "sub": "manufactured-homes",
+      "title": "2BR Double Wide Lake Comm",
+      "price": "$1,110,865",
+      "summary": "2BR Double Wide Lake Comm in Rockville, MD. Great condition. Serious inquiries only.",
+      "city": "Rockville, MD",
+      "phone": "(301) 555-7535",
+      "created": "April 4, 2026",
+      "updated": "July 15, 2026",
+      "expires": "October 14, 2027",
+      "views": "4285",
+      "description": "Prime 2BR Double Wide Lake Comm located in Rockville, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30506",
+      "sub": "manufactured-homes",
+      "title": "3BR Triple Wide Premium",
+      "price": "$1,110,938",
+      "summary": "3BR Triple Wide Premium in Glen Burnie, MD. Great condition. Serious inquiries only.",
+      "city": "Glen Burnie, MD",
+      "phone": "(240) 555-7542",
+      "created": "July 15, 2026",
+      "updated": "October 26, 2026",
+      "expires": "January 25, 2027",
+      "views": "4422",
+      "description": "Prime 3BR Triple Wide Premium located in Glen Burnie, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30507",
+      "sub": "manufactured-homes",
+      "title": "2BR Single Wide Affordable",
+      "price": "$1,111,011",
+      "summary": "2BR Single Wide Affordable in Ellicott City, MD. Great condition. Serious inquiries only.",
+      "city": "Ellicott City, MD",
+      "phone": "(302) 555-7549",
+      "created": "October 26, 2026",
+      "updated": "January 9, 2026",
+      "expires": "April 8, 2027",
+      "views": "4559",
+      "description": "Prime 2BR Single Wide Affordable located in Ellicott City, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30508",
+      "sub": "manufactured-homes",
+      "title": "3BR Manufactured Corner Lot",
+      "price": "$1,111,084",
+      "summary": "3BR Manufactured Corner Lot in Catonsville, MD. Great condition. Serious inquiries only.",
+      "city": "Catonsville, MD",
+      "phone": "(717) 555-7556",
+      "created": "January 9, 2026",
+      "updated": "April 20, 2026",
+      "expires": "July 19, 2027",
+      "views": "4696",
+      "description": "Prime 3BR Manufactured Corner Lot located in Catonsville, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30509",
+      "sub": "manufactured-homes",
+      "title": "2BR Park Model Vacation",
+      "price": "$1,111,157",
+      "summary": "2BR Park Model Vacation in Silver Spring, MD. Great condition. Serious inquiries only.",
+      "city": "Silver Spring, MD",
+      "phone": "(202) 555-7563",
+      "created": "April 20, 2026",
+      "updated": "July 3, 2026",
+      "expires": "October 2, 2027",
+      "views": "4833",
+      "description": "Prime 2BR Park Model Vacation located in Silver Spring, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30510",
+      "sub": "manufactured-homes",
+      "title": "4BR Manufactured Established",
+      "price": "$1,111,230",
+      "summary": "4BR Manufactured Established in Bethesda, MD. Great condition. Serious inquiries only.",
+      "city": "Bethesda, MD",
+      "phone": "(410) 555-7570",
+      "created": "July 3, 2026",
+      "updated": "October 14, 2026",
+      "expires": "January 13, 2027",
+      "views": "4970",
+      "description": "Prime 4BR Manufactured Established located in Bethesda, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30511",
+      "sub": "manufactured-homes",
+      "title": "2BR Manufactured Brand New",
+      "price": "$1,111,303",
+      "summary": "2BR Manufactured Brand New in Hagerstown, MD. Great condition. Serious inquiries only.",
+      "city": "Hagerstown, MD",
+      "phone": "(301) 555-7577",
+      "created": "October 14, 2026",
+      "updated": "January 25, 2026",
+      "expires": "April 24, 2027",
+      "views": "107",
+      "description": "Prime 2BR Manufactured Brand New located in Hagerstown, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30512",
+      "sub": "manufactured-homes",
+      "title": "3BR Double Wide Updated On Land",
+      "price": "$1,111,376",
+      "summary": "3BR Double Wide Updated On Land in Dundalk, MD. Great condition. Serious inquiries only.",
+      "city": "Dundalk, MD",
+      "phone": "(240) 555-7584",
+      "created": "January 25, 2026",
+      "updated": "April 8, 2026",
+      "expires": "July 7, 2027",
+      "views": "244",
+      "description": "Prime 3BR Double Wide Updated On Land located in Dundalk, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30513",
+      "sub": "manufactured-homes",
+      "title": "2BR Single Wide 55+",
+      "price": "$1,111,449",
+      "summary": "2BR Single Wide 55+ in Gaithersburg, MD. Great condition. Serious inquiries only.",
+      "city": "Gaithersburg, MD",
+      "phone": "(302) 555-7591",
+      "created": "April 8, 2026",
+      "updated": "July 19, 2026",
+      "expires": "October 18, 2027",
+      "views": "381",
+      "description": "Prime 2BR Single Wide 55+ located in Gaithersburg, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30600",
+      "sub": "other-real-estate",
+      "title": "Storage Units 40 Units",
+      "price": "$1,117,800",
+      "summary": "Storage Units 40 Units in Baltimore, MD. Great condition. Serious inquiries only.",
+      "city": "Baltimore, MD",
+      "phone": "(410) 555-8200",
+      "created": "January 13, 2026",
+      "updated": "April 24, 2026",
+      "expires": "July 23, 2027",
+      "views": "2300",
+      "description": "Prime Storage Units 40 Units located in Baltimore, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30601",
+      "sub": "other-real-estate",
+      "title": "RV Park 50 Sites",
+      "price": "$1,117,873",
+      "summary": "RV Park 50 Sites in Columbia, MD. Great condition. Serious inquiries only.",
+      "city": "Columbia, MD",
+      "phone": "(301) 555-8207",
+      "created": "April 24, 2026",
+      "updated": "July 7, 2026",
+      "expires": "October 6, 2027",
+      "views": "2437",
+      "description": "Prime RV Park 50 Sites located in Columbia, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30602",
+      "sub": "other-real-estate",
+      "title": "Parking Lot 30 Spaces Downtown",
+      "price": "$1,117,946",
+      "summary": "Parking Lot 30 Spaces Downtown in Annapolis, MD. Great condition. Serious inquiries only.",
+      "city": "Annapolis, MD",
+      "phone": "(240) 555-8214",
+      "created": "July 7, 2026",
+      "updated": "October 18, 2026",
+      "expires": "January 17, 2027",
+      "views": "2574",
+      "description": "Prime Parking Lot 30 Spaces Downtown located in Annapolis, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30603",
+      "sub": "other-real-estate",
+      "title": "Cemetery Plot Package 10",
+      "price": "$1,118,019",
+      "summary": "Cemetery Plot Package 10 in Frederick, MD. Great condition. Serious inquiries only.",
+      "city": "Frederick, MD",
+      "phone": "(302) 555-8221",
+      "created": "October 18, 2026",
+      "updated": "January 1, 2026",
+      "expires": "April 28, 2027",
+      "views": "2711",
+      "description": "Prime Cemetery Plot Package 10 located in Frederick, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30604",
+      "sub": "other-real-estate",
+      "title": "Billboard Highway Frontage",
+      "price": "$1,118,092",
+      "summary": "Billboard Highway Frontage in Towson, MD. Great condition. Serious inquiries only.",
+      "city": "Towson, MD",
+      "phone": "(717) 555-8228",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "2848",
+      "description": "Prime Billboard Highway Frontage located in Towson, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30605",
+      "sub": "other-real-estate",
+      "title": "Mobile Home Park 20 Lots",
+      "price": "$1,118,165",
+      "summary": "Mobile Home Park 20 Lots in Rockville, MD. Great condition. Serious inquiries only.",
+      "city": "Rockville, MD",
+      "phone": "(202) 555-8235",
+      "created": "April 12, 2026",
+      "updated": "July 23, 2026",
+      "expires": "October 22, 2027",
+      "views": "2985",
+      "description": "Prime Mobile Home Park 20 Lots located in Rockville, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30606",
+      "sub": "other-real-estate",
+      "title": "Marina Boat Slips 15",
+      "price": "$1,118,238",
+      "summary": "Marina Boat Slips 15 in Glen Burnie, MD. Great condition. Serious inquiries only.",
+      "city": "Glen Burnie, MD",
+      "phone": "(410) 555-8242",
+      "created": "July 23, 2026",
+      "updated": "October 6, 2026",
+      "expires": "January 5, 2027",
+      "views": "3122",
+      "description": "Prime Marina Boat Slips 15 located in Glen Burnie, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30607",
+      "sub": "other-real-estate",
+      "title": "Hunting Lease 200 Acres",
+      "price": "$1,118,311",
+      "summary": "Hunting Lease 200 Acres in Ellicott City, MD. Great condition. Serious inquiries only.",
+      "city": "Ellicott City, MD",
+      "phone": "(301) 555-8249",
+      "created": "October 6, 2026",
+      "updated": "January 17, 2026",
+      "expires": "April 16, 2027",
+      "views": "3259",
+      "description": "Prime Hunting Lease 200 Acres located in Ellicott City, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30608",
+      "sub": "other-real-estate",
+      "title": "Farm Stand Roadside",
+      "price": "$1,118,384",
+      "summary": "Farm Stand Roadside in Catonsville, MD. Great condition. Serious inquiries only.",
+      "city": "Catonsville, MD",
+      "phone": "(240) 555-8256",
+      "created": "January 17, 2026",
+      "updated": "April 28, 2026",
+      "expires": "July 27, 2027",
+      "views": "3396",
+      "description": "Prime Farm Stand Roadside located in Catonsville, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30609",
+      "sub": "other-real-estate",
+      "title": "Cell Tower Lease Income",
+      "price": "$1,118,457",
+      "summary": "Cell Tower Lease Income in Silver Spring, MD. Great condition. Serious inquiries only.",
+      "city": "Silver Spring, MD",
+      "phone": "(302) 555-8263",
+      "created": "April 28, 2026",
+      "updated": "July 11, 2026",
+      "expires": "October 10, 2027",
+      "views": "3533",
+      "description": "Prime Cell Tower Lease Income located in Silver Spring, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30610",
+      "sub": "other-real-estate",
+      "title": "Storage Units 40 Units",
+      "price": "$1,118,530",
+      "summary": "Storage Units 40 Units in Bethesda, MD. Great condition. Serious inquiries only.",
+      "city": "Bethesda, MD",
+      "phone": "(717) 555-8270",
+      "created": "July 11, 2026",
+      "updated": "October 22, 2026",
+      "expires": "January 21, 2027",
+      "views": "3670",
+      "description": "Prime Storage Units 40 Units located in Bethesda, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30611",
+      "sub": "other-real-estate",
+      "title": "RV Park 50 Sites",
+      "price": "$1,118,603",
+      "summary": "RV Park 50 Sites in Hagerstown, MD. Great condition. Serious inquiries only.",
+      "city": "Hagerstown, MD",
+      "phone": "(202) 555-8277",
+      "created": "October 22, 2026",
+      "updated": "January 5, 2026",
+      "expires": "April 4, 2027",
+      "views": "3807",
+      "description": "Prime RV Park 50 Sites located in Hagerstown, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30612",
+      "sub": "other-real-estate",
+      "title": "Parking Lot 30 Spaces Downtown",
+      "price": "$1,118,676",
+      "summary": "Parking Lot 30 Spaces Downtown in Dundalk, MD. Great condition. Serious inquiries only.",
+      "city": "Dundalk, MD",
+      "phone": "(410) 555-8284",
+      "created": "January 5, 2026",
+      "updated": "April 16, 2026",
+      "expires": "July 15, 2027",
+      "views": "3944",
+      "description": "Prime Parking Lot 30 Spaces Downtown located in Dundalk, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30613",
+      "sub": "other-real-estate",
+      "title": "Cemetery Plot Package 10",
+      "price": "$1,118,749",
+      "summary": "Cemetery Plot Package 10 in Gaithersburg, MD. Great condition. Serious inquiries only.",
+      "city": "Gaithersburg, MD",
+      "phone": "(301) 555-8291",
+      "created": "April 16, 2026",
+      "updated": "July 27, 2026",
+      "expires": "October 26, 2027",
+      "views": "4081",
+      "description": "Prime Cemetery Plot Package 10 located in Gaithersburg, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30700",
+      "sub": "real-estate-services",
+      "title": "Buyer Agent Consultation",
+      "price": "$1,125,100",
+      "summary": "Buyer Agent Consultation in Baltimore, MD. Great condition. Serious inquiries only.",
+      "city": "Baltimore, MD",
+      "phone": "(717) 555-8900",
+      "created": "January 21, 2026",
+      "updated": "April 4, 2026",
+      "expires": "July 3, 2027",
+      "views": "1000",
+      "description": "Prime Buyer Agent Consultation located in Baltimore, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30701",
+      "sub": "real-estate-services",
+      "title": "Seller Agent Listing Service",
+      "price": "$1,125,173",
+      "summary": "Seller Agent Listing Service in Columbia, MD. Great condition. Serious inquiries only.",
+      "city": "Columbia, MD",
+      "phone": "(202) 555-8907",
+      "created": "April 4, 2026",
+      "updated": "July 15, 2026",
+      "expires": "October 14, 2027",
+      "views": "1137",
+      "description": "Prime Seller Agent Listing Service located in Columbia, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30702",
+      "sub": "real-estate-services",
+      "title": "Property Management Company",
+      "price": "$1,125,246",
+      "summary": "Property Management Company in Annapolis, MD. Great condition. Serious inquiries only.",
+      "city": "Annapolis, MD",
+      "phone": "(410) 555-8914",
+      "created": "July 15, 2026",
+      "updated": "October 26, 2026",
+      "expires": "January 25, 2027",
+      "views": "1274",
+      "description": "Prime Property Management Company located in Annapolis, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30703",
+      "sub": "real-estate-services",
+      "title": "Home Staging Professional",
+      "price": "$1,125,319",
+      "summary": "Home Staging Professional in Frederick, MD. Great condition. Serious inquiries only.",
+      "city": "Frederick, MD",
+      "phone": "(301) 555-8921",
+      "created": "October 26, 2026",
+      "updated": "January 9, 2026",
+      "expires": "April 8, 2027",
+      "views": "1411",
+      "description": "Prime Home Staging Professional located in Frederick, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30704",
+      "sub": "real-estate-services",
+      "title": "Real Estate Photography",
+      "price": "$1,125,392",
+      "summary": "Real Estate Photography in Towson, MD. Great condition. Serious inquiries only.",
+      "city": "Towson, MD",
+      "phone": "(240) 555-8928",
+      "created": "January 9, 2026",
+      "updated": "April 20, 2026",
+      "expires": "July 19, 2027",
+      "views": "1548",
+      "description": "Prime Real Estate Photography located in Towson, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30705",
+      "sub": "real-estate-services",
+      "title": "Foreclosure Prevention Help",
+      "price": "$1,125,465",
+      "summary": "Foreclosure Prevention Help in Rockville, MD. Great condition. Serious inquiries only.",
+      "city": "Rockville, MD",
+      "phone": "(302) 555-8935",
+      "created": "April 20, 2026",
+      "updated": "July 3, 2026",
+      "expires": "October 2, 2027",
+      "views": "1685",
+      "description": "Prime Foreclosure Prevention Help located in Rockville, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30706",
+      "sub": "real-estate-services",
+      "title": "Rental Search Assistance",
+      "price": "$1,125,538",
+      "summary": "Rental Search Assistance in Glen Burnie, MD. Great condition. Serious inquiries only.",
+      "city": "Glen Burnie, MD",
+      "phone": "(717) 555-8942",
+      "created": "July 3, 2026",
+      "updated": "October 14, 2026",
+      "expires": "January 13, 2027",
+      "views": "1822",
+      "description": "Prime Rental Search Assistance located in Glen Burnie, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30707",
+      "sub": "real-estate-services",
+      "title": "Commercial Real Estate Agent",
+      "price": "$1,125,611",
+      "summary": "Commercial Real Estate Agent in Ellicott City, MD. Great condition. Serious inquiries only.",
+      "city": "Ellicott City, MD",
+      "phone": "(202) 555-8949",
+      "created": "October 14, 2026",
+      "updated": "January 25, 2026",
+      "expires": "April 24, 2027",
+      "views": "1959",
+      "description": "Prime Commercial Real Estate Agent located in Ellicott City, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30708",
+      "sub": "real-estate-services",
+      "title": "Home Warranty Provider",
+      "price": "$1,125,684",
+      "summary": "Home Warranty Provider in Catonsville, MD. Great condition. Serious inquiries only.",
+      "city": "Catonsville, MD",
+      "phone": "(410) 555-8956",
+      "created": "January 25, 2026",
+      "updated": "April 8, 2026",
+      "expires": "July 7, 2027",
+      "views": "2096",
+      "description": "Prime Home Warranty Provider located in Catonsville, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30709",
+      "sub": "real-estate-services",
+      "title": "Title Company Closing",
+      "price": "$1,125,757",
+      "summary": "Title Company Closing in Silver Spring, MD. Great condition. Serious inquiries only.",
+      "city": "Silver Spring, MD",
+      "phone": "(301) 555-8963",
+      "created": "April 8, 2026",
+      "updated": "July 19, 2026",
+      "expires": "October 18, 2027",
+      "views": "2233",
+      "description": "Prime Title Company Closing located in Silver Spring, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30710",
+      "sub": "real-estate-services",
+      "title": "Appraisal Service",
+      "price": "$1,125,830",
+      "summary": "Appraisal Service in Bethesda, MD. Great condition. Serious inquiries only.",
+      "city": "Bethesda, MD",
+      "phone": "(240) 555-8970",
+      "created": "July 19, 2026",
+      "updated": "October 2, 2026",
+      "expires": "January 1, 2027",
+      "views": "2370",
+      "description": "Prime Appraisal Service located in Bethesda, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30711",
+      "sub": "real-estate-services",
+      "title": "Property Tax Appeal",
+      "price": "$1,125,903",
+      "summary": "Property Tax Appeal in Hagerstown, MD. Great condition. Serious inquiries only.",
+      "city": "Hagerstown, MD",
+      "phone": "(302) 555-8977",
+      "created": "October 2, 2026",
+      "updated": "January 13, 2026",
+      "expires": "April 12, 2027",
+      "views": "2507",
+      "description": "Prime Property Tax Appeal located in Hagerstown, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30712",
+      "sub": "real-estate-services",
+      "title": "Buyer Agent Consultation",
+      "price": "$1,125,976",
+      "summary": "Buyer Agent Consultation in Dundalk, MD. Great condition. Serious inquiries only.",
+      "city": "Dundalk, MD",
+      "phone": "(717) 555-8984",
+      "created": "January 13, 2026",
+      "updated": "April 24, 2026",
+      "expires": "July 23, 2027",
+      "views": "2644",
+      "description": "Prime Buyer Agent Consultation located in Dundalk, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30713",
+      "sub": "real-estate-services",
+      "title": "Seller Agent Listing Service",
+      "price": "$1,126,049",
+      "summary": "Seller Agent Listing Service in Gaithersburg, MD. Great condition. Serious inquiries only.",
+      "city": "Gaithersburg, MD",
+      "phone": "(202) 555-8991",
+      "created": "April 24, 2026",
+      "updated": "July 7, 2026",
+      "expires": "October 6, 2027",
+      "views": "2781",
+      "description": "Prime Seller Agent Listing Service located in Gaithersburg, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30800",
+      "sub": "time-shares",
+      "title": "Florida Beach Timeshare Week",
+      "price": "$1,132,400",
+      "summary": "Florida Beach Timeshare Week in Baltimore, MD. Great condition. Serious inquiries only.",
+      "city": "Baltimore, MD",
+      "phone": "(240) 555-9600",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "4700",
+      "description": "Prime Florida Beach Timeshare Week located in Baltimore, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30801",
+      "sub": "time-shares",
+      "title": "Mountain Resort Timeshare",
+      "price": "$1,132,473",
+      "summary": "Mountain Resort Timeshare in Columbia, MD. Great condition. Serious inquiries only.",
+      "city": "Columbia, MD",
+      "phone": "(302) 555-9607",
+      "created": "April 12, 2026",
+      "updated": "July 23, 2026",
+      "expires": "October 22, 2027",
+      "views": "4837",
+      "description": "Prime Mountain Resort Timeshare located in Columbia, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30802",
+      "sub": "time-shares",
+      "title": "Hawaii Timeshare Bi-Annual",
+      "price": "$1,132,546",
+      "summary": "Hawaii Timeshare Bi-Annual in Annapolis, MD. Great condition. Serious inquiries only.",
+      "city": "Annapolis, MD",
+      "phone": "(717) 555-9614",
+      "created": "July 23, 2026",
+      "updated": "October 6, 2026",
+      "expires": "January 5, 2027",
+      "views": "4974",
+      "description": "Prime Hawaii Timeshare Bi-Annual located in Annapolis, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30803",
+      "sub": "time-shares",
+      "title": "Ski Resort Timeshare Season",
+      "price": "$1,132,619",
+      "summary": "Ski Resort Timeshare Season in Frederick, MD. Great condition. Serious inquiries only.",
+      "city": "Frederick, MD",
+      "phone": "(202) 555-9621",
+      "created": "October 6, 2026",
+      "updated": "January 17, 2026",
+      "expires": "April 16, 2027",
+      "views": "111",
+      "description": "Prime Ski Resort Timeshare Season located in Frederick, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30804",
+      "sub": "time-shares",
+      "title": "Cruise Timeshare Exchange",
+      "price": "$1,132,692",
+      "summary": "Cruise Timeshare Exchange in Towson, MD. Great condition. Serious inquiries only.",
+      "city": "Towson, MD",
+      "phone": "(410) 555-9628",
+      "created": "January 17, 2026",
+      "updated": "April 28, 2026",
+      "expires": "July 27, 2027",
+      "views": "248",
+      "description": "Prime Cruise Timeshare Exchange located in Towson, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30805",
+      "sub": "time-shares",
+      "title": "Lake Timeshare Summer",
+      "price": "$1,132,765",
+      "summary": "Lake Timeshare Summer in Rockville, MD. Great condition. Serious inquiries only.",
+      "city": "Rockville, MD",
+      "phone": "(301) 555-9635",
+      "created": "April 28, 2026",
+      "updated": "July 11, 2026",
+      "expires": "October 10, 2027",
+      "views": "385",
+      "description": "Prime Lake Timeshare Summer located in Rockville, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30806",
+      "sub": "time-shares",
+      "title": "City Timeshare Monthly",
+      "price": "$1,132,838",
+      "summary": "City Timeshare Monthly in Glen Burnie, MD. Great condition. Serious inquiries only.",
+      "city": "Glen Burnie, MD",
+      "phone": "(240) 555-9642",
+      "created": "July 11, 2026",
+      "updated": "October 22, 2026",
+      "expires": "January 21, 2027",
+      "views": "522",
+      "description": "Prime City Timeshare Monthly located in Glen Burnie, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30807",
+      "sub": "time-shares",
+      "title": "International Timeshare",
+      "price": "$1,132,911",
+      "summary": "International Timeshare in Ellicott City, MD. Great condition. Serious inquiries only.",
+      "city": "Ellicott City, MD",
+      "phone": "(302) 555-9649",
+      "created": "October 22, 2026",
+      "updated": "January 5, 2026",
+      "expires": "April 4, 2027",
+      "views": "659",
+      "description": "Prime International Timeshare located in Ellicott City, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30808",
+      "sub": "time-shares",
+      "title": "Golf Resort Timeshare",
+      "price": "$1,132,984",
+      "summary": "Golf Resort Timeshare in Catonsville, MD. Great condition. Serious inquiries only.",
+      "city": "Catonsville, MD",
+      "phone": "(717) 555-9656",
+      "created": "January 5, 2026",
+      "updated": "April 16, 2026",
+      "expires": "July 15, 2027",
+      "views": "796",
+      "description": "Prime Golf Resort Timeshare located in Catonsville, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30809",
+      "sub": "time-shares",
+      "title": "Camping Timeshare Annual",
+      "price": "$1,133,057",
+      "summary": "Camping Timeshare Annual in Silver Spring, MD. Great condition. Serious inquiries only.",
+      "city": "Silver Spring, MD",
+      "phone": "(202) 555-9663",
+      "created": "April 16, 2026",
+      "updated": "July 27, 2026",
+      "expires": "October 26, 2027",
+      "views": "933",
+      "description": "Prime Camping Timeshare Annual located in Silver Spring, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30810",
+      "sub": "time-shares",
+      "title": "Florida Beach Timeshare Week",
+      "price": "$1,133,130",
+      "summary": "Florida Beach Timeshare Week in Bethesda, MD. Great condition. Serious inquiries only.",
+      "city": "Bethesda, MD",
+      "phone": "(410) 555-9670",
+      "created": "July 27, 2026",
+      "updated": "October 10, 2026",
+      "expires": "January 9, 2027",
+      "views": "1070",
+      "description": "Prime Florida Beach Timeshare Week located in Bethesda, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30811",
+      "sub": "time-shares",
+      "title": "Mountain Resort Timeshare",
+      "price": "$1,133,203",
+      "summary": "Mountain Resort Timeshare in Hagerstown, MD. Great condition. Serious inquiries only.",
+      "city": "Hagerstown, MD",
+      "phone": "(301) 555-9677",
+      "created": "October 10, 2026",
+      "updated": "January 21, 2026",
+      "expires": "April 20, 2027",
+      "views": "1207",
+      "description": "Prime Mountain Resort Timeshare located in Hagerstown, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30812",
+      "sub": "time-shares",
+      "title": "Hawaii Timeshare Bi-Annual",
+      "price": "$1,133,276",
+      "summary": "Hawaii Timeshare Bi-Annual in Dundalk, MD. Great condition. Serious inquiries only.",
+      "city": "Dundalk, MD",
+      "phone": "(240) 555-9684",
+      "created": "January 21, 2026",
+      "updated": "April 4, 2026",
+      "expires": "July 3, 2027",
+      "views": "1344",
+      "description": "Prime Hawaii Timeshare Bi-Annual located in Dundalk, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30813",
+      "sub": "time-shares",
+      "title": "Ski Resort Timeshare Season",
+      "price": "$1,133,349",
+      "summary": "Ski Resort Timeshare Season in Gaithersburg, MD. Great condition. Serious inquiries only.",
+      "city": "Gaithersburg, MD",
+      "phone": "(302) 555-9691",
+      "created": "April 4, 2026",
+      "updated": "July 15, 2026",
+      "expires": "October 14, 2027",
+      "views": "1481",
+      "description": "Prime Ski Resort Timeshare Season located in Gaithersburg, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30900",
+      "sub": "townhomes-for-sale",
+      "title": "3BR Townhome Garage End Unit",
+      "price": "$1,139,700",
+      "summary": "3BR Townhome Garage End Unit in Baltimore, MD. Great condition. Serious inquiries only.",
+      "city": "Baltimore, MD",
+      "phone": "(410) 555-1300",
+      "created": "January 9, 2026",
+      "updated": "April 20, 2026",
+      "expires": "July 19, 2027",
+      "views": "3400",
+      "description": "Prime 3BR Townhome Garage End Unit located in Baltimore, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30901",
+      "sub": "townhomes-for-sale",
+      "title": "2BR Townhome Modern Finishes",
+      "price": "$1,139,773",
+      "summary": "2BR Townhome Modern Finishes in Columbia, MD. Great condition. Serious inquiries only.",
+      "city": "Columbia, MD",
+      "phone": "(301) 555-1307",
+      "created": "April 20, 2026",
+      "updated": "July 3, 2026",
+      "expires": "October 2, 2027",
+      "views": "3537",
+      "description": "Prime 2BR Townhome Modern Finishes located in Columbia, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30902",
+      "sub": "townhomes-for-sale",
+      "title": "4BR Townhome Family Size",
+      "price": "$1,139,846",
+      "summary": "4BR Townhome Family Size in Annapolis, MD. Great condition. Serious inquiries only.",
+      "city": "Annapolis, MD",
+      "phone": "(240) 555-1314",
+      "created": "July 3, 2026",
+      "updated": "October 14, 2026",
+      "expires": "January 13, 2027",
+      "views": "3674",
+      "description": "Prime 4BR Townhome Family Size located in Annapolis, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30903",
+      "sub": "townhomes-for-sale",
+      "title": "3BR Townhome Near Metro",
+      "price": "$1,139,919",
+      "summary": "3BR Townhome Near Metro in Frederick, MD. Great condition. Serious inquiries only.",
+      "city": "Frederick, MD",
+      "phone": "(302) 555-1321",
+      "created": "October 14, 2026",
+      "updated": "January 25, 2026",
+      "expires": "April 24, 2027",
+      "views": "3811",
+      "description": "Prime 3BR Townhome Near Metro located in Frederick, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30904",
+      "sub": "townhomes-for-sale",
+      "title": "2BR Townhome Affordable",
+      "price": "$1,139,992",
+      "summary": "2BR Townhome Affordable in Towson, MD. Great condition. Serious inquiries only.",
+      "city": "Towson, MD",
+      "phone": "(717) 555-1328",
+      "created": "January 25, 2026",
+      "updated": "April 8, 2026",
+      "expires": "July 7, 2027",
+      "views": "3948",
+      "description": "Prime 2BR Townhome Affordable located in Towson, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30905",
+      "sub": "townhomes-for-sale",
+      "title": "3BR Townhome Pool Community",
+      "price": "$1,140,065",
+      "summary": "3BR Townhome Pool Community in Rockville, MD. Great condition. Serious inquiries only.",
+      "city": "Rockville, MD",
+      "phone": "(202) 555-1335",
+      "created": "April 8, 2026",
+      "updated": "July 19, 2026",
+      "expires": "October 18, 2027",
+      "views": "4085",
+      "description": "Prime 3BR Townhome Pool Community located in Rockville, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30906",
+      "sub": "townhomes-for-sale",
+      "title": "2BR Townhome New Build",
+      "price": "$1,140,138",
+      "summary": "2BR Townhome New Build in Glen Burnie, MD. Great condition. Serious inquiries only.",
+      "city": "Glen Burnie, MD",
+      "phone": "(410) 555-1342",
+      "created": "July 19, 2026",
+      "updated": "October 2, 2026",
+      "expires": "January 1, 2027",
+      "views": "4222",
+      "description": "Prime 2BR Townhome New Build located in Glen Burnie, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30907",
+      "sub": "townhomes-for-sale",
+      "title": "4BR Townhome Basement",
+      "price": "$1,140,211",
+      "summary": "4BR Townhome Basement in Ellicott City, MD. Great condition. Serious inquiries only.",
+      "city": "Ellicott City, MD",
+      "phone": "(301) 555-1349",
+      "created": "October 2, 2026",
+      "updated": "January 13, 2026",
+      "expires": "April 12, 2027",
+      "views": "4359",
+      "description": "Prime 4BR Townhome Basement located in Ellicott City, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30908",
+      "sub": "townhomes-for-sale",
+      "title": "3BR Townhome Water View",
+      "price": "$1,140,284",
+      "summary": "3BR Townhome Water View in Catonsville, MD. Great condition. Serious inquiries only.",
+      "city": "Catonsville, MD",
+      "phone": "(240) 555-1356",
+      "created": "January 13, 2026",
+      "updated": "April 24, 2026",
+      "expires": "July 23, 2027",
+      "views": "4496",
+      "description": "Prime 3BR Townhome Water View located in Catonsville, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30909",
+      "sub": "townhomes-for-sale",
+      "title": "2BR Townhome Walkable Location",
+      "price": "$1,140,357",
+      "summary": "2BR Townhome Walkable Location in Silver Spring, MD. Great condition. Serious inquiries only.",
+      "city": "Silver Spring, MD",
+      "phone": "(302) 555-1363",
+      "created": "April 24, 2026",
+      "updated": "July 7, 2026",
+      "expires": "October 6, 2027",
+      "views": "4633",
+      "description": "Prime 2BR Townhome Walkable Location located in Silver Spring, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30910",
+      "sub": "townhomes-for-sale",
+      "title": "3BR Townhome Garage End Unit",
+      "price": "$1,140,430",
+      "summary": "3BR Townhome Garage End Unit in Bethesda, MD. Great condition. Serious inquiries only.",
+      "city": "Bethesda, MD",
+      "phone": "(717) 555-1370",
+      "created": "July 7, 2026",
+      "updated": "October 18, 2026",
+      "expires": "January 17, 2027",
+      "views": "4770",
+      "description": "Prime 3BR Townhome Garage End Unit located in Bethesda, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30911",
+      "sub": "townhomes-for-sale",
+      "title": "2BR Townhome Modern Finishes",
+      "price": "$1,140,503",
+      "summary": "2BR Townhome Modern Finishes in Hagerstown, MD. Great condition. Serious inquiries only.",
+      "city": "Hagerstown, MD",
+      "phone": "(202) 555-1377",
+      "created": "October 18, 2026",
+      "updated": "January 1, 2026",
+      "expires": "April 28, 2027",
+      "views": "4907",
+      "description": "Prime 2BR Townhome Modern Finishes located in Hagerstown, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30912",
+      "sub": "townhomes-for-sale",
+      "title": "4BR Townhome Family Size",
+      "price": "$1,140,576",
+      "summary": "4BR Townhome Family Size in Dundalk, MD. Great condition. Serious inquiries only.",
+      "city": "Dundalk, MD",
+      "phone": "(410) 555-1384",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "5044",
+      "description": "Prime 4BR Townhome Family Size located in Dundalk, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen30913",
+      "sub": "townhomes-for-sale",
+      "title": "3BR Townhome Near Metro",
+      "price": "$1,140,649",
+      "summary": "3BR Townhome Near Metro in Gaithersburg, MD. Great condition. Serious inquiries only.",
+      "city": "Gaithersburg, MD",
+      "phone": "(301) 555-1391",
+      "created": "April 12, 2026",
+      "updated": "July 23, 2026",
+      "expires": "October 22, 2027",
+      "views": "181",
+      "description": "Prime 3BR Townhome Near Metro located in Gaithersburg, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen31000",
+      "sub": "vacation-homes",
+      "title": "Beach House Oceanfront",
+      "price": "$1,147,000",
+      "summary": "Beach House Oceanfront in Baltimore, MD. Great condition. Serious inquiries only.",
+      "city": "Baltimore, MD",
+      "phone": "(717) 555-2000",
+      "created": "January 17, 2026",
+      "updated": "April 28, 2026",
+      "expires": "July 27, 2027",
+      "views": "2100",
+      "description": "Prime Beach House Oceanfront located in Baltimore, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen31001",
+      "sub": "vacation-homes",
+      "title": "Mountain Cabin Retreat",
+      "price": "$1,147,073",
+      "summary": "Mountain Cabin Retreat in Columbia, MD. Great condition. Serious inquiries only.",
+      "city": "Columbia, MD",
+      "phone": "(202) 555-2007",
+      "created": "April 28, 2026",
+      "updated": "July 11, 2026",
+      "expires": "October 10, 2027",
+      "views": "2237",
+      "description": "Prime Mountain Cabin Retreat located in Columbia, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen31002",
+      "sub": "vacation-homes",
+      "title": "Lake House Waterfront",
+      "price": "$1,147,146",
+      "summary": "Lake House Waterfront in Annapolis, MD. Great condition. Serious inquiries only.",
+      "city": "Annapolis, MD",
+      "phone": "(410) 555-2014",
+      "created": "July 11, 2026",
+      "updated": "October 22, 2026",
+      "expires": "January 21, 2027",
+      "views": "2374",
+      "description": "Prime Lake House Waterfront located in Annapolis, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen31003",
+      "sub": "vacation-homes",
+      "title": "Ski Chalet Slopeside",
+      "price": "$1,147,219",
+      "summary": "Ski Chalet Slopeside in Frederick, MD. Great condition. Serious inquiries only.",
+      "city": "Frederick, MD",
+      "phone": "(301) 555-2021",
+      "created": "October 22, 2026",
+      "updated": "January 5, 2026",
+      "expires": "April 4, 2027",
+      "views": "2511",
+      "description": "Prime Ski Chalet Slopeside located in Frederick, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen31004",
+      "sub": "vacation-homes",
+      "title": "Island Cottage Tropical",
+      "price": "$1,147,292",
+      "summary": "Island Cottage Tropical in Towson, MD. Great condition. Serious inquiries only.",
+      "city": "Towson, MD",
+      "phone": "(240) 555-2028",
+      "created": "January 5, 2026",
+      "updated": "April 16, 2026",
+      "expires": "July 15, 2027",
+      "views": "2648",
+      "description": "Prime Island Cottage Tropical located in Towson, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen31005",
+      "sub": "vacation-homes",
+      "title": "Desert Villa Pool",
+      "price": "$1,147,365",
+      "summary": "Desert Villa Pool in Rockville, MD. Great condition. Serious inquiries only.",
+      "city": "Rockville, MD",
+      "phone": "(302) 555-2035",
+      "created": "April 16, 2026",
+      "updated": "July 27, 2026",
+      "expires": "October 26, 2027",
+      "views": "2785",
+      "description": "Prime Desert Villa Pool located in Rockville, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen31006",
+      "sub": "vacation-homes",
+      "title": "River House Fishing",
+      "price": "$1,147,438",
+      "summary": "River House Fishing in Glen Burnie, MD. Great condition. Serious inquiries only.",
+      "city": "Glen Burnie, MD",
+      "phone": "(717) 555-2042",
+      "created": "July 27, 2026",
+      "updated": "October 10, 2026",
+      "expires": "January 9, 2027",
+      "views": "2922",
+      "description": "Prime River House Fishing located in Glen Burnie, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen31007",
+      "sub": "vacation-homes",
+      "title": "Historic Inn B&B",
+      "price": "$1,147,511",
+      "summary": "Historic Inn B&B in Ellicott City, MD. Great condition. Serious inquiries only.",
+      "city": "Ellicott City, MD",
+      "phone": "(202) 555-2049",
+      "created": "October 10, 2026",
+      "updated": "January 21, 2026",
+      "expires": "April 20, 2027",
+      "views": "3059",
+      "description": "Prime Historic Inn B&B located in Ellicott City, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen31008",
+      "sub": "vacation-homes",
+      "title": "Vineyard Estate Cottage",
+      "price": "$1,147,584",
+      "summary": "Vineyard Estate Cottage in Catonsville, MD. Great condition. Serious inquiries only.",
+      "city": "Catonsville, MD",
+      "phone": "(410) 555-2056",
+      "created": "January 21, 2026",
+      "updated": "April 4, 2026",
+      "expires": "July 3, 2027",
+      "views": "3196",
+      "description": "Prime Vineyard Estate Cottage located in Catonsville, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen31009",
+      "sub": "vacation-homes",
+      "title": "National Park Cabin",
+      "price": "$1,147,657",
+      "summary": "National Park Cabin in Silver Spring, MD. Great condition. Serious inquiries only.",
+      "city": "Silver Spring, MD",
+      "phone": "(301) 555-2063",
+      "created": "April 4, 2026",
+      "updated": "July 15, 2026",
+      "expires": "October 14, 2027",
+      "views": "3333",
+      "description": "Prime National Park Cabin located in Silver Spring, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen31010",
+      "sub": "vacation-homes",
+      "title": "Beach House Oceanfront",
+      "price": "$1,147,730",
+      "summary": "Beach House Oceanfront in Bethesda, MD. Great condition. Serious inquiries only.",
+      "city": "Bethesda, MD",
+      "phone": "(240) 555-2070",
+      "created": "July 15, 2026",
+      "updated": "October 26, 2026",
+      "expires": "January 25, 2027",
+      "views": "3470",
+      "description": "Prime Beach House Oceanfront located in Bethesda, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen31011",
+      "sub": "vacation-homes",
+      "title": "Mountain Cabin Retreat",
+      "price": "$1,147,803",
+      "summary": "Mountain Cabin Retreat in Hagerstown, MD. Great condition. Serious inquiries only.",
+      "city": "Hagerstown, MD",
+      "phone": "(302) 555-2077",
+      "created": "October 26, 2026",
+      "updated": "January 9, 2026",
+      "expires": "April 8, 2027",
+      "views": "3607",
+      "description": "Prime Mountain Cabin Retreat located in Hagerstown, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen31012",
+      "sub": "vacation-homes",
+      "title": "Lake House Waterfront",
+      "price": "$1,147,876",
+      "summary": "Lake House Waterfront in Dundalk, MD. Great condition. Serious inquiries only.",
+      "city": "Dundalk, MD",
+      "phone": "(717) 555-2084",
+      "created": "January 9, 2026",
+      "updated": "April 20, 2026",
+      "expires": "July 19, 2027",
+      "views": "3744",
+      "description": "Prime Lake House Waterfront located in Dundalk, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen31013",
+      "sub": "vacation-homes",
+      "title": "Ski Chalet Slopeside",
+      "price": "$1,147,949",
+      "summary": "Ski Chalet Slopeside in Gaithersburg, MD. Great condition. Serious inquiries only.",
+      "city": "Gaithersburg, MD",
+      "phone": "(202) 555-2091",
+      "created": "April 20, 2026",
+      "updated": "July 3, 2026",
+      "expires": "October 2, 2027",
+      "views": "3881",
+      "description": "Prime Ski Chalet Slopeside located in Gaithersburg, MD. Excellent condition and great location. A must-see property. Contact agent for more information and to schedule a private showing.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00000",
+      "sub": "commercial-real-estate",
+      "title": "Birmingham Sample Listing 1",
+      "price": "$16183",
+      "summary": "Sample listing in Birmingham, AL. Great condition. Contact for details.",
+      "city": "Birmingham, AL",
+      "phone": "(555) 555-1145",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "475",
+      "description": "Sample listing available in Birmingham, AL. Contact for more details.",
+      "locations": [
+        "birmingham",
+        "alabama",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00001",
+      "sub": "commercial-real-estate",
+      "title": "Birmingham Sample Listing 2",
+      "price": "$16279",
+      "summary": "Sample listing in Birmingham, AL. Great condition. Contact for details.",
+      "city": "Birmingham, AL",
+      "phone": "(555) 555-1146",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "179",
+      "description": "Sample listing available in Birmingham, AL. Contact for more details.",
+      "locations": [
+        "birmingham",
+        "alabama",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00002",
+      "sub": "commercial-real-estate",
+      "title": "Birmingham Sample Listing 3",
+      "price": "$45716",
+      "summary": "Sample listing in Birmingham, AL. Great condition. Contact for details.",
+      "city": "Birmingham, AL",
+      "phone": "(555) 555-1147",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "823",
+      "description": "Sample listing available in Birmingham, AL. Contact for more details.",
+      "locations": [
+        "birmingham",
+        "alabama",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00003",
+      "sub": "commercial-real-estate",
+      "title": "Atlanta Sample Listing 1",
+      "price": "$18854",
+      "summary": "Sample listing in Atlanta, GA. Great condition. Contact for details.",
+      "city": "Atlanta, GA",
+      "phone": "(555) 555-1148",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "822",
+      "description": "Sample listing available in Atlanta, GA. Contact for more details.",
+      "locations": [
+        "atlanta",
+        "georgia",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00004",
+      "sub": "commercial-real-estate",
+      "title": "Atlanta Sample Listing 2",
+      "price": "$35921",
+      "summary": "Sample listing in Atlanta, GA. Great condition. Contact for details.",
+      "city": "Atlanta, GA",
+      "phone": "(555) 555-1149",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "446",
+      "description": "Sample listing available in Atlanta, GA. Contact for more details.",
+      "locations": [
+        "atlanta",
+        "georgia",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00005",
+      "sub": "commercial-real-estate",
+      "title": "Atlanta Sample Listing 3",
+      "price": "$25461",
+      "summary": "Sample listing in Atlanta, GA. Great condition. Contact for details.",
+      "city": "Atlanta, GA",
+      "phone": "(555) 555-1150",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "678",
+      "description": "Sample listing available in Atlanta, GA. Contact for more details.",
+      "locations": [
+        "atlanta",
+        "georgia",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00006",
+      "sub": "commercial-real-estate",
+      "title": "Austin Sample Listing 1",
+      "price": "$9303",
+      "summary": "Sample listing in Austin, TX. Great condition. Contact for details.",
+      "city": "Austin, TX",
+      "phone": "(555) 555-1151",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "877",
+      "description": "Sample listing available in Austin, TX. Contact for more details.",
+      "locations": [
+        "austin",
+        "texas",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00007",
+      "sub": "commercial-real-estate",
+      "title": "Austin Sample Listing 2",
+      "price": "$27111",
+      "summary": "Sample listing in Austin, TX. Great condition. Contact for details.",
+      "city": "Austin, TX",
+      "phone": "(555) 555-1152",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "830",
+      "description": "Sample listing available in Austin, TX. Contact for more details.",
+      "locations": [
+        "austin",
+        "texas",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00008",
+      "sub": "commercial-real-estate",
+      "title": "Austin Sample Listing 3",
+      "price": "$39840",
+      "summary": "Sample listing in Austin, TX. Great condition. Contact for details.",
+      "city": "Austin, TX",
+      "phone": "(555) 555-1153",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "279",
+      "description": "Sample listing available in Austin, TX. Contact for more details.",
+      "locations": [
+        "austin",
+        "texas",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00009",
+      "sub": "commercial-real-estate",
+      "title": "Boston Sample Listing 1",
+      "price": "$13519",
+      "summary": "Sample listing in Boston, MA. Great condition. Contact for details.",
+      "city": "Boston, MA",
+      "phone": "(555) 555-1154",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "34",
+      "description": "Sample listing available in Boston, MA. Contact for more details.",
+      "locations": [
+        "boston",
+        "massachusetts",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00010",
+      "sub": "commercial-real-estate",
+      "title": "Boston Sample Listing 2",
+      "price": "$39943",
+      "summary": "Sample listing in Boston, MA. Great condition. Contact for details.",
+      "city": "Boston, MA",
+      "phone": "(555) 555-1155",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "303",
+      "description": "Sample listing available in Boston, MA. Contact for more details.",
+      "locations": [
+        "boston",
+        "massachusetts",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00011",
+      "sub": "commercial-real-estate",
+      "title": "Boston Sample Listing 3",
+      "price": "$2533",
+      "summary": "Sample listing in Boston, MA. Great condition. Contact for details.",
+      "city": "Boston, MA",
+      "phone": "(555) 555-1156",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "359",
+      "description": "Sample listing available in Boston, MA. Contact for more details.",
+      "locations": [
+        "boston",
+        "massachusetts",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00012",
+      "sub": "commercial-real-estate",
+      "title": "Chicago Sample Listing 1",
+      "price": "$26140",
+      "summary": "Sample listing in Chicago, IL. Great condition. Contact for details.",
+      "city": "Chicago, IL",
+      "phone": "(555) 555-1157",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "913",
+      "description": "Sample listing available in Chicago, IL. Contact for more details.",
+      "locations": [
+        "chicago",
+        "illinois",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00013",
+      "sub": "commercial-real-estate",
+      "title": "Chicago Sample Listing 2",
+      "price": "$28293",
+      "summary": "Sample listing in Chicago, IL. Great condition. Contact for details.",
+      "city": "Chicago, IL",
+      "phone": "(555) 555-1158",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "361",
+      "description": "Sample listing available in Chicago, IL. Contact for more details.",
+      "locations": [
+        "chicago",
+        "illinois",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00014",
+      "sub": "commercial-real-estate",
+      "title": "Chicago Sample Listing 3",
+      "price": "$27058",
+      "summary": "Sample listing in Chicago, IL. Great condition. Contact for details.",
+      "city": "Chicago, IL",
+      "phone": "(555) 555-1159",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "949",
+      "description": "Sample listing available in Chicago, IL. Contact for more details.",
+      "locations": [
+        "chicago",
+        "illinois",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00015",
+      "sub": "commercial-real-estate",
+      "title": "Denver Sample Listing 1",
+      "price": "$31430",
+      "summary": "Sample listing in Denver, CO. Great condition. Contact for details.",
+      "city": "Denver, CO",
+      "phone": "(555) 555-1160",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "512",
+      "description": "Sample listing available in Denver, CO. Contact for more details.",
+      "locations": [
+        "denver",
+        "colorado",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00016",
+      "sub": "commercial-real-estate",
+      "title": "Denver Sample Listing 2",
+      "price": "$6145",
+      "summary": "Sample listing in Denver, CO. Great condition. Contact for details.",
+      "city": "Denver, CO",
+      "phone": "(555) 555-1161",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "15",
+      "description": "Sample listing available in Denver, CO. Contact for more details.",
+      "locations": [
+        "denver",
+        "colorado",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00017",
+      "sub": "commercial-real-estate",
+      "title": "Denver Sample Listing 3",
+      "price": "$23876",
+      "summary": "Sample listing in Denver, CO. Great condition. Contact for details.",
+      "city": "Denver, CO",
+      "phone": "(555) 555-1162",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "432",
+      "description": "Sample listing available in Denver, CO. Contact for more details.",
+      "locations": [
+        "denver",
+        "colorado",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00018",
+      "sub": "commercial-real-estate",
+      "title": "Houston Sample Listing 1",
+      "price": "$36931",
+      "summary": "Sample listing in Houston, TX. Great condition. Contact for details.",
+      "city": "Houston, TX",
+      "phone": "(555) 555-1163",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "38",
+      "description": "Sample listing available in Houston, TX. Contact for more details.",
+      "locations": [
+        "houston",
+        "texas",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00019",
+      "sub": "commercial-real-estate",
+      "title": "Houston Sample Listing 2",
+      "price": "$12405",
+      "summary": "Sample listing in Houston, TX. Great condition. Contact for details.",
+      "city": "Houston, TX",
+      "phone": "(555) 555-1164",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "525",
+      "description": "Sample listing available in Houston, TX. Contact for more details.",
+      "locations": [
+        "houston",
+        "texas",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00020",
+      "sub": "commercial-real-estate",
+      "title": "Houston Sample Listing 3",
+      "price": "$22196",
+      "summary": "Sample listing in Houston, TX. Great condition. Contact for details.",
+      "city": "Houston, TX",
+      "phone": "(555) 555-1165",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "874",
+      "description": "Sample listing available in Houston, TX. Contact for more details.",
+      "locations": [
+        "houston",
+        "texas",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00021",
+      "sub": "commercial-real-estate",
+      "title": "Las Vegas Sample Listing 1",
+      "price": "$38090",
+      "summary": "Sample listing in Las Vegas, NV. Great condition. Contact for details.",
+      "city": "Las Vegas, NV",
+      "phone": "(555) 555-1166",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "438",
+      "description": "Sample listing available in Las Vegas, NV. Contact for more details.",
+      "locations": [
+        "las-vegas",
+        "nevada",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00022",
+      "sub": "commercial-real-estate",
+      "title": "Las Vegas Sample Listing 2",
+      "price": "$33871",
+      "summary": "Sample listing in Las Vegas, NV. Great condition. Contact for details.",
+      "city": "Las Vegas, NV",
+      "phone": "(555) 555-1167",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "834",
+      "description": "Sample listing available in Las Vegas, NV. Contact for more details.",
+      "locations": [
+        "las-vegas",
+        "nevada",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00023",
+      "sub": "commercial-real-estate",
+      "title": "Las Vegas Sample Listing 3",
+      "price": "$20871",
+      "summary": "Sample listing in Las Vegas, NV. Great condition. Contact for details.",
+      "city": "Las Vegas, NV",
+      "phone": "(555) 555-1168",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "736",
+      "description": "Sample listing available in Las Vegas, NV. Contact for more details.",
+      "locations": [
+        "las-vegas",
+        "nevada",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00024",
+      "sub": "commercial-real-estate",
+      "title": "Miami Sample Listing 1",
+      "price": "$14620",
+      "summary": "Sample listing in Miami, FL. Great condition. Contact for details.",
+      "city": "Miami, FL",
+      "phone": "(555) 555-1169",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "417",
+      "description": "Sample listing available in Miami, FL. Contact for more details.",
+      "locations": [
+        "miami",
+        "florida",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00025",
+      "sub": "commercial-real-estate",
+      "title": "Miami Sample Listing 2",
+      "price": "$16574",
+      "summary": "Sample listing in Miami, FL. Great condition. Contact for details.",
+      "city": "Miami, FL",
+      "phone": "(555) 555-1170",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "201",
+      "description": "Sample listing available in Miami, FL. Contact for more details.",
+      "locations": [
+        "miami",
+        "florida",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00026",
+      "sub": "commercial-real-estate",
+      "title": "Miami Sample Listing 3",
+      "price": "$9827",
+      "summary": "Sample listing in Miami, FL. Great condition. Contact for details.",
+      "city": "Miami, FL",
+      "phone": "(555) 555-1171",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "126",
+      "description": "Sample listing available in Miami, FL. Contact for more details.",
+      "locations": [
+        "miami",
+        "florida",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00027",
+      "sub": "commercial-real-estate",
+      "title": "Nashville Sample Listing 1",
+      "price": "$25371",
+      "summary": "Sample listing in Nashville, TN. Great condition. Contact for details.",
+      "city": "Nashville, TN",
+      "phone": "(555) 555-1172",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "478",
+      "description": "Sample listing available in Nashville, TN. Contact for more details.",
+      "locations": [
+        "nashville",
+        "tennessee",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00028",
+      "sub": "commercial-real-estate",
+      "title": "Nashville Sample Listing 2",
+      "price": "$22129",
+      "summary": "Sample listing in Nashville, TN. Great condition. Contact for details.",
+      "city": "Nashville, TN",
+      "phone": "(555) 555-1173",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "472",
+      "description": "Sample listing available in Nashville, TN. Contact for more details.",
+      "locations": [
+        "nashville",
+        "tennessee",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00029",
+      "sub": "commercial-real-estate",
+      "title": "Nashville Sample Listing 3",
+      "price": "$3131",
+      "summary": "Sample listing in Nashville, TN. Great condition. Contact for details.",
+      "city": "Nashville, TN",
+      "phone": "(555) 555-1174",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "243",
+      "description": "Sample listing available in Nashville, TN. Contact for more details.",
+      "locations": [
+        "nashville",
+        "tennessee",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00030",
+      "sub": "commercial-real-estate",
+      "title": "New York City: Manhattan Sample Listing 1",
+      "price": "$35163",
+      "summary": "Sample listing in New York City: Manhattan, NY. Great condition. Contact for details.",
+      "city": "New York City: Manhattan, NY",
+      "phone": "(555) 555-1175",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "923",
+      "description": "Sample listing available in New York City: Manhattan, NY. Contact for more details.",
+      "locations": [
+        "new-york-city-manhattan",
+        "new-york",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00031",
+      "sub": "commercial-real-estate",
+      "title": "New York City: Manhattan Sample Listing 2",
+      "price": "$4862",
+      "summary": "Sample listing in New York City: Manhattan, NY. Great condition. Contact for details.",
+      "city": "New York City: Manhattan, NY",
+      "phone": "(555) 555-1176",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "455",
+      "description": "Sample listing available in New York City: Manhattan, NY. Contact for more details.",
+      "locations": [
+        "new-york-city-manhattan",
+        "new-york",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00032",
+      "sub": "commercial-real-estate",
+      "title": "New York City: Manhattan Sample Listing 3",
+      "price": "$48798",
+      "summary": "Sample listing in New York City: Manhattan, NY. Great condition. Contact for details.",
+      "city": "New York City: Manhattan, NY",
+      "phone": "(555) 555-1177",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "648",
+      "description": "Sample listing available in New York City: Manhattan, NY. Contact for more details.",
+      "locations": [
+        "new-york-city-manhattan",
+        "new-york",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00033",
+      "sub": "commercial-real-estate",
+      "title": "Phoenix Sample Listing 1",
+      "price": "$10851",
+      "summary": "Sample listing in Phoenix, AZ. Great condition. Contact for details.",
+      "city": "Phoenix, AZ",
+      "phone": "(555) 555-1178",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "663",
+      "description": "Sample listing available in Phoenix, AZ. Contact for more details.",
+      "locations": [
+        "phoenix",
+        "arizona",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00034",
+      "sub": "commercial-real-estate",
+      "title": "Phoenix Sample Listing 2",
+      "price": "$14371",
+      "summary": "Sample listing in Phoenix, AZ. Great condition. Contact for details.",
+      "city": "Phoenix, AZ",
+      "phone": "(555) 555-1179",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "853",
+      "description": "Sample listing available in Phoenix, AZ. Contact for more details.",
+      "locations": [
+        "phoenix",
+        "arizona",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00035",
+      "sub": "commercial-real-estate",
+      "title": "Phoenix Sample Listing 3",
+      "price": "$10898",
+      "summary": "Sample listing in Phoenix, AZ. Great condition. Contact for details.",
+      "city": "Phoenix, AZ",
+      "phone": "(555) 555-1180",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "625",
+      "description": "Sample listing available in Phoenix, AZ. Contact for more details.",
+      "locations": [
+        "phoenix",
+        "arizona",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00036",
+      "sub": "commercial-real-estate",
+      "title": "Seattle Sample Listing 1",
+      "price": "$35249",
+      "summary": "Sample listing in Seattle, WA. Great condition. Contact for details.",
+      "city": "Seattle, WA",
+      "phone": "(555) 555-1181",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "616",
+      "description": "Sample listing available in Seattle, WA. Contact for more details.",
+      "locations": [
+        "seattle",
+        "washington",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00037",
+      "sub": "commercial-real-estate",
+      "title": "Seattle Sample Listing 2",
+      "price": "$17334",
+      "summary": "Sample listing in Seattle, WA. Great condition. Contact for details.",
+      "city": "Seattle, WA",
+      "phone": "(555) 555-1182",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "969",
+      "description": "Sample listing available in Seattle, WA. Contact for more details.",
+      "locations": [
+        "seattle",
+        "washington",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00038",
+      "sub": "commercial-real-estate",
+      "title": "Seattle Sample Listing 3",
+      "price": "$35215",
+      "summary": "Sample listing in Seattle, WA. Great condition. Contact for details.",
+      "city": "Seattle, WA",
+      "phone": "(555) 555-1183",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "38",
+      "description": "Sample listing available in Seattle, WA. Contact for more details.",
+      "locations": [
+        "seattle",
+        "washington",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00039",
+      "sub": "commercial-real-estate",
+      "title": "Toronto Sample Listing 1",
+      "price": "$31466",
+      "summary": "Sample listing in Toronto, ON. Great condition. Contact for details.",
+      "city": "Toronto, ON",
+      "phone": "(555) 555-1184",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "52",
+      "description": "Sample listing available in Toronto, ON. Contact for more details.",
+      "locations": [
+        "toronto",
+        "canada"
+      ]
+    },
+    {
+      "id": "est00040",
+      "sub": "commercial-real-estate",
+      "title": "Toronto Sample Listing 2",
+      "price": "$34014",
+      "summary": "Sample listing in Toronto, ON. Great condition. Contact for details.",
+      "city": "Toronto, ON",
+      "phone": "(555) 555-1185",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "267",
+      "description": "Sample listing available in Toronto, ON. Contact for more details.",
+      "locations": [
+        "toronto",
+        "canada"
+      ]
+    },
+    {
+      "id": "est00041",
+      "sub": "commercial-real-estate",
+      "title": "Toronto Sample Listing 3",
+      "price": "$38306",
+      "summary": "Sample listing in Toronto, ON. Great condition. Contact for details.",
+      "city": "Toronto, ON",
+      "phone": "(555) 555-1186",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "193",
+      "description": "Sample listing available in Toronto, ON. Contact for more details.",
+      "locations": [
+        "toronto",
+        "canada"
+      ]
+    },
+    {
+      "id": "est00042",
+      "sub": "commercial-real-estate",
+      "title": "Vancouver Sample Listing 1",
+      "price": "$8101",
+      "summary": "Sample listing in Vancouver, BC. Great condition. Contact for details.",
+      "city": "Vancouver, BC",
+      "phone": "(555) 555-1187",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "692",
+      "description": "Sample listing available in Vancouver, BC. Contact for more details.",
+      "locations": [
+        "vancouver",
+        "canada"
+      ]
+    },
+    {
+      "id": "est00043",
+      "sub": "commercial-real-estate",
+      "title": "Vancouver Sample Listing 2",
+      "price": "$17114",
+      "summary": "Sample listing in Vancouver, BC. Great condition. Contact for details.",
+      "city": "Vancouver, BC",
+      "phone": "(555) 555-1188",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "614",
+      "description": "Sample listing available in Vancouver, BC. Contact for more details.",
+      "locations": [
+        "vancouver",
+        "canada"
+      ]
+    },
+    {
+      "id": "est00044",
+      "sub": "commercial-real-estate",
+      "title": "Vancouver Sample Listing 3",
+      "price": "$20938",
+      "summary": "Sample listing in Vancouver, BC. Great condition. Contact for details.",
+      "city": "Vancouver, BC",
+      "phone": "(555) 555-1189",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "454",
+      "description": "Sample listing available in Vancouver, BC. Contact for more details.",
+      "locations": [
+        "vancouver",
+        "canada"
+      ]
+    },
+    {
+      "id": "est00045",
+      "sub": "commercial-real-estate",
+      "title": "Montreal Sample Listing 1",
+      "price": "$10664",
+      "summary": "Sample listing in Montreal, QC. Great condition. Contact for details.",
+      "city": "Montreal, QC",
+      "phone": "(555) 555-1190",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "942",
+      "description": "Sample listing available in Montreal, QC. Contact for more details.",
+      "locations": [
+        "montreal",
+        "canada"
+      ]
+    },
+    {
+      "id": "est00046",
+      "sub": "commercial-real-estate",
+      "title": "Montreal Sample Listing 2",
+      "price": "$23358",
+      "summary": "Sample listing in Montreal, QC. Great condition. Contact for details.",
+      "city": "Montreal, QC",
+      "phone": "(555) 555-1191",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "43",
+      "description": "Sample listing available in Montreal, QC. Contact for more details.",
+      "locations": [
+        "montreal",
+        "canada"
+      ]
+    },
+    {
+      "id": "est00047",
+      "sub": "commercial-real-estate",
+      "title": "Montreal Sample Listing 3",
+      "price": "$40665",
+      "summary": "Sample listing in Montreal, QC. Great condition. Contact for details.",
+      "city": "Montreal, QC",
+      "phone": "(555) 555-1192",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "598",
+      "description": "Sample listing available in Montreal, QC. Contact for more details.",
+      "locations": [
+        "montreal",
+        "canada"
+      ]
+    },
+    {
+      "id": "est00048",
+      "sub": "homes-for-sale",
+      "title": "San Marcos Sample Listing 1",
+      "price": "$6290",
+      "summary": "Sample listing in San Marcos, TX. Great condition. Contact for details.",
+      "city": "San Marcos, TX",
+      "phone": "(555) 555-155",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "265",
+      "description": "Sample listing available in San Marcos, TX. Contact for more details.",
+      "locations": [
+        "san-marcos",
+        "texas",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00049",
+      "sub": "homes-for-sale",
+      "title": "San Marcos Sample Listing 2",
+      "price": "$8969",
+      "summary": "Sample listing in San Marcos, TX. Great condition. Contact for details.",
+      "city": "San Marcos, TX",
+      "phone": "(555) 555-156",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "660",
+      "description": "Sample listing available in San Marcos, TX. Contact for more details.",
+      "locations": [
+        "san-marcos",
+        "texas",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00050",
+      "sub": "homes-for-sale",
+      "title": "San Marcos Sample Listing 3",
+      "price": "$17390",
+      "summary": "Sample listing in San Marcos, TX. Great condition. Contact for details.",
+      "city": "San Marcos, TX",
+      "phone": "(555) 555-157",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "544",
+      "description": "Sample listing available in San Marcos, TX. Contact for more details.",
+      "locations": [
+        "san-marcos",
+        "texas",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00051",
+      "sub": "homes-for-sale",
+      "title": "Killeen - Temple - Fort Hood Sample Listing 1",
+      "price": "$23679",
+      "summary": "Sample listing in Killeen, TX. Great condition. Contact for details.",
+      "city": "Killeen, TX",
+      "phone": "(555) 555-158",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "474",
+      "description": "Sample listing available in Killeen, TX. Contact for more details.",
+      "locations": [
+        "killeen-temple-fort-hood",
+        "texas",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00052",
+      "sub": "homes-for-sale",
+      "title": "Killeen - Temple - Fort Hood Sample Listing 2",
+      "price": "$38459",
+      "summary": "Sample listing in Killeen, TX. Great condition. Contact for details.",
+      "city": "Killeen, TX",
+      "phone": "(555) 555-159",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "819",
+      "description": "Sample listing available in Killeen, TX. Contact for more details.",
+      "locations": [
+        "killeen-temple-fort-hood",
+        "texas",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00053",
+      "sub": "homes-for-sale",
+      "title": "Killeen - Temple - Fort Hood Sample Listing 3",
+      "price": "$48852",
+      "summary": "Sample listing in Killeen, TX. Great condition. Contact for details.",
+      "city": "Killeen, TX",
+      "phone": "(555) 555-160",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "113",
+      "description": "Sample listing available in Killeen, TX. Contact for more details.",
+      "locations": [
+        "killeen-temple-fort-hood",
+        "texas",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00054",
+      "sub": "homes-for-sale",
+      "title": "Corpus Christi Sample Listing 1",
+      "price": "$2004",
+      "summary": "Sample listing in Corpus Christi, TX. Great condition. Contact for details.",
+      "city": "Corpus Christi, TX",
+      "phone": "(555) 555-161",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "358",
+      "description": "Sample listing available in Corpus Christi, TX. Contact for more details.",
+      "locations": [
+        "corpus-christi",
+        "texas",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00055",
+      "sub": "homes-for-sale",
+      "title": "Corpus Christi Sample Listing 2",
+      "price": "$38544",
+      "summary": "Sample listing in Corpus Christi, TX. Great condition. Contact for details.",
+      "city": "Corpus Christi, TX",
+      "phone": "(555) 555-162",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "548",
+      "description": "Sample listing available in Corpus Christi, TX. Contact for more details.",
+      "locations": [
+        "corpus-christi",
+        "texas",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00056",
+      "sub": "homes-for-sale",
+      "title": "Corpus Christi Sample Listing 3",
+      "price": "$15636",
+      "summary": "Sample listing in Corpus Christi, TX. Great condition. Contact for details.",
+      "city": "Corpus Christi, TX",
+      "phone": "(555) 555-163",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "927",
+      "description": "Sample listing available in Corpus Christi, TX. Contact for more details.",
+      "locations": [
+        "corpus-christi",
+        "texas",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00057",
+      "sub": "homes-for-sale",
+      "title": "Laredo Sample Listing 1",
+      "price": "$32977",
+      "summary": "Sample listing in Laredo, TX. Great condition. Contact for details.",
+      "city": "Laredo, TX",
+      "phone": "(555) 555-164",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "834",
+      "description": "Sample listing available in Laredo, TX. Contact for more details.",
+      "locations": [
+        "laredo",
+        "texas",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00058",
+      "sub": "homes-for-sale",
+      "title": "Laredo Sample Listing 2",
+      "price": "$16166",
+      "summary": "Sample listing in Laredo, TX. Great condition. Contact for details.",
+      "city": "Laredo, TX",
+      "phone": "(555) 555-165",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "561",
+      "description": "Sample listing available in Laredo, TX. Contact for more details.",
+      "locations": [
+        "laredo",
+        "texas",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00059",
+      "sub": "homes-for-sale",
+      "title": "Laredo Sample Listing 3",
+      "price": "$47119",
+      "summary": "Sample listing in Laredo, TX. Great condition. Contact for details.",
+      "city": "Laredo, TX",
+      "phone": "(555) 555-166",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "866",
+      "description": "Sample listing available in Laredo, TX. Contact for more details.",
+      "locations": [
+        "laredo",
+        "texas",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00060",
+      "sub": "homes-for-sale",
+      "title": "College Station Sample Listing 1",
+      "price": "$45582",
+      "summary": "Sample listing in College Station, TX. Great condition. Contact for details.",
+      "city": "College Station, TX",
+      "phone": "(555) 555-167",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "929",
+      "description": "Sample listing available in College Station, TX. Contact for more details.",
+      "locations": [
+        "college-station",
+        "texas",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00061",
+      "sub": "homes-for-sale",
+      "title": "College Station Sample Listing 2",
+      "price": "$35477",
+      "summary": "Sample listing in College Station, TX. Great condition. Contact for details.",
+      "city": "College Station, TX",
+      "phone": "(555) 555-168",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "575",
+      "description": "Sample listing available in College Station, TX. Contact for more details.",
+      "locations": [
+        "college-station",
+        "texas",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00062",
+      "sub": "homes-for-sale",
+      "title": "College Station Sample Listing 3",
+      "price": "$13029",
+      "summary": "Sample listing in College Station, TX. Great condition. Contact for details.",
+      "city": "College Station, TX",
+      "phone": "(555) 555-169",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "891",
+      "description": "Sample listing available in College Station, TX. Contact for more details.",
+      "locations": [
+        "college-station",
+        "texas",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00063",
+      "sub": "homes-for-sale",
+      "title": "Waco Sample Listing 1",
+      "price": "$18981",
+      "summary": "Sample listing in Waco, TX. Great condition. Contact for details.",
+      "city": "Waco, TX",
+      "phone": "(555) 555-170",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "727",
+      "description": "Sample listing available in Waco, TX. Contact for more details.",
+      "locations": [
+        "waco",
+        "texas",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00064",
+      "sub": "homes-for-sale",
+      "title": "Waco Sample Listing 2",
+      "price": "$49249",
+      "summary": "Sample listing in Waco, TX. Great condition. Contact for details.",
+      "city": "Waco, TX",
+      "phone": "(555) 555-171",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "306",
+      "description": "Sample listing available in Waco, TX. Contact for more details.",
+      "locations": [
+        "waco",
+        "texas",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00065",
+      "sub": "homes-for-sale",
+      "title": "Waco Sample Listing 3",
+      "price": "$49804",
+      "summary": "Sample listing in Waco, TX. Great condition. Contact for details.",
+      "city": "Waco, TX",
+      "phone": "(555) 555-172",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "662",
+      "description": "Sample listing available in Waco, TX. Contact for more details.",
+      "locations": [
+        "waco",
+        "texas",
+        "united-states"
+      ]
+    },
+    {
+      "id": "orl30001",
+      "sub": "homes-for-sale",
+      "title": "Modern 3BR Home in College Park",
+      "price": ",000",
+      "summary": "Beautifully updated 3-bedroom home in College Park, Orlando, FL. Move-in ready.",
+      "city": "Orlando, FL",
+      "phone": "(407) 555-2301",
+      "created": "January 25, 2026",
+      "updated": "July 10, 2026",
+      "expires": "January 25, 2027",
+      "views": "512",
+      "description": "Stunning 3-bedroom, 2-bathroom home in the desirable College Park neighborhood of Orlando. Completely renovated with new roof, HVAC, and impact windows. Open concept kitchen with quartz countertops and stainless steel appliances. Gorgeous backyard with mature landscaping and a screened-in porch.",
+      "locations": [
+        "orlando",
+        "florida",
+        "united-states"
+      ]
+    },
+    {
+      "id": "orl30002",
+      "sub": "condos-for-sale",
+      "title": "Downtown Orlando Penthouse Condo",
+      "price": ",000",
+      "summary": "Luxurious penthouse condo in downtown Orlando, FL. Stunning city views.",
+      "city": "Orlando, FL",
+      "phone": "(407) 555-2302",
+      "created": "February 10, 2026",
+      "updated": "August 15, 2026",
+      "expires": "February 10, 2027",
+      "views": "398",
+      "description": "Breathtaking penthouse condo in the heart of downtown Orlando. 2 bedrooms, 2.5 bathrooms, with panoramic city views from the wraparound terrace. Premium finishes include Italian tile, custom cabinetry, and smart home technology. Building amenities include infinity pool, private gym, and valet parking.",
+      "locations": [
+        "orlando",
+        "florida",
+        "united-states"
+      ]
+    },
+    {
+      "id": "orl30003",
+      "sub": "townhomes-for-sale",
+      "title": "New Construction Townhome in Baldwin Park",
+      "price": ",000",
+      "summary": "Brand new townhome in Baldwin Park, Orlando, FL. Modern design and finishes.",
+      "city": "Orlando, FL",
+      "phone": "(407) 555-2303",
+      "created": "April 1, 2026",
+      "updated": "September 20, 2026",
+      "expires": "April 1, 2027",
+      "views": "267",
+      "description": "Newly constructed 3-bedroom, 2.5-bathroom townhome in the vibrant Baldwin Park community. Features include open floor plan, designer kitchen, attached two-car garage, and a private rooftop terrace. Community pool, dog park, and walking trails. Close to downtown Orlando and major highways.",
+      "locations": [
+        "orlando",
+        "florida",
+        "united-states"
+      ]
+    },
+    {
+      "id": "ocl30001",
+      "sub": "homes-for-sale",
+      "title": "Estate Home on 5 Acres in Ocala",
+      "price": "$750,000",
+      "summary": "Luxury 5BR estate on 5 acres in Ocala horse country.",
+      "city": "Ocala, FL",
+      "phone": "(352) 555-4301",
+      "created": "January 5, 2026",
+      "updated": "July 5, 2026",
+      "expires": "January 5, 2027",
+      "views": "567",
+      "description": "Magnificent 5BR estate on 5 acres in Ocala.",
+      "locations": [
+        "ocala",
+        "florida",
+        "united-states"
+      ]
+    },
+    {
+      "id": "ocl30002",
+      "sub": "farms-ranches",
+      "title": "40-Acre Horse Farm in Reddick",
+      "price": "$1,200,000",
+      "summary": "Turnkey 40-acre horse farm in Reddick near Ocala, FL.",
+      "city": "Reddick, FL",
+      "phone": "(352) 555-4302",
+      "created": "March 10, 2026",
+      "updated": "September 10, 2026",
+      "expires": "March 10, 2027",
+      "views": "345",
+      "description": "Premier 40-acre horse farm in Reddick.",
+      "locations": [
+        "ocala",
+        "florida",
+        "united-states"
+      ]
+    },
+    {
+      "id": "ocl30003",
+      "sub": "condos-for-sale",
+      "title": "Downtown Ocala Historic Condo",
+      "price": "$245,000",
+      "summary": "Charming 2BR condo in historic downtown Ocala, FL.",
+      "city": "Ocala, FL",
+      "phone": "(352) 555-4303",
+      "created": "April 15, 2026",
+      "updated": "October 15, 2026",
+      "expires": "April 15, 2027",
+      "views": "198",
+      "description": "Beautifully updated 2BR condo in downtown Ocala.",
+      "locations": [
+        "ocala",
+        "florida",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gnv30001",
+      "sub": "homes-for-sale",
+      "title": "Craftsman Home in Haile Plantation",
+      "price": "$485,000",
+      "summary": "Beautiful 4BR Craftsman in Haile Plantation, Gainesville, FL.",
+      "city": "Gainesville, FL",
+      "phone": "(352) 555-5301",
+      "created": "January 8, 2026",
+      "updated": "July 8, 2026",
+      "expires": "January 8, 2027",
+      "views": "456",
+      "description": "Gorgeous 4BR Craftsman in Haile Plantation.",
+      "locations": [
+        "gainesville",
+        "florida",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gnv30002",
+      "sub": "condos-for-sale",
+      "title": "Luxury Condo near UF Health",
+      "price": "$350,000",
+      "summary": "Modern 2BR condo near UF Health in Gainesville, FL.",
+      "city": "Gainesville, FL",
+      "phone": "(352) 555-5302",
+      "created": "March 12, 2026",
+      "updated": "September 12, 2026",
+      "expires": "March 12, 2027",
+      "views": "234",
+      "description": "Contemporary 2BR condo near UF Health.",
+      "locations": [
+        "gainesville",
+        "florida",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gnv30003",
+      "sub": "land-for-sale",
+      "title": "10 Acres in Newberry, FL",
+      "price": "$210,000",
+      "summary": "10 acres of cleared land near Gainesville, FL.",
+      "city": "Newberry, FL",
+      "phone": "(352) 555-5303",
+      "created": "April 22, 2026",
+      "updated": "October 22, 2026",
+      "expires": "April 22, 2027",
+      "views": "145",
+      "description": "10 acres of land in Newberry near Gainesville.",
+      "locations": [
+        "gainesville",
+        "florida",
+        "united-states"
+      ]
+    },
+    {
+      "id": "jax30001",
+      "sub": "homes-for-sale",
+      "title": "Waterfront Home on the St. Johns River",
+      "price": "$875,000",
+      "summary": "5BR waterfront home in Jacksonville, FL.",
+      "city": "Jacksonville, FL",
+      "phone": "(904) 555-6301",
+      "created": "January 5, 2026",
+      "updated": "July 5, 2026",
+      "expires": "January 5, 2027",
+      "views": "567",
+      "description": "Spectacular 5BR waterfront home on the St. Johns River.",
+      "locations": [
+        "jacksonville",
+        "florida",
+        "united-states"
+      ]
+    },
+    {
+      "id": "jax30002",
+      "sub": "townhomes-for-sale",
+      "title": "New Townhome in Riverside Arts District",
+      "price": "$425,000",
+      "summary": "Modern townhome in Jacksonville Riverside arts district.",
+      "city": "Jacksonville, FL",
+      "phone": "(904) 555-6302",
+      "created": "March 15, 2026",
+      "updated": "September 15, 2026",
+      "expires": "March 15, 2027",
+      "views": "234",
+      "description": "Newly built 3BR townhome in the Riverside Arts District.",
+      "locations": [
+        "jacksonville",
+        "florida",
+        "united-states"
+      ]
+    },
+    {
+      "id": "jax30003",
+      "sub": "condos-for-sale",
+      "title": "Beachfront Condo in Jacksonville Beach",
+      "price": "$520,000",
+      "summary": "2BR beachfront condo in Jacksonville Beach, FL.",
+      "city": "Jacksonville Beach, FL",
+      "phone": "(904) 555-6303",
+      "created": "April 20, 2026",
+      "updated": "October 20, 2026",
+      "expires": "April 20, 2027",
+      "views": "345",
+      "description": "Stunning 2BR beachfront condo in Jacksonville Beach.",
+      "locations": [
+        "jacksonville",
+        "florida",
+        "united-states"
+      ]
+    },
+    {
+      "id": "lak30001",
+      "sub": "homes-for-sale",
+      "title": "Mediterranean Home in Grasslands",
+      "price": "$550,000",
+      "summary": "4BR Mediterranean home in Grasslands, Lakeland, FL.",
+      "city": "Lakeland, FL",
+      "phone": "(863) 555-7301",
+      "created": "January 8, 2026",
+      "updated": "July 8, 2026",
+      "expires": "January 8, 2027",
+      "views": "456",
+      "description": "Elegant 4BR Mediterranean home in Grasslands.",
+      "locations": [
+        "lakeland",
+        "florida",
+        "united-states"
+      ]
+    },
+    {
+      "id": "lak30002",
+      "sub": "condos-for-sale",
+      "title": "Downtown Lakeland Loft Condo",
+      "price": "$285,000",
+      "summary": "Industrial loft condo in downtown Lakeland, FL.",
+      "city": "Lakeland, FL",
+      "phone": "(863) 555-7302",
+      "created": "March 10, 2026",
+      "updated": "September 10, 2026",
+      "expires": "March 10, 2027",
+      "views": "234",
+      "description": "Unique industrial loft condo in downtown Lakeland.",
+      "locations": [
+        "lakeland",
+        "florida",
+        "united-states"
+      ]
+    },
+    {
+      "id": "lak30003",
+      "sub": "land-for-sale",
+      "title": "3 Acres in Lakeland Highlands",
+      "price": "$145,000",
+      "summary": "3 acres of vacant land in Lakeland Highlands, FL.",
+      "city": "Lakeland, FL",
+      "phone": "(863) 555-7303",
+      "created": "April 25, 2026",
+      "updated": "October 25, 2026",
+      "expires": "April 25, 2027",
+      "views": "134",
+      "description": "3 acres of land in Lakeland Highlands.",
+      "locations": [
+        "lakeland",
+        "florida",
+        "united-states"
+      ]
+    },
+    {
+      "id": "spc30001",
+      "sub": "homes-for-sale",
+      "title": "Beachfront Condo in Cocoa Beach",
+      "price": "$350,000",
+      "summary": "2BR/2BA beachfront condo. Ocean views, pool, direct beach access.",
+      "city": "Cocoa Beach, FL",
+      "phone": "(321) 555-0012",
+      "created": "2026-01-15T10:00:00Z",
+      "updated": "2026-01-15T10:00:00Z",
+      "expires": "2026-02-15T10:00:00Z",
+      "views": 89,
+      "description": "Beautiful beachfront condo with stunning ocean views. 2BR/2BA, updated kitchen, impact windows. Resort-style amenities.",
+      "locations": [
+        "space-coast",
+        "florida",
+        "united-states"
+      ]
+    },
+    {
+      "id": "spc30002",
+      "sub": "homes-for-sale",
+      "title": "Melbourne Family Home",
+      "price": "$275,000",
+      "summary": "3BR/2BA family home. Updated, large lot, great neighborhood.",
+      "city": "Melbourne, FL",
+      "phone": "(321) 555-0013",
+      "created": "2026-01-16T10:00:00Z",
+      "updated": "2026-01-16T10:00:00Z",
+      "expires": "2026-02-16T10:00:00Z",
+      "views": 72,
+      "description": "Move-in ready 3BR/2BA home in Melbourne. Updated kitchen and bathrooms, large fenced lot, mature landscaping.",
+      "locations": [
+        "space-coast",
+        "florida",
+        "united-states"
+      ]
+    },
+    {
+      "id": "spc30003",
+      "sub": "land-for-sale",
+      "title": "5 Acres in Titusville",
+      "price": "$85,000",
+      "summary": "5 acres of cleared land. zoned agricultural. Well and septic available.",
+      "city": "Titusville, FL",
+      "phone": "(321) 555-0014",
+      "created": "2026-01-17T10:00:00Z",
+      "updated": "2026-01-17T10:00:00Z",
+      "expires": "2026-02-17T10:00:00Z",
+      "views": 34,
+      "description": "5 acres of cleared land in Titusville. Zoned agricultural, well and septic on site. Great for homesteading.",
+      "locations": [
+        "space-coast",
+        "florida",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00066",
+      "sub": "homes-for-sale",
+      "title": "4BR/3BA Pool Home in Dr. Phillips - $525,000",
+      "price": "$525,000",
+      "summary": "Beautiful 4-bedroom home in the Dr. Phillips community. Pool, updated kitchen, and master suite. Top-rated Orange County schools.",
+      "city": "Tallahassee, FL",
+      "phone": "(850) 555-7095",
+      "created": "June 25, 2026",
+      "updated": "June 26, 2026",
+      "expires": "January 16, 2027",
+      "views": "435",
+      "description": "This stunning 4-bedroom, 3-bathroom home is located in the highly sought-after Dr. Phillips community. The home features a heated swimming pool, an updated kitchen with quartz countertops and soft-close cabinets, and a spacious master suite.\n\nThe open floor plan includes a living room with vaulted ceilings, a dining area, and a family room that opens to the pool deck. The master bedroom is on the first floor with an en-suite bathroom featuring dual vanities, a garden tub, and a separate walk-in shower.\n\nAdditional features include a 2-car garage, indoor laundry, and a fully fenced backyard with mature landscaping. The home is zoned for top-rated Orange County schools including Dr. Phillips High School.\n\nLocated minutes from Restaurant Row, the Orange County National Golf Center, and the 429 Expressway. This is a fantastic value in one of Orlando's most desirable communities.",
+      "locations": [
+        "tallahassee",
+        "fl",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00067",
+      "sub": "condos-for-sale",
+      "title": "2BR/2BA Condo in Lake Eola Heights - $310,000",
+      "price": "$310,000",
+      "summary": "Updated condo in the Lake Eola Heights historic district. Walking distance to Lake Eola Park and downtown Orlando.",
+      "city": "Gainesville, FL",
+      "phone": "(352) 555-3913",
+      "created": "June 19, 2026",
+      "updated": "June 21, 2026",
+      "expires": "January 16, 2027",
+      "views": "148",
+      "description": "This beautifully updated 2-bedroom, 2-bathroom condo is located in the desirable Lake Eola Heights historic district. You can walk to Lake Eola Park, the Farmers Market, and all the restaurants and shops of downtown Orlando.\n\nThe condo features an open floor plan with hardwood floors throughout, an updated kitchen with granite countertops and stainless steel appliances, and a private balcony overlooking the tree-lined street.\n\nThe building amenities include a pool, fitness center, secured entry, and covered parking. The HOA covers water, trash, pest control, and building insurance.\n\nThis is an excellent opportunity to own a piece of Orlando's most walkable neighborhood. Perfect as a primary residence or investment property. The rental history shows strong demand in this area.",
+      "locations": [
+        "gainesville",
+        "fl",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00068",
+      "sub": "townhomes-for-sale",
+      "title": "3BR/2.5BA Townhome in SoDo - $395,000",
+      "price": "$395,000",
+      "summary": "Modern townhome in Orlando's SoDo district. 3 bedrooms, 2-car garage, rooftop terrace. Open floor plan with premium finishes.",
+      "city": "Tallahassee, FL",
+      "phone": "(850) 555-9031",
+      "created": "July 10, 2026",
+      "updated": "July 13, 2026",
+      "expires": "January 16, 2027",
+      "views": "468",
+      "description": "This modern 3-bedroom, 2.5-bathroom townhome is located in Orlando's vibrant SoDo district. The contemporary design features clean lines, high ceilings, and premium finishes throughout.\n\nThe main floor includes an open-concept kitchen, dining, and living area with 10-foot ceilings. The kitchen features quartz countertops, a large waterfall island, and designer fixtures. A powder room and 2-car garage complete the first floor.\n\nThe second floor has three bedrooms, including a master suite with an en-suite bathroom and walk-in closet. The third floor is a private rooftop terrace with views of the Orlando skyline - perfect for entertaining.\n\nLocated near the Amway Center, Orlando City Stadium, and a growing number of restaurants and breweries. Easy access to I-4 and the 408. This is urban living at its finest.",
+      "locations": [
+        "tallahassee",
+        "fl",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00069",
+      "sub": "land-for-sale",
+      "title": "5 Acres of Land in Lake County - $85,000",
+      "price": "$85,000",
+      "summary": "5 acres of unrestricted land in Lake County. No HOA, no deed restrictions. Perfect for a custom home or mobile home.",
+      "city": "Tallahassee, FL",
+      "phone": "(850) 555-2842",
+      "created": "May 27, 2026",
+      "updated": "June 5, 2026",
+      "expires": "January 16, 2027",
+      "views": "79",
+      "description": "This 5-acre parcel of land in Lake County offers unlimited potential. There are no HOA restrictions and no deed restrictions, so you can build a custom home, place a manufactured home, or use the land for agricultural purposes.\n\nThe property is mostly flat with some mature oak trees providing natural shade. It has road frontage on a paved county road and is close to utilities including electricity and county water. A septic system will be required.\n\nThe location is convenient to The Villages, Leesburg, and Tavares. It's approximately 45 minutes from Orlando and 30 minutes from Ocala National Forest.\n\nThis is an excellent opportunity for someone looking to build their dream home on acreage or invest in Florida land. Survey available upon request. Seller financing available with 25% down.",
+      "locations": [
+        "tallahassee",
+        "fl",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00070",
+      "sub": "commercial-real-estate",
+      "title": "Office Building for Sale in Maitland - $1.2M",
+      "price": "$1,200,000",
+      "summary": "8,000 sq ft office building in Maitland's business corridor. Multi-tenant with existing tenants. Strong cap rate.",
+      "city": "Orlando, FL",
+      "phone": "(407) 555-6797",
+      "created": "July 9, 2026",
+      "updated": "July 21, 2026",
+      "expires": "January 16, 2027",
+      "views": "258",
+      "description": "This 8,000 square foot multi-tenant office building is located in Maitland's established business corridor along State Road 434. The building is currently 85% occupied with three existing tenants providing stable income.\n\nThe building was constructed in 2005 and is well-maintained with recent updates including a new roof, updated HVAC systems, and refreshed common areas. The property includes ample parking with a 5:1,000 ratio.\n\nCurrent tenants include a law firm, a medical practice, and a financial planning office. All leases are NNN with tenants responsible for their pro-rata share of taxes, insurance, and maintenance.\n\nThe location offers excellent visibility and access to I-4, the Maitland Metro Station, and the Maitland Center business park. This is a strong investment opportunity in one of Central Florida's most established commercial corridors.",
+      "locations": [
+        "orlando",
+        "fl",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00071",
+      "sub": "homes-for-sale",
+      "title": "3BR/2BA Starter Home in Kissimmee - $285,000",
+      "price": "$285,000",
+      "summary": "Affordable 3-bedroom home in Kissimmee. Updated throughout with new roof and AC. Move-in ready.",
+      "city": "Fort Lauderdale, FL",
+      "phone": "(954) 555-7527",
+      "created": "May 26, 2026",
+      "updated": "June 3, 2026",
+      "expires": "January 16, 2027",
+      "views": "318",
+      "description": "This move-in ready 3-bedroom, 2-bathroom home in Kissimmee offers incredible value. The home has been updated throughout with a new roof (2023), new AC system (2024), and updated plumbing.\n\nThe open floor plan includes a living room, dining area, and an updated kitchen with new cabinets, countertops, and appliances. The bedrooms are spacious with ceiling fans and closets. The master bathroom has been fully renovated.\n\nThe backyard is fully fenced and includes a covered patio area perfect for outdoor entertaining. The 1-car garage has been converted into additional living space but could easily be converted back.\n\nLocated close to schools, shopping, and dining. Easy access to the Florida Turnpike and US-192. This is an excellent opportunity for a first-time homebuyer or investor.",
+      "locations": [
+        "fort-lauderdale",
+        "fl",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00072",
+      "sub": "condos-for-sale",
+      "title": "3BR/2BA Condo Resort-style in International Drive",
+      "price": "$265,000",
+      "summary": "Spacious condo near International Drive attractions. Resort amenities including pool, spa, and gym. Great rental potential.",
+      "city": "St. Petersburg, FL",
+      "phone": "(727) 555-1798",
+      "created": "July 16, 2026",
+      "updated": "July 22, 2026",
+      "expires": "January 16, 2027",
+      "views": "378",
+      "description": "This spacious 3-bedroom, 2-bathroom condo is located in a resort-style community near Orlando's International Drive corridor. The unit features an open floor plan with a living room, dining area, and a kitchen with breakfast bar.\n\nThe community amenities are exceptional and include multiple swimming pools, a hot tub, fitness center, game room, and a clubhouse. The grounds are beautifully maintained with tropical landscaping.\n\nThis property has excellent rental potential due to its proximity to Universal Studios, I-Drive attractions, and the Orange County Convention Center. The HOA allows short-term rentals.\n\nCurrent HOA fees cover water, trash, cable TV, building insurance, and all community amenities. This is an excellent investment opportunity or vacation home.",
+      "locations": [
+        "st.-petersburg",
+        "fl",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00073",
+      "sub": "land-for-sale",
+      "title": "10 Acres in Marion County - Zoned Agricultural",
+      "price": "$120,000",
+      "summary": "10-acre agricultural parcel in Marion County. Perfect for horses or cattle. Fenced and cross-fenced with a pond.",
+      "city": "Gainesville, FL",
+      "phone": "(352) 555-2286",
+      "created": "June 21, 2026",
+      "updated": "June 21, 2026",
+      "expires": "January 16, 2027",
+      "views": "293",
+      "description": "This beautiful 10-acre agricultural parcel in Marion County is perfect for horse enthusiasts or small cattle operations. The property is fully fenced and cross-fenced with three separate pastures.\n\nThe land features gently rolling terrain with mature oak trees, a stocked pond, and a mix of bahia and bermuda grass pastures. There is a well on the property and electricity is available at the road.\n\nMarion County is known as the Horse Capital of the World, and this property is located in the heart of the horse country. It's convenient to the World Equestrian Center, HITS Ocala, and numerous horse farms.\n\nThe property would also make an excellent homesite for someone looking for privacy and space. There are no deed restrictions and the zoning allows for agricultural and residential use. Survey and soil test available.",
+      "locations": [
+        "gainesville",
+        "fl",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00074",
+      "sub": "townhomes-for-sale",
+      "title": "2BR/2BA Modern Townhome in St. Pete - $425,000",
+      "price": "$425,000",
+      "summary": "Contemporary townhome in downtown St. Petersburg. Rooftop deck, 2-car garage, smart home features. Walkable to everything.",
+      "city": "Miami, FL",
+      "phone": "(305) 555-9054",
+      "created": "July 4, 2026",
+      "updated": "July 16, 2026",
+      "expires": "January 16, 2027",
+      "views": "56",
+      "description": "This stunning contemporary townhome is located in the heart of downtown St. Petersburg. The 3-story design features a private rooftop deck with panoramic city views, a 2-car garage, and smart home technology throughout.\n\nThe main living level includes an open kitchen with a large waterfall island, high-end appliances, and designer fixtures. Floor-to-ceiling windows flood the space with natural light. A powder room and balcony complete this level.\n\nThe top level has two bedrooms, each with its own en-suite bathroom. The master bedroom features a walk-in closet and a spa-like bathroom with a freestanding tub and walk-in shower.\n\nSt. Petersburg has been named one of the best downtowns in America, and this location puts you within walking distance of museums, restaurants, parks, and the waterfront. This is luxury urban living at its finest.",
+      "locations": [
+        "miami",
+        "fl",
+        "united-states"
+      ]
+    },
+    {
+      "id": "est00075",
+      "sub": "homes-for-sale",
+      "title": "5BR/4BA Estate Home in Windermere - $1.1M",
+      "price": "$1,100,000",
+      "summary": "Luxury estate home on a lakefront lot in Windermere. Private dock, resort-style pool, and a home theater.",
+      "city": "Tallahassee, FL",
+      "phone": "(850) 555-8402",
+      "created": "June 13, 2026",
+      "updated": "June 19, 2026",
+      "expires": "January 16, 2027",
+      "views": "406",
+      "description": "This magnificent 5-bedroom, 4-bathroom estate home is located on a beautiful lakefront lot in the exclusive town of Windermere. The home features over 4,500 square feet of living space with a resort-style outdoor living area.\n\nThe gourmet kitchen includes double ovens, a 6-burner gas cooktop, a walk-in pantry, and a large island with seating for four. The family room opens to the covered lanai with a full outdoor kitchen and fireplace.\n\nThe outdoor area features a heated saltwater pool and spa, a private dock with a boat lift, and beautifully manicured tropical landscaping. The master suite is a true retreat with a sitting area, coffee bar, and a spa-like bathroom.\n\nAdditional features include a home theater, wine cellar, game room, and a 3-car garage. Located in the Windermere Club community with access to golf, tennis, and social amenities.",
+      "locations": [
+        "tallahassee",
+        "fl",
+        "united-states"
+      ]
+    }
+  ]
+}

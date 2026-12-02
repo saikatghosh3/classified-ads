@@ -1,0 +1,164 @@
+{
+  "orlando": [
+    {
+      "name": "Space Coast",
+      "slug": "space-coast",
+      "state": "Florida"
+    },
+    {
+      "name": "Ocala",
+      "slug": "ocala",
+      "state": "Florida"
+    },
+    {
+      "name": "Gainesville",
+      "slug": "gainesville",
+      "state": "Florida"
+    },
+    {
+      "name": "Jacksonville",
+      "slug": "jacksonville",
+      "state": "Florida"
+    },
+    {
+      "name": "Lakeland",
+      "slug": "lakeland",
+      "state": "Florida"
+    }
+  ],
+  "space-coast": [
+    {
+      "name": "Orlando",
+      "slug": "orlando",
+      "state": "Florida"
+    },
+    {
+      "name": "Ocala",
+      "slug": "ocala",
+      "state": "Florida"
+    },
+    {
+      "name": "Gainesville",
+      "slug": "gainesville",
+      "state": "Florida"
+    },
+    {
+      "name": "Jacksonville",
+      "slug": "jacksonville",
+      "state": "Florida"
+    },
+    {
+      "name": "Lakeland",
+      "slug": "lakeland",
+      "state": "Florida"
+    }
+  ],
+  "ocala": [
+    {
+      "name": "Orlando",
+      "slug": "orlando",
+      "state": "Florida"
+    },
+    {
+      "name": "Space Coast",
+      "slug": "space-coast",
+      "state": "Florida"
+    },
+    {
+      "name": "Gainesville",
+      "slug": "gainesville",
+      "state": "Florida"
+    },
+    {
+      "name": "Jacksonville",
+      "slug": "jacksonville",
+      "state": "Florida"
+    },
+    {
+      "name": "Lakeland",
+      "slug": "lakeland",
+      "state": "Florida"
+    }
+  ],
+  "gainesville": [
+    {
+      "name": "Jacksonville",
+      "slug": "jacksonville",
+      "state": "Florida"
+    },
+    {
+      "name": "Ocala",
+      "slug": "ocala",
+      "state": "Florida"
+    },
+    {
+      "name": "Orlando",
+      "slug": "orlando",
+      "state": "Florida"
+    },
+    {
+      "name": "Space Coast",
+      "slug": "space-coast",
+      "state": "Florida"
+    },
+    {
+      "name": "Lakeland",
+      "slug": "lakeland",
+      "state": "Florida"
+    }
+  ],
+  "jacksonville": [
+    {
+      "name": "Gainesville",
+      "slug": "gainesville",
+      "state": "Florida"
+    },
+    {
+      "name": "Ocala",
+      "slug": "ocala",
+      "state": "Florida"
+    },
+    {
+      "name": "Orlando",
+      "slug": "orlando",
+      "state": "Florida"
+    },
+    {
+      "name": "Space Coast",
+      "slug": "space-coast",
+      "state": "Florida"
+    },
+    {
+      "name": "Lakeland",
+      "slug": "lakeland",
+      "state": "Florida"
+    }
+  ],
+  "lakeland": [
+    {
+      "name": "Orlando",
+      "slug": "orlando",
+      "state": "Florida"
+    },
+    {
+      "name": "Space Coast",
+      "slug": "space-coast",
+      "state": "Florida"
+    },
+    {
+      "name": "Ocala",
+      "slug": "ocala",
+      "state": "Florida"
+    },
+    {
+      "name": "Gainesville",
+      "slug": "gainesville",
+      "state": "Florida"
+    },
+    {
+      "name": "Jacksonville",
+      "slug": "jacksonville",
+      "state": "Florida"
+    }
+  ]
+}

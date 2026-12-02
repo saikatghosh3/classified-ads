@@ -1,0 +1,715 @@
+{
+  "categories": [
+    {
+      "name": "Vehicles",
+      "slug": "vehicles",
+      "icon": "car",
+      "color": "green",
+      "subcategories": [
+        {
+          "name": "All Vehicles",
+          "slug": "all-vehicles"
+        },
+        {
+          "name": "Aircraft",
+          "slug": "aircraft"
+        },
+        {
+          "name": "Automotive Items & Parts",
+          "slug": "automotive-items-parts"
+        },
+        {
+          "name": "Boats & Watercraft",
+          "slug": "boats-watercraft"
+        },
+        {
+          "name": "Cars",
+          "slug": "cars"
+        },
+        {
+          "name": "Classic Cars",
+          "slug": "classic-cars"
+        },
+        {
+          "name": "Commercial Trucks",
+          "slug": "commercial-trucks"
+        },
+        {
+          "name": "Motorcycles",
+          "slug": "motorcycles"
+        },
+        {
+          "name": "Off Road Vehicles",
+          "slug": "off-road-vehicles"
+        },
+        {
+          "name": "RV & Motorhomes",
+          "slug": "rv-motorhomes"
+        },
+        {
+          "name": "SUVs",
+          "slug": "suvs"
+        },
+        {
+          "name": "Trucks",
+          "slug": "trucks"
+        },
+        {
+          "name": "Utility & Work Trailers",
+          "slug": "utility-work-trailers"
+        },
+        {
+          "name": "Vans",
+          "slug": "vans"
+        },
+        {
+          "name": "Vehicles Wanted",
+          "slug": "vehicles-wanted"
+        }
+      ]
+    },
+    {
+      "name": "Services",
+      "slug": "services",
+      "icon": "wrench",
+      "color": "orange",
+      "subcategories": [
+        {
+          "name": "Automotive Services",
+          "slug": "automotive-services"
+        },
+        {
+          "name": "Beauty & Salon Services",
+          "slug": "beauty-salon-services"
+        },
+        {
+          "name": "Caregivers & Baby Sitting",
+          "slug": "caregivers-baby-sitting"
+        },
+        {
+          "name": "Cleaning Services",
+          "slug": "cleaning-services"
+        },
+        {
+          "name": "Construction & Remodeling",
+          "slug": "construction-remodeling"
+        },
+        {
+          "name": "Financial Services",
+          "slug": "financial-services"
+        },
+        {
+          "name": "Health & Wellness",
+          "slug": "health-wellness"
+        },
+        {
+          "name": "Home Services",
+          "slug": "home-services"
+        },
+        {
+          "name": "Insurance",
+          "slug": "insurance"
+        },
+        {
+          "name": "Lawn & Garden Services",
+          "slug": "lawn-garden-services"
+        },
+        {
+          "name": "Legal Services",
+          "slug": "legal-services"
+        },
+        {
+          "name": "Marketing Services",
+          "slug": "marketing-services"
+        },
+        {
+          "name": "Moving & Storage",
+          "slug": "moving-storage"
+        },
+        {
+          "name": "Office Services",
+          "slug": "office-services"
+        },
+        {
+          "name": "Real Estate Services",
+          "slug": "real-estate-services"
+        },
+        {
+          "name": "Training & Education Services",
+          "slug": "training-education-services"
+        },
+        {
+          "name": "Web Design & Tech",
+          "slug": "web-design-tech"
+        },
+        {
+          "name": "Weddings & Photography",
+          "slug": "weddings-photography"
+        }
+      ]
+    },
+    {
+      "name": "For Rent",
+      "slug": "for-rent",
+      "icon": "building",
+      "color": "blue",
+      "subcategories": [
+        {
+          "name": "Apartments",
+          "slug": "apartments"
+        },
+        {
+          "name": "Commercial Lease",
+          "slug": "commercial-lease"
+        },
+        {
+          "name": "Condos For Rent",
+          "slug": "condos-for-rent"
+        },
+        {
+          "name": "Houses For Rent",
+          "slug": "houses-for-rent"
+        },
+        {
+          "name": "Housing Wanted",
+          "slug": "housing-wanted"
+        },
+        {
+          "name": "Mobile Homes For Rent",
+          "slug": "mobile-homes-for-rent"
+        },
+        {
+          "name": "Roommates",
+          "slug": "roommates"
+        },
+        {
+          "name": "Townhomes For Rent",
+          "slug": "townhomes-for-rent"
+        },
+        {
+          "name": "Vacation Homes",
+          "slug": "vacation-homes"
+        }
+      ]
+    },
+    {
+      "name": "Real Estate",
+      "slug": "real-estate",
+      "icon": "home",
+      "color": "green",
+      "subcategories": [
+        {
+          "name": "Commercial Real Estate",
+          "slug": "commercial-real-estate"
+        },
+        {
+          "name": "Condos For Sale",
+          "slug": "condos-for-sale"
+        },
+        {
+          "name": "Farms & Ranches",
+          "slug": "farms-ranches"
+        },
+        {
+          "name": "Homes For Sale",
+          "slug": "homes-for-sale"
+        },
+        {
+          "name": "Land For Sale",
+          "slug": "land-for-sale"
+        },
+        {
+          "name": "Manufactured Homes",
+          "slug": "manufactured-homes"
+        },
+        {
+          "name": "Other Real Estate",
+          "slug": "other-real-estate"
+        },
+        {
+          "name": "Real Estate Services",
+          "slug": "real-estate-services"
+        },
+        {
+          "name": "Time Shares",
+          "slug": "time-shares"
+        },
+        {
+          "name": "Townhomes For Sale",
+          "slug": "townhomes-for-sale"
+        },
+        {
+          "name": "Vacation Homes",
+          "slug": "vacation-homes"
+        }
+      ]
+    },
+    {
+      "name": "Community",
+      "slug": "community",
+      "icon": "people",
+      "color": "blue",
+      "subcategories": [
+        {
+          "name": "Announcements",
+          "slug": "announcements"
+        },
+        {
+          "name": "Carpool",
+          "slug": "carpool"
+        },
+        {
+          "name": "Churches",
+          "slug": "churches"
+        },
+        {
+          "name": "Free Stuff",
+          "slug": "free-stuff"
+        },
+        {
+          "name": "Garage Sales",
+          "slug": "garage-sales"
+        },
+        {
+          "name": "General Entertainment",
+          "slug": "general-entertainment"
+        },
+        {
+          "name": "Items Wanted",
+          "slug": "items-wanted"
+        },
+        {
+          "name": "Lost & Found",
+          "slug": "lost-found"
+        },
+        {
+          "name": "Musicians & Bands",
+          "slug": "musicians-bands"
+        },
+        {
+          "name": "Volunteers",
+          "slug": "volunteers"
+        }
+      ]
+    },
+    {
+      "name": "Pets",
+      "slug": "pets",
+      "icon": "paw",
+      "color": "orange",
+      "subcategories": [
+        {
+          "name": "Birds",
+          "slug": "birds"
+        },
+        {
+          "name": "Cats",
+          "slug": "cats"
+        },
+        {
+          "name": "Dogs",
+          "slug": "dogs"
+        },
+        {
+          "name": "Fish & Reptile Pets",
+          "slug": "fish-reptile-pets"
+        },
+        {
+          "name": "Free Pets to Good Home",
+          "slug": "free-pets-good-home"
+        },
+        {
+          "name": "Horses",
+          "slug": "horses"
+        },
+        {
+          "name": "Livestock",
+          "slug": "livestock"
+        },
+        {
+          "name": "Other Pets",
+          "slug": "other-pets"
+        },
+        {
+          "name": "Pet Services & Stores",
+          "slug": "pet-services-stores"
+        },
+        {
+          "name": "Pet Supplies",
+          "slug": "pet-supplies"
+        },
+        {
+          "name": "Pets Lost & Found",
+          "slug": "pets-lost-found"
+        },
+        {
+          "name": "Pets Wanted",
+          "slug": "pets-wanted"
+        }
+      ]
+    },
+    {
+      "name": "Jobs",
+      "slug": "jobs",
+      "icon": "briefcase",
+      "color": "orange",
+      "subcategories": [
+        {
+          "name": "Accounting & Bookkeeping Jobs",
+          "slug": "accounting-bookkeeping-jobs"
+        },
+        {
+          "name": "Business Opportunities",
+          "slug": "business-opportunities"
+        },
+        {
+          "name": "Cleaning Jobs",
+          "slug": "cleaning-jobs"
+        },
+        {
+          "name": "Construction Work",
+          "slug": "construction-work"
+        },
+        {
+          "name": "Creative Jobs",
+          "slug": "creative-jobs"
+        },
+        {
+          "name": "Educational Jobs",
+          "slug": "educational-jobs"
+        },
+        {
+          "name": "Financial & Real Estate Jobs",
+          "slug": "financial-real-estate-jobs"
+        },
+        {
+          "name": "Internships",
+          "slug": "internships"
+        },
+        {
+          "name": "IT Jobs",
+          "slug": "it-jobs"
+        },
+        {
+          "name": "Labor Jobs",
+          "slug": "labor-jobs"
+        },
+        {
+          "name": "Legal Jobs",
+          "slug": "legal-jobs"
+        },
+        {
+          "name": "Management Jobs",
+          "slug": "management-jobs"
+        },
+        {
+          "name": "Marketing Jobs",
+          "slug": "marketing-jobs"
+        },
+        {
+          "name": "Medical Jobs",
+          "slug": "medical-jobs"
+        },
+        {
+          "name": "Office Jobs",
+          "slug": "office-jobs"
+        },
+        {
+          "name": "Other Jobs",
+          "slug": "other-jobs"
+        },
+        {
+          "name": "People Seeking Jobs",
+          "slug": "people-seeking-jobs"
+        },
+        {
+          "name": "Restaurant Jobs",
+          "slug": "restaurant-jobs"
+        },
+        {
+          "name": "Retail Jobs",
+          "slug": "retail-jobs"
+        },
+        {
+          "name": "Sales Jobs",
+          "slug": "sales-jobs"
+        },
+        {
+          "name": "Science & Engineering Jobs",
+          "slug": "science-engineering-jobs"
+        },
+        {
+          "name": "Security & Safety Jobs",
+          "slug": "security-safety-jobs"
+        },
+        {
+          "name": "Skilled Trade Jobs",
+          "slug": "skilled-trade-jobs"
+        },
+        {
+          "name": "Transportation Jobs",
+          "slug": "transportation-jobs"
+        }
+      ]
+    },
+    {
+      "name": "Items for Sale",
+      "slug": "items-for-sale",
+      "icon": "cart",
+      "color": "cyan",
+      "subcategories": [
+        {
+          "name": "Appliances",
+          "slug": "appliances"
+        },
+        {
+          "name": "Art & Crafts",
+          "slug": "art-crafts"
+        },
+        {
+          "name": "Automotive Items & Parts",
+          "slug": "auto-parts"
+        },
+        {
+          "name": "Bicycles",
+          "slug": "bicycles"
+        },
+        {
+          "name": "Books & Magazines",
+          "slug": "books-magazines"
+        },
+        {
+          "name": "Cell Phones",
+          "slug": "cell-phones"
+        },
+        {
+          "name": "Clothing & Apparel",
+          "slug": "clothing-apparel"
+        },
+        {
+          "name": "Collectibles",
+          "slug": "collectibles"
+        },
+        {
+          "name": "Computers & Electronics",
+          "slug": "computers-electronics"
+        },
+        {
+          "name": "Farm & Ranch",
+          "slug": "farm-ranch"
+        },
+        {
+          "name": "Games",
+          "slug": "games"
+        },
+        {
+          "name": "Health & Beauty Items",
+          "slug": "health-beauty-items"
+        },
+        {
+          "name": "Heavy Equipment",
+          "slug": "heavy-equipment"
+        },
+        {
+          "name": "Hobbies",
+          "slug": "hobbies"
+        },
+        {
+          "name": "Household & Furniture",
+          "slug": "household-furniture"
+        },
+        {
+          "name": "Jewelry",
+          "slug": "jewelry"
+        },
+        {
+          "name": "Kids Stuff",
+          "slug": "kids-stuff"
+        },
+        {
+          "name": "Lawn & Garden",
+          "slug": "lawn-garden"
+        },
+        {
+          "name": "Mattresses",
+          "slug": "mattresses"
+        },
+        {
+          "name": "Miscellaneous Items",
+          "slug": "miscellaneous-items"
+        },
+        {
+          "name": "Movies & DVDs",
+          "slug": "movies-dvds"
+        },
+        {
+          "name": "Music & CDs",
+          "slug": "music-cds"
+        },
+        {
+          "name": "Musical Instruments",
+          "slug": "musical-instruments"
+        },
+        {
+          "name": "Office & Business",
+          "slug": "office-business"
+        },
+        {
+          "name": "Sports Equipment",
+          "slug": "sports-equipment"
+        },
+        {
+          "name": "Tickets",
+          "slug": "tickets"
+        },
+        {
+          "name": "Tools",
+          "slug": "tools"
+        }
+      ]
+    }
+  ],
+  "listings": [
+    {
+      "id": "1039212280",
+      "title": "Heavy duty truck & equipment financing - (We handle all credit types)",
+      "price": "$0.00",
+      "city": "Western Maryland, MD",
+      "postedIn": "Western Maryland Commercial Trucks",
+      "phone": "(561) 212-2193",
+      "created": "June 3, 2026",
+      "updated": "July 11, 2026",
+      "expires": "December 3, 2026",
+      "views": "3043",
+      "summary": "Our company has been a \"one stop\" shop for commercial truck and equipment financing for the last 30 years. Financing for work trucks and...",
+      "description": "Our company has been a \"one stop\" shop for commercial truck and equipment financing for the last 30 years. Financing for work trucks and equipment is available nationwide for good credits, bad credits, startups and everything in between. Credit applications are processed for end users and vendors and large and small.\n\n- All credit types are welcome to apply\n- No cost or obligation to determine if you qualify\n- Optimum rates for better credits and longer time in business\n\nRegardless of your particular situation, we will provide the best commercial equipment funding terms and conditions available for your particular profile. Feel free to contact us to discuss your truck or equipment financing needs - (561)-212-2193.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "1039212281",
+      "title": "Financing for commercial vehicles & equipment - (We handle all credit types)",
+      "price": "$0.00",
+      "summary": "Heavy duty truck and equipment funding is available nationwide. Our company is a \"one stop\" shop for commercial truck and equipment...",
+      "locations": [
+        "united-states"
+      ]
+    },
+    {
+      "id": "1039212282",
+      "title": "Commercial vehicle & equipment funding - (All credit types)",
+      "price": "$0.00",
+      "summary": "Commercial truck and equipment funding is available for A through D credit types. Our company can handle all of your commercial equipment financing...",
+      "locations": [
+        "united-states"
+      ]
+    },
+    {
+      "id": "1039212283",
+      "title": "Financing for heavy equipment: Trucks, bulldozers, excavators & more - (All...",
+      "price": "$0.00",
+      "summary": "If you have located a work truck or construction equipment that you need to finance, feel free to contact us. Competitive commercial truck and...",
+      "locations": [
+        "united-states"
+      ]
+    },
+    {
+      "id": "1039212284",
+      "title": "Dump truck financing - (All credit types) - Nationwide",
+      "price": "$0.00",
+      "summary": "Our company has specialized in dump truck and equipment financing for the last 30 years. We have diverse underwriting capabilities that allow us to...",
+      "locations": [
+        "united-states"
+      ]
+    },
+    {
+      "id": "1039212285",
+      "title": "Commercial truck & equipment financing - (We handle all credit types)",
+      "price": "$0.00",
+      "summary": "Financing for commercial trucks and equipment is available nationwide for excellent credits, damaged credits, startups and everything in between. Our...",
+      "locations": [
+        "united-states"
+      ]
+    },
+    {
+      "id": "1039212286",
+      "title": "ProMaster City Wagon Refrigerated Van",
+      "price": "$29999",
+      "summary": "Price$29,999.00 Year2022 MakeRAM ModelProMaster City Wagon Refrigerated Van ColorWhite Vin. #ZFBHRFAB7N6W97573 EngineV4 2.4L Fuel Gasoline...",
+      "locations": [
+        "united-states"
+      ]
+    },
+    {
+      "id": "1039212287",
+      "title": "2015 Honda Odyssey EX-L Wheelchair Accessible Mobility 35k CA Miles",
+      "price": "$12,770",
+      "summary": "2015 Honda Odyssey EX-L Wheelchair Accessible Mobility 35k CA Miles | $12,770 BraunAbility Side Entry Power Fold-Out Ramp Lowered Floor Accessibility...",
+      "locations": [
+        "united-states"
+      ]
+    },
+    {
+      "id": "1039212288",
+      "title": "Dump truck funding for all credit types - (Available nationwide)",
+      "price": "$0.00",
+      "summary": "Our company has specialized in dump truck and equipment financing for the last three decades. We have diverse underwriting capabilities that allow us...",
+      "locations": [
+        "united-states"
+      ]
+    },
+    {
+      "id": "1039212289",
+      "title": "2015 TOYOTA SIENNA LE - WHEELCHAIR ACCESSIBLE MOBILITY VAN",
+      "price": "$27,995",
+      "summary": "2015 TOYOTA SIENNA LE - WHEELCHAIR ACCESSIBLE MOBILITY VAN Only 48K PA Miles - $27,995 In-floor BraunAbility power ramp Wheelchair...",
+      "locations": [
+        "united-states"
+      ]
+    }
+  ],
+  "helpSections": [
+    {
+      "group": "Posting an Ad",
+      "questions": [
+        "How do I post an ad?",
+        "How do I edit my ad?",
+        "How do I renew my ad?",
+        "How do I delete my ad?",
+        "How do I add or remove pictures?",
+        "Why is my location different than the one I selected?",
+        "When will my ad expire?",
+        "How can I post my ad over the phone?",
+        "Who will see my ad?",
+        "How many ads can I post and can I post my ad in multiple cities?",
+        "Can I put a link in my ad?",
+        "Is it free to post ads?",
+        "Do I need an account?",
+        "How do I find my ad once it has been posted?",
+        "How can I tell how many people have viewed my ad?",
+        "How do I post an ad for a Garage Sale?",
+        "Where do I post an ad for a Cemetery Plot?",
+        "Can I post affiliate links in my ad?",
+        "I'm not sure what type of content is allowed to post? How do I find out?"
+      ]
+    },
+    {
+      "group": "Ad Posting Problems",
+      "questions": [
+        "I have not received my confirmation email or I no longer have it. How do I make changes to my ad or account?",
+        "I am having trouble uploading my pictures, am I doing something wrong?",
+        "How do I publish an \"unpublished\" ad?"
+      ]
+    },
+    {
+      "group": "Replying to Ads",
+      "questions": [
+        "How do I respond to an ad?",
+        "How do I receive messages?",
+        "Can I contact who ever has viewed my ad?"
+      ]
+    }
+  ]
+}

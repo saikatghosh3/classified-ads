@@ -1,0 +1,4094 @@
+{
+  "listings": [
+    {
+      "id": "gen20000",
+      "sub": "apartments",
+      "title": "1BR Downtown Laundry In-Unit",
+      "price": "$950",
+      "summary": "1BR Downtown Laundry In-Unit in Baltimore, MD. Great condition. Serious inquiries only.",
+      "city": "Baltimore, MD",
+      "phone": "(240) 555-6000",
+      "created": "January 5, 2026",
+      "updated": "April 16, 2026",
+      "expires": "July 15, 2027",
+      "views": "100",
+      "description": "Beautiful 1BR Downtown Laundry In-Unit available for rent in Baltimore, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20001",
+      "sub": "apartments",
+      "title": "2BR Pet Friendly Parking",
+      "price": "$1,023",
+      "summary": "2BR Pet Friendly Parking in Columbia, MD. Great condition. Serious inquiries only.",
+      "city": "Columbia, MD",
+      "phone": "(302) 555-6007",
+      "created": "April 16, 2026",
+      "updated": "July 27, 2026",
+      "expires": "October 26, 2027",
+      "views": "237",
+      "description": "Beautiful 2BR Pet Friendly Parking available for rent in Columbia, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20002",
+      "sub": "apartments",
+      "title": "Studio Renovated Utilities Incl",
+      "price": "$1,096",
+      "summary": "Studio Renovated Utilities Incl in Annapolis, MD. Great condition. Serious inquiries only.",
+      "city": "Annapolis, MD",
+      "phone": "(717) 555-6014",
+      "created": "July 27, 2026",
+      "updated": "October 10, 2026",
+      "expires": "January 9, 2027",
+      "views": "374",
+      "description": "Beautiful Studio Renovated Utilities Incl available for rent in Annapolis, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20003",
+      "sub": "apartments",
+      "title": "3BR Top Floor Corner Unit",
+      "price": "$1,169",
+      "summary": "3BR Top Floor Corner Unit in Frederick, MD. Great condition. Serious inquiries only.",
+      "city": "Frederick, MD",
+      "phone": "(202) 555-6021",
+      "created": "October 10, 2026",
+      "updated": "January 21, 2026",
+      "expires": "April 20, 2027",
+      "views": "511",
+      "description": "Beautiful 3BR Top Floor Corner Unit available for rent in Frederick, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20004",
+      "sub": "apartments",
+      "title": "1BR Ground Floor Patio",
+      "price": "$1,242",
+      "summary": "1BR Ground Floor Patio in Towson, MD. Great condition. Serious inquiries only.",
+      "city": "Towson, MD",
+      "phone": "(410) 555-6028",
+      "created": "January 21, 2026",
+      "updated": "April 4, 2026",
+      "expires": "July 3, 2027",
+      "views": "648",
+      "description": "Beautiful 1BR Ground Floor Patio available for rent in Towson, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20005",
+      "sub": "apartments",
+      "title": "2BR Luxury Pool & Gym",
+      "price": "$1,315",
+      "summary": "2BR Luxury Pool & Gym in Rockville, MD. Great condition. Serious inquiries only.",
+      "city": "Rockville, MD",
+      "phone": "(301) 555-6035",
+      "created": "April 4, 2026",
+      "updated": "July 15, 2026",
+      "expires": "October 14, 2027",
+      "views": "785",
+      "description": "Beautiful 2BR Luxury Pool & Gym available for rent in Rockville, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20006",
+      "sub": "apartments",
+      "title": "1BR Newly Renovated",
+      "price": "$1,388",
+      "summary": "1BR Newly Renovated in Glen Burnie, MD. Great condition. Serious inquiries only.",
+      "city": "Glen Burnie, MD",
+      "phone": "(240) 555-6042",
+      "created": "July 15, 2026",
+      "updated": "October 26, 2026",
+      "expires": "January 25, 2027",
+      "views": "922",
+      "description": "Beautiful 1BR Newly Renovated available for rent in Glen Burnie, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20007",
+      "sub": "apartments",
+      "title": "2BR Near University",
+      "price": "$1,461",
+      "summary": "2BR Near University in Ellicott City, MD. Great condition. Serious inquiries only.",
+      "city": "Ellicott City, MD",
+      "phone": "(302) 555-6049",
+      "created": "October 26, 2026",
+      "updated": "January 9, 2026",
+      "expires": "April 8, 2027",
+      "views": "1059",
+      "description": "Beautiful 2BR Near University available for rent in Ellicott City, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20008",
+      "sub": "apartments",
+      "title": "3BR Large Balcony",
+      "price": "$1,534",
+      "summary": "3BR Large Balcony in Catonsville, MD. Great condition. Serious inquiries only.",
+      "city": "Catonsville, MD",
+      "phone": "(717) 555-6056",
+      "created": "January 9, 2026",
+      "updated": "April 20, 2026",
+      "expires": "July 19, 2027",
+      "views": "1196",
+      "description": "Beautiful 3BR Large Balcony available for rent in Catonsville, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20009",
+      "sub": "apartments",
+      "title": "Efficiency Studio Downtown",
+      "price": "$1,607",
+      "summary": "Efficiency Studio Downtown in Silver Spring, MD. Great condition. Serious inquiries only.",
+      "city": "Silver Spring, MD",
+      "phone": "(202) 555-6063",
+      "created": "April 20, 2026",
+      "updated": "July 3, 2026",
+      "expires": "October 2, 2027",
+      "views": "1333",
+      "description": "Beautiful Efficiency Studio Downtown available for rent in Silver Spring, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20010",
+      "sub": "apartments",
+      "title": "1BR Loft Industrial Style",
+      "price": "$1,680",
+      "summary": "1BR Loft Industrial Style in Bethesda, MD. Great condition. Serious inquiries only.",
+      "city": "Bethesda, MD",
+      "phone": "(410) 555-6070",
+      "created": "July 3, 2026",
+      "updated": "October 14, 2026",
+      "expires": "January 13, 2027",
+      "views": "1470",
+      "description": "Beautiful 1BR Loft Industrial Style available for rent in Bethesda, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20011",
+      "sub": "apartments",
+      "title": "2BR Senior Accessible",
+      "price": "$1,753",
+      "summary": "2BR Senior Accessible in Hagerstown, MD. Great condition. Serious inquiries only.",
+      "city": "Hagerstown, MD",
+      "phone": "(301) 555-6077",
+      "created": "October 14, 2026",
+      "updated": "January 25, 2026",
+      "expires": "April 24, 2027",
+      "views": "1607",
+      "description": "Beautiful 2BR Senior Accessible available for rent in Hagerstown, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20012",
+      "sub": "apartments",
+      "title": "1BR Downtown Laundry In-Unit",
+      "price": "$1,826",
+      "summary": "1BR Downtown Laundry In-Unit in Dundalk, MD. Great condition. Serious inquiries only.",
+      "city": "Dundalk, MD",
+      "phone": "(240) 555-6084",
+      "created": "January 25, 2026",
+      "updated": "April 8, 2026",
+      "expires": "July 7, 2027",
+      "views": "1744",
+      "description": "Beautiful 1BR Downtown Laundry In-Unit available for rent in Dundalk, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20013",
+      "sub": "apartments",
+      "title": "2BR Pet Friendly Parking",
+      "price": "$1,899",
+      "summary": "2BR Pet Friendly Parking in Gaithersburg, MD. Great condition. Serious inquiries only.",
+      "city": "Gaithersburg, MD",
+      "phone": "(302) 555-6091",
+      "created": "April 8, 2026",
+      "updated": "July 19, 2026",
+      "expires": "October 18, 2027",
+      "views": "1881",
+      "description": "Beautiful 2BR Pet Friendly Parking available for rent in Gaithersburg, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20100",
+      "sub": "commercial-lease",
+      "title": "Retail Main Street High Traffic",
+      "price": "$3,800",
+      "summary": "Retail Main Street High Traffic in Baltimore, MD. Great condition. Serious inquiries only.",
+      "city": "Baltimore, MD",
+      "phone": "(410) 555-6700",
+      "created": "January 13, 2026",
+      "updated": "April 24, 2026",
+      "expires": "July 23, 2027",
+      "views": "3800",
+      "description": "Beautiful Retail Main Street High Traffic available for rent in Baltimore, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20101",
+      "sub": "commercial-lease",
+      "title": "Office Suite Professional",
+      "price": "$3,873",
+      "summary": "Office Suite Professional in Columbia, MD. Great condition. Serious inquiries only.",
+      "city": "Columbia, MD",
+      "phone": "(301) 555-6707",
+      "created": "April 24, 2026",
+      "updated": "July 7, 2026",
+      "expires": "October 6, 2027",
+      "views": "3937",
+      "description": "Beautiful Office Suite Professional available for rent in Columbia, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20102",
+      "sub": "commercial-lease",
+      "title": "Warehouse 5000 Sq Ft Dock",
+      "price": "$3,946",
+      "summary": "Warehouse 5000 Sq Ft Dock in Annapolis, MD. Great condition. Serious inquiries only.",
+      "city": "Annapolis, MD",
+      "phone": "(240) 555-6714",
+      "created": "July 7, 2026",
+      "updated": "October 18, 2026",
+      "expires": "January 17, 2027",
+      "views": "4074",
+      "description": "Beautiful Warehouse 5000 Sq Ft Dock available for rent in Annapolis, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20103",
+      "sub": "commercial-lease",
+      "title": "Restaurant Turnkey Liquor",
+      "price": "$4,019",
+      "summary": "Restaurant Turnkey Liquor in Frederick, MD. Great condition. Serious inquiries only.",
+      "city": "Frederick, MD",
+      "phone": "(302) 555-6721",
+      "created": "October 18, 2026",
+      "updated": "January 1, 2026",
+      "expires": "April 28, 2027",
+      "views": "4211",
+      "description": "Beautiful Restaurant Turnkey Liquor available for rent in Frederick, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20104",
+      "sub": "commercial-lease",
+      "title": "Medical Office Exam Rooms",
+      "price": "$4,092",
+      "summary": "Medical Office Exam Rooms in Towson, MD. Great condition. Serious inquiries only.",
+      "city": "Towson, MD",
+      "phone": "(717) 555-6728",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "4348",
+      "description": "Beautiful Medical Office Exam Rooms available for rent in Towson, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20105",
+      "sub": "commercial-lease",
+      "title": "Pop-Up Shop Monthly",
+      "price": "$4,165",
+      "summary": "Pop-Up Shop Monthly in Rockville, MD. Great condition. Serious inquiries only.",
+      "city": "Rockville, MD",
+      "phone": "(202) 555-6735",
+      "created": "April 12, 2026",
+      "updated": "July 23, 2026",
+      "expires": "October 22, 2027",
+      "views": "4485",
+      "description": "Beautiful Pop-Up Shop Monthly available for rent in Rockville, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20106",
+      "sub": "commercial-lease",
+      "title": "Co-Working Hot Desk",
+      "price": "$4,238",
+      "summary": "Co-Working Hot Desk in Glen Burnie, MD. Great condition. Serious inquiries only.",
+      "city": "Glen Burnie, MD",
+      "phone": "(410) 555-6742",
+      "created": "July 23, 2026",
+      "updated": "October 6, 2026",
+      "expires": "January 5, 2027",
+      "views": "4622",
+      "description": "Beautiful Co-Working Hot Desk available for rent in Glen Burnie, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20107",
+      "sub": "commercial-lease",
+      "title": "Industrial 3-Phase Power",
+      "price": "$4,311",
+      "summary": "Industrial 3-Phase Power in Ellicott City, MD. Great condition. Serious inquiries only.",
+      "city": "Ellicott City, MD",
+      "phone": "(301) 555-6749",
+      "created": "October 6, 2026",
+      "updated": "January 17, 2026",
+      "expires": "April 16, 2027",
+      "views": "4759",
+      "description": "Beautiful Industrial 3-Phase Power available for rent in Ellicott City, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20108",
+      "sub": "commercial-lease",
+      "title": "Storefront with Apartment",
+      "price": "$4,384",
+      "summary": "Storefront with Apartment in Catonsville, MD. Great condition. Serious inquiries only.",
+      "city": "Catonsville, MD",
+      "phone": "(240) 555-6756",
+      "created": "January 17, 2026",
+      "updated": "April 28, 2026",
+      "expires": "July 27, 2027",
+      "views": "4896",
+      "description": "Beautiful Storefront with Apartment available for rent in Catonsville, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20109",
+      "sub": "commercial-lease",
+      "title": "Office Furnished Short Term",
+      "price": "$4,457",
+      "summary": "Office Furnished Short Term in Silver Spring, MD. Great condition. Serious inquiries only.",
+      "city": "Silver Spring, MD",
+      "phone": "(302) 555-6763",
+      "created": "April 28, 2026",
+      "updated": "July 11, 2026",
+      "expires": "October 10, 2027",
+      "views": "5033",
+      "description": "Beautiful Office Furnished Short Term available for rent in Silver Spring, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20110",
+      "sub": "commercial-lease",
+      "title": "Gym Fitness Space 4000sf",
+      "price": "$4,530",
+      "summary": "Gym Fitness Space 4000sf in Bethesda, MD. Great condition. Serious inquiries only.",
+      "city": "Bethesda, MD",
+      "phone": "(717) 555-6770",
+      "created": "July 11, 2026",
+      "updated": "October 22, 2026",
+      "expires": "January 21, 2027",
+      "views": "170",
+      "description": "Beautiful Gym Fitness Space 4000sf available for rent in Bethesda, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20111",
+      "sub": "commercial-lease",
+      "title": "Salon Suites Booth Rental",
+      "price": "$4,603",
+      "summary": "Salon Suites Booth Rental in Hagerstown, MD. Great condition. Serious inquiries only.",
+      "city": "Hagerstown, MD",
+      "phone": "(202) 555-6777",
+      "created": "October 22, 2026",
+      "updated": "January 5, 2026",
+      "expires": "April 4, 2027",
+      "views": "307",
+      "description": "Beautiful Salon Suites Booth Rental available for rent in Hagerstown, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20112",
+      "sub": "commercial-lease",
+      "title": "Retail Main Street High Traffic",
+      "price": "$4,676",
+      "summary": "Retail Main Street High Traffic in Dundalk, MD. Great condition. Serious inquiries only.",
+      "city": "Dundalk, MD",
+      "phone": "(410) 555-6784",
+      "created": "January 5, 2026",
+      "updated": "April 16, 2026",
+      "expires": "July 15, 2027",
+      "views": "444",
+      "description": "Beautiful Retail Main Street High Traffic available for rent in Dundalk, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20113",
+      "sub": "commercial-lease",
+      "title": "Office Suite Professional",
+      "price": "$4,749",
+      "summary": "Office Suite Professional in Gaithersburg, MD. Great condition. Serious inquiries only.",
+      "city": "Gaithersburg, MD",
+      "phone": "(301) 555-6791",
+      "created": "April 16, 2026",
+      "updated": "July 27, 2026",
+      "expires": "October 26, 2027",
+      "views": "581",
+      "description": "Beautiful Office Suite Professional available for rent in Gaithersburg, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20200",
+      "sub": "condos-for-rent",
+      "title": "2BR Pool & Fitness Center",
+      "price": "$2,200",
+      "summary": "2BR Pool & Fitness Center in Baltimore, MD. Great condition. Serious inquiries only.",
+      "city": "Baltimore, MD",
+      "phone": "(717) 555-7400",
+      "created": "January 21, 2026",
+      "updated": "April 4, 2026",
+      "expires": "July 3, 2027",
+      "views": "2500",
+      "description": "Beautiful 2BR Pool & Fitness Center available for rent in Baltimore, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20201",
+      "sub": "condos-for-rent",
+      "title": "1BR Waterfront Views",
+      "price": "$2,273",
+      "summary": "1BR Waterfront Views in Columbia, MD. Great condition. Serious inquiries only.",
+      "city": "Columbia, MD",
+      "phone": "(202) 555-7407",
+      "created": "April 4, 2026",
+      "updated": "July 15, 2026",
+      "expires": "October 14, 2027",
+      "views": "2637",
+      "description": "Beautiful 1BR Waterfront Views available for rent in Columbia, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20202",
+      "sub": "condos-for-rent",
+      "title": "3BR Townhouse Style",
+      "price": "$2,346",
+      "summary": "3BR Townhouse Style in Annapolis, MD. Great condition. Serious inquiries only.",
+      "city": "Annapolis, MD",
+      "phone": "(410) 555-7414",
+      "created": "July 15, 2026",
+      "updated": "October 26, 2026",
+      "expires": "January 25, 2027",
+      "views": "2774",
+      "description": "Beautiful 3BR Townhouse Style available for rent in Annapolis, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20203",
+      "sub": "condos-for-rent",
+      "title": "2BR Near Metro Walking",
+      "price": "$2,419",
+      "summary": "2BR Near Metro Walking in Frederick, MD. Great condition. Serious inquiries only.",
+      "city": "Frederick, MD",
+      "phone": "(301) 555-7421",
+      "created": "October 26, 2026",
+      "updated": "January 9, 2026",
+      "expires": "April 8, 2027",
+      "views": "2911",
+      "description": "Beautiful 2BR Near Metro Walking available for rent in Frederick, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20204",
+      "sub": "condos-for-rent",
+      "title": "1BR Resort Community",
+      "price": "$2,492",
+      "summary": "1BR Resort Community in Towson, MD. Great condition. Serious inquiries only.",
+      "city": "Towson, MD",
+      "phone": "(240) 555-7428",
+      "created": "January 9, 2026",
+      "updated": "April 20, 2026",
+      "expires": "July 19, 2027",
+      "views": "3048",
+      "description": "Beautiful 1BR Resort Community available for rent in Towson, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20205",
+      "sub": "condos-for-rent",
+      "title": "2BR Renovated Parking",
+      "price": "$2,565",
+      "summary": "2BR Renovated Parking in Rockville, MD. Great condition. Serious inquiries only.",
+      "city": "Rockville, MD",
+      "phone": "(302) 555-7435",
+      "created": "April 20, 2026",
+      "updated": "July 3, 2026",
+      "expires": "October 2, 2027",
+      "views": "3185",
+      "description": "Beautiful 2BR Renovated Parking available for rent in Rockville, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20206",
+      "sub": "condos-for-rent",
+      "title": "Penthouse 3BR Rooftop",
+      "price": "$2,638",
+      "summary": "Penthouse 3BR Rooftop in Glen Burnie, MD. Great condition. Serious inquiries only.",
+      "city": "Glen Burnie, MD",
+      "phone": "(717) 555-7442",
+      "created": "July 3, 2026",
+      "updated": "October 14, 2026",
+      "expires": "January 13, 2027",
+      "views": "3322",
+      "description": "Beautiful Penthouse 3BR Rooftop available for rent in Glen Burnie, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20207",
+      "sub": "condos-for-rent",
+      "title": "1BR Golf Course Views",
+      "price": "$2,711",
+      "summary": "1BR Golf Course Views in Ellicott City, MD. Great condition. Serious inquiries only.",
+      "city": "Ellicott City, MD",
+      "phone": "(202) 555-7449",
+      "created": "October 14, 2026",
+      "updated": "January 25, 2026",
+      "expires": "April 24, 2027",
+      "views": "3459",
+      "description": "Beautiful 1BR Golf Course Views available for rent in Ellicott City, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20208",
+      "sub": "condos-for-rent",
+      "title": "2BR Beach Access",
+      "price": "$2,784",
+      "summary": "2BR Beach Access in Catonsville, MD. Great condition. Serious inquiries only.",
+      "city": "Catonsville, MD",
+      "phone": "(410) 555-7456",
+      "created": "January 25, 2026",
+      "updated": "April 8, 2026",
+      "expires": "July 7, 2027",
+      "views": "3596",
+      "description": "Beautiful 2BR Beach Access available for rent in Catonsville, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20209",
+      "sub": "condos-for-rent",
+      "title": "Studio Downtown Walkable",
+      "price": "$2,857",
+      "summary": "Studio Downtown Walkable in Silver Spring, MD. Great condition. Serious inquiries only.",
+      "city": "Silver Spring, MD",
+      "phone": "(301) 555-7463",
+      "created": "April 8, 2026",
+      "updated": "July 19, 2026",
+      "expires": "October 18, 2027",
+      "views": "3733",
+      "description": "Beautiful Studio Downtown Walkable available for rent in Silver Spring, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20210",
+      "sub": "condos-for-rent",
+      "title": "3BR Family Friendly",
+      "price": "$2,930",
+      "summary": "3BR Family Friendly in Bethesda, MD. Great condition. Serious inquiries only.",
+      "city": "Bethesda, MD",
+      "phone": "(240) 555-7470",
+      "created": "July 19, 2026",
+      "updated": "October 2, 2026",
+      "expires": "January 1, 2027",
+      "views": "3870",
+      "description": "Beautiful 3BR Family Friendly available for rent in Bethesda, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20211",
+      "sub": "condos-for-rent",
+      "title": "1BR Historic Building",
+      "price": "$3,003",
+      "summary": "1BR Historic Building in Hagerstown, MD. Great condition. Serious inquiries only.",
+      "city": "Hagerstown, MD",
+      "phone": "(302) 555-7477",
+      "created": "October 2, 2026",
+      "updated": "January 13, 2026",
+      "expires": "April 12, 2027",
+      "views": "4007",
+      "description": "Beautiful 1BR Historic Building available for rent in Hagerstown, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20212",
+      "sub": "condos-for-rent",
+      "title": "2BR Pool & Fitness Center",
+      "price": "$3,076",
+      "summary": "2BR Pool & Fitness Center in Dundalk, MD. Great condition. Serious inquiries only.",
+      "city": "Dundalk, MD",
+      "phone": "(717) 555-7484",
+      "created": "January 13, 2026",
+      "updated": "April 24, 2026",
+      "expires": "July 23, 2027",
+      "views": "4144",
+      "description": "Beautiful 2BR Pool & Fitness Center available for rent in Dundalk, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20213",
+      "sub": "condos-for-rent",
+      "title": "1BR Waterfront Views",
+      "price": "$3,149",
+      "summary": "1BR Waterfront Views in Gaithersburg, MD. Great condition. Serious inquiries only.",
+      "city": "Gaithersburg, MD",
+      "phone": "(202) 555-7491",
+      "created": "April 24, 2026",
+      "updated": "July 7, 2026",
+      "expires": "October 6, 2027",
+      "views": "4281",
+      "description": "Beautiful 1BR Waterfront Views available for rent in Gaithersburg, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20300",
+      "sub": "houses-for-rent",
+      "title": "3BR Fenced Yard Garage",
+      "price": "$600",
+      "summary": "3BR Fenced Yard Garage in Baltimore, MD. Great condition. Serious inquiries only.",
+      "city": "Baltimore, MD",
+      "phone": "(240) 555-8100",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "1200",
+      "description": "Beautiful 3BR Fenced Yard Garage available for rent in Baltimore, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20301",
+      "sub": "houses-for-rent",
+      "title": "4BR Large Lot Quiet Street",
+      "price": "$673",
+      "summary": "4BR Large Lot Quiet Street in Columbia, MD. Great condition. Serious inquiries only.",
+      "city": "Columbia, MD",
+      "phone": "(302) 555-8107",
+      "created": "April 12, 2026",
+      "updated": "July 23, 2026",
+      "expires": "October 22, 2027",
+      "views": "1337",
+      "description": "Beautiful 4BR Large Lot Quiet Street available for rent in Columbia, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20302",
+      "sub": "houses-for-rent",
+      "title": "2BR Cottage Pet Friendly",
+      "price": "$746",
+      "summary": "2BR Cottage Pet Friendly in Annapolis, MD. Great condition. Serious inquiries only.",
+      "city": "Annapolis, MD",
+      "phone": "(717) 555-8114",
+      "created": "July 23, 2026",
+      "updated": "October 6, 2026",
+      "expires": "January 5, 2027",
+      "views": "1474",
+      "description": "Beautiful 2BR Cottage Pet Friendly available for rent in Annapolis, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20303",
+      "sub": "houses-for-rent",
+      "title": "3BR Ranch Single Level",
+      "price": "$819",
+      "summary": "3BR Ranch Single Level in Frederick, MD. Great condition. Serious inquiries only.",
+      "city": "Frederick, MD",
+      "phone": "(202) 555-8121",
+      "created": "October 6, 2026",
+      "updated": "January 17, 2026",
+      "expires": "April 16, 2027",
+      "views": "1611",
+      "description": "Beautiful 3BR Ranch Single Level available for rent in Frederick, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20304",
+      "sub": "houses-for-rent",
+      "title": "4BR Colonial Near Downtown",
+      "price": "$892",
+      "summary": "4BR Colonial Near Downtown in Towson, MD. Great condition. Serious inquiries only.",
+      "city": "Towson, MD",
+      "phone": "(410) 555-8128",
+      "created": "January 17, 2026",
+      "updated": "April 28, 2026",
+      "expires": "July 27, 2027",
+      "views": "1748",
+      "description": "Beautiful 4BR Colonial Near Downtown available for rent in Towson, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20305",
+      "sub": "houses-for-rent",
+      "title": "2BR Bungalow All Utilities",
+      "price": "$965",
+      "summary": "2BR Bungalow All Utilities in Rockville, MD. Great condition. Serious inquiries only.",
+      "city": "Rockville, MD",
+      "phone": "(301) 555-8135",
+      "created": "April 28, 2026",
+      "updated": "July 11, 2026",
+      "expires": "October 10, 2027",
+      "views": "1885",
+      "description": "Beautiful 2BR Bungalow All Utilities available for rent in Rockville, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20306",
+      "sub": "houses-for-rent",
+      "title": "3BR Split-Level Deck",
+      "price": "$1,038",
+      "summary": "3BR Split-Level Deck in Glen Burnie, MD. Great condition. Serious inquiries only.",
+      "city": "Glen Burnie, MD",
+      "phone": "(240) 555-8142",
+      "created": "July 11, 2026",
+      "updated": "October 22, 2026",
+      "expires": "January 21, 2027",
+      "views": "2022",
+      "description": "Beautiful 3BR Split-Level Deck available for rent in Glen Burnie, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20307",
+      "sub": "houses-for-rent",
+      "title": "5BR Executive Home Pool",
+      "price": "$1,111",
+      "summary": "5BR Executive Home Pool in Ellicott City, MD. Great condition. Serious inquiries only.",
+      "city": "Ellicott City, MD",
+      "phone": "(302) 555-8149",
+      "created": "October 22, 2026",
+      "updated": "January 5, 2026",
+      "expires": "April 4, 2027",
+      "views": "2159",
+      "description": "Beautiful 5BR Executive Home Pool available for rent in Ellicott City, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20308",
+      "sub": "houses-for-rent",
+      "title": "2BR Townhouse End Unit",
+      "price": "$1,184",
+      "summary": "2BR Townhouse End Unit in Catonsville, MD. Great condition. Serious inquiries only.",
+      "city": "Catonsville, MD",
+      "phone": "(717) 555-8156",
+      "created": "January 5, 2026",
+      "updated": "April 16, 2026",
+      "expires": "July 15, 2027",
+      "views": "2296",
+      "description": "Beautiful 2BR Townhouse End Unit available for rent in Catonsville, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20309",
+      "sub": "houses-for-rent",
+      "title": "3BR Cape Cod Near Beach",
+      "price": "$1,257",
+      "summary": "3BR Cape Cod Near Beach in Silver Spring, MD. Great condition. Serious inquiries only.",
+      "city": "Silver Spring, MD",
+      "phone": "(202) 555-8163",
+      "created": "April 16, 2026",
+      "updated": "July 27, 2026",
+      "expires": "October 26, 2027",
+      "views": "2433",
+      "description": "Beautiful 3BR Cape Cod Near Beach available for rent in Silver Spring, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20310",
+      "sub": "houses-for-rent",
+      "title": "4BR Modern Farmhouse New",
+      "price": "$1,330",
+      "summary": "4BR Modern Farmhouse New in Bethesda, MD. Great condition. Serious inquiries only.",
+      "city": "Bethesda, MD",
+      "phone": "(410) 555-8170",
+      "created": "July 27, 2026",
+      "updated": "October 10, 2026",
+      "expires": "January 9, 2027",
+      "views": "2570",
+      "description": "Beautiful 4BR Modern Farmhouse New available for rent in Bethesda, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20311",
+      "sub": "houses-for-rent",
+      "title": "2BR Cabin Woods Secluded",
+      "price": "$1,403",
+      "summary": "2BR Cabin Woods Secluded in Hagerstown, MD. Great condition. Serious inquiries only.",
+      "city": "Hagerstown, MD",
+      "phone": "(301) 555-8177",
+      "created": "October 10, 2026",
+      "updated": "January 21, 2026",
+      "expires": "April 20, 2027",
+      "views": "2707",
+      "description": "Beautiful 2BR Cabin Woods Secluded available for rent in Hagerstown, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20312",
+      "sub": "houses-for-rent",
+      "title": "3BR Fenced Yard Garage",
+      "price": "$1,476",
+      "summary": "3BR Fenced Yard Garage in Dundalk, MD. Great condition. Serious inquiries only.",
+      "city": "Dundalk, MD",
+      "phone": "(240) 555-8184",
+      "created": "January 21, 2026",
+      "updated": "April 4, 2026",
+      "expires": "July 3, 2027",
+      "views": "2844",
+      "description": "Beautiful 3BR Fenced Yard Garage available for rent in Dundalk, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20313",
+      "sub": "houses-for-rent",
+      "title": "4BR Large Lot Quiet Street",
+      "price": "$1,549",
+      "summary": "4BR Large Lot Quiet Street in Gaithersburg, MD. Great condition. Serious inquiries only.",
+      "city": "Gaithersburg, MD",
+      "phone": "(302) 555-8191",
+      "created": "April 4, 2026",
+      "updated": "July 15, 2026",
+      "expires": "October 14, 2027",
+      "views": "2981",
+      "description": "Beautiful 4BR Large Lot Quiet Street available for rent in Gaithersburg, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20400",
+      "sub": "housing-wanted",
+      "title": "Couple Seeking 2BR Under 1800",
+      "price": "$3,450",
+      "summary": "Couple Seeking 2BR Under 1800 in Baltimore, MD. Great condition. Serious inquiries only.",
+      "city": "Baltimore, MD",
+      "phone": "(410) 555-8800",
+      "created": "January 9, 2026",
+      "updated": "April 20, 2026",
+      "expires": "July 19, 2027",
+      "views": "4900",
+      "description": "Beautiful Couple Seeking 2BR Under 1800 available for rent in Baltimore, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20401",
+      "sub": "housing-wanted",
+      "title": "Professional 1BR Near Transit",
+      "price": "$3,523",
+      "summary": "Professional 1BR Near Transit in Columbia, MD. Great condition. Serious inquiries only.",
+      "city": "Columbia, MD",
+      "phone": "(301) 555-8807",
+      "created": "April 20, 2026",
+      "updated": "July 3, 2026",
+      "expires": "October 2, 2027",
+      "views": "5037",
+      "description": "Beautiful Professional 1BR Near Transit available for rent in Columbia, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20402",
+      "sub": "housing-wanted",
+      "title": "Family of 4 3BR Good Schools",
+      "price": "$3,596",
+      "summary": "Family of 4 3BR Good Schools in Annapolis, MD. Great condition. Serious inquiries only.",
+      "city": "Annapolis, MD",
+      "phone": "(240) 555-8814",
+      "created": "July 3, 2026",
+      "updated": "October 14, 2026",
+      "expires": "January 13, 2027",
+      "views": "174",
+      "description": "Beautiful Family of 4 3BR Good Schools available for rent in Annapolis, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20403",
+      "sub": "housing-wanted",
+      "title": "Retired Couple Quiet 2BR",
+      "price": "$3,669",
+      "summary": "Retired Couple Quiet 2BR in Frederick, MD. Great condition. Serious inquiries only.",
+      "city": "Frederick, MD",
+      "phone": "(302) 555-8821",
+      "created": "October 14, 2026",
+      "updated": "January 25, 2026",
+      "expires": "April 24, 2027",
+      "views": "311",
+      "description": "Beautiful Retired Couple Quiet 2BR available for rent in Frederick, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20404",
+      "sub": "housing-wanted",
+      "title": "Grad Student Room or Studio",
+      "price": "$3,742",
+      "summary": "Grad Student Room or Studio in Towson, MD. Great condition. Serious inquiries only.",
+      "city": "Towson, MD",
+      "phone": "(717) 555-8828",
+      "created": "January 25, 2026",
+      "updated": "April 8, 2026",
+      "expires": "July 7, 2027",
+      "views": "448",
+      "description": "Beautiful Grad Student Room or Studio available for rent in Towson, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20405",
+      "sub": "housing-wanted",
+      "title": "Young Pro Furnished 1BR",
+      "price": "$3,815",
+      "summary": "Young Pro Furnished 1BR in Rockville, MD. Great condition. Serious inquiries only.",
+      "city": "Rockville, MD",
+      "phone": "(202) 555-8835",
+      "created": "April 8, 2026",
+      "updated": "July 19, 2026",
+      "expires": "October 18, 2027",
+      "views": "585",
+      "description": "Beautiful Young Pro Furnished 1BR available for rent in Rockville, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20406",
+      "sub": "housing-wanted",
+      "title": "Family 2BR Pet Friendly",
+      "price": "$3,888",
+      "summary": "Family 2BR Pet Friendly in Glen Burnie, MD. Great condition. Serious inquiries only.",
+      "city": "Glen Burnie, MD",
+      "phone": "(410) 555-8842",
+      "created": "July 19, 2026",
+      "updated": "October 2, 2026",
+      "expires": "January 1, 2027",
+      "views": "722",
+      "description": "Beautiful Family 2BR Pet Friendly available for rent in Glen Burnie, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20407",
+      "sub": "housing-wanted",
+      "title": "Senior Accessible Ground Floor",
+      "price": "$3,961",
+      "summary": "Senior Accessible Ground Floor in Ellicott City, MD. Great condition. Serious inquiries only.",
+      "city": "Ellicott City, MD",
+      "phone": "(301) 555-8849",
+      "created": "October 2, 2026",
+      "updated": "January 13, 2026",
+      "expires": "April 12, 2027",
+      "views": "859",
+      "description": "Beautiful Senior Accessible Ground Floor available for rent in Ellicott City, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20408",
+      "sub": "housing-wanted",
+      "title": "Remote Worker 2BR Office",
+      "price": "$4,034",
+      "summary": "Remote Worker 2BR Office in Catonsville, MD. Great condition. Serious inquiries only.",
+      "city": "Catonsville, MD",
+      "phone": "(240) 555-8856",
+      "created": "January 13, 2026",
+      "updated": "April 24, 2026",
+      "expires": "July 23, 2027",
+      "views": "996",
+      "description": "Beautiful Remote Worker 2BR Office available for rent in Catonsville, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20409",
+      "sub": "housing-wanted",
+      "title": "Couple Room Shared House",
+      "price": "$4,107",
+      "summary": "Couple Room Shared House in Silver Spring, MD. Great condition. Serious inquiries only.",
+      "city": "Silver Spring, MD",
+      "phone": "(302) 555-8863",
+      "created": "April 24, 2026",
+      "updated": "July 7, 2026",
+      "expires": "October 6, 2027",
+      "views": "1133",
+      "description": "Beautiful Couple Room Shared House available for rent in Silver Spring, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20410",
+      "sub": "housing-wanted",
+      "title": "Artist Live/Work Space",
+      "price": "$4,180",
+      "summary": "Artist Live/Work Space in Bethesda, MD. Great condition. Serious inquiries only.",
+      "city": "Bethesda, MD",
+      "phone": "(717) 555-8870",
+      "created": "July 7, 2026",
+      "updated": "October 18, 2026",
+      "expires": "January 17, 2027",
+      "views": "1270",
+      "description": "Beautiful Artist Live/Work Space available for rent in Bethesda, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20411",
+      "sub": "housing-wanted",
+      "title": "Military Family 3BR Near Base",
+      "price": "$4,253",
+      "summary": "Military Family 3BR Near Base in Hagerstown, MD. Great condition. Serious inquiries only.",
+      "city": "Hagerstown, MD",
+      "phone": "(202) 555-8877",
+      "created": "October 18, 2026",
+      "updated": "January 1, 2026",
+      "expires": "April 28, 2027",
+      "views": "1407",
+      "description": "Beautiful Military Family 3BR Near Base available for rent in Hagerstown, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20412",
+      "sub": "housing-wanted",
+      "title": "Couple Seeking 2BR Under 1800",
+      "price": "$4,326",
+      "summary": "Couple Seeking 2BR Under 1800 in Dundalk, MD. Great condition. Serious inquiries only.",
+      "city": "Dundalk, MD",
+      "phone": "(410) 555-8884",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "1544",
+      "description": "Beautiful Couple Seeking 2BR Under 1800 available for rent in Dundalk, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20413",
+      "sub": "housing-wanted",
+      "title": "Professional 1BR Near Transit",
+      "price": "$4,399",
+      "summary": "Professional 1BR Near Transit in Gaithersburg, MD. Great condition. Serious inquiries only.",
+      "city": "Gaithersburg, MD",
+      "phone": "(301) 555-8891",
+      "created": "April 12, 2026",
+      "updated": "July 23, 2026",
+      "expires": "October 22, 2027",
+      "views": "1681",
+      "description": "Beautiful Professional 1BR Near Transit available for rent in Gaithersburg, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20500",
+      "sub": "mobile-homes-for-rent",
+      "title": "2BR All Age Community",
+      "price": "$1,850",
+      "summary": "2BR All Age Community in Baltimore, MD. Great condition. Serious inquiries only.",
+      "city": "Baltimore, MD",
+      "phone": "(717) 555-9500",
+      "created": "January 17, 2026",
+      "updated": "April 28, 2026",
+      "expires": "July 27, 2027",
+      "views": "3600",
+      "description": "Beautiful 2BR All Age Community available for rent in Baltimore, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20501",
+      "sub": "mobile-homes-for-rent",
+      "title": "3BR Manufactured Spacious",
+      "price": "$1,923",
+      "summary": "3BR Manufactured Spacious in Columbia, MD. Great condition. Serious inquiries only.",
+      "city": "Columbia, MD",
+      "phone": "(202) 555-9507",
+      "created": "April 28, 2026",
+      "updated": "July 11, 2026",
+      "expires": "October 10, 2027",
+      "views": "3737",
+      "description": "Beautiful 3BR Manufactured Spacious available for rent in Columbia, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20502",
+      "sub": "mobile-homes-for-rent",
+      "title": "1BR Senior 55+ Community",
+      "price": "$1,996",
+      "summary": "1BR Senior 55+ Community in Annapolis, MD. Great condition. Serious inquiries only.",
+      "city": "Annapolis, MD",
+      "phone": "(410) 555-9514",
+      "created": "July 11, 2026",
+      "updated": "October 22, 2026",
+      "expires": "January 21, 2027",
+      "views": "3874",
+      "description": "Beautiful 1BR Senior 55+ Community available for rent in Annapolis, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20503",
+      "sub": "mobile-homes-for-rent",
+      "title": "2BR Pet Friendly Lot",
+      "price": "$2,069",
+      "summary": "2BR Pet Friendly Lot in Frederick, MD. Great condition. Serious inquiries only.",
+      "city": "Frederick, MD",
+      "phone": "(301) 555-9521",
+      "created": "October 22, 2026",
+      "updated": "January 5, 2026",
+      "expires": "April 4, 2027",
+      "views": "4011",
+      "description": "Beautiful 2BR Pet Friendly Lot available for rent in Frederick, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20504",
+      "sub": "mobile-homes-for-rent",
+      "title": "3BR Double Wide Corner",
+      "price": "$2,142",
+      "summary": "3BR Double Wide Corner in Towson, MD. Great condition. Serious inquiries only.",
+      "city": "Towson, MD",
+      "phone": "(240) 555-9528",
+      "created": "January 5, 2026",
+      "updated": "April 16, 2026",
+      "expires": "July 15, 2027",
+      "views": "4148",
+      "description": "Beautiful 3BR Double Wide Corner available for rent in Towson, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20505",
+      "sub": "mobile-homes-for-rent",
+      "title": "2BR Near Shopping",
+      "price": "$2,215",
+      "summary": "2BR Near Shopping in Rockville, MD. Great condition. Serious inquiries only.",
+      "city": "Rockville, MD",
+      "phone": "(302) 555-9535",
+      "created": "April 16, 2026",
+      "updated": "July 27, 2026",
+      "expires": "October 26, 2027",
+      "views": "4285",
+      "description": "Beautiful 2BR Near Shopping available for rent in Rockville, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20506",
+      "sub": "mobile-homes-for-rent",
+      "title": "2BR Park Model Furnished",
+      "price": "$2,288",
+      "summary": "2BR Park Model Furnished in Glen Burnie, MD. Great condition. Serious inquiries only.",
+      "city": "Glen Burnie, MD",
+      "phone": "(717) 555-9542",
+      "created": "July 27, 2026",
+      "updated": "October 10, 2026",
+      "expires": "January 9, 2027",
+      "views": "4422",
+      "description": "Beautiful 2BR Park Model Furnished available for rent in Glen Burnie, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20507",
+      "sub": "mobile-homes-for-rent",
+      "title": "3BR Family Community",
+      "price": "$2,361",
+      "summary": "3BR Family Community in Ellicott City, MD. Great condition. Serious inquiries only.",
+      "city": "Ellicott City, MD",
+      "phone": "(202) 555-9549",
+      "created": "October 10, 2026",
+      "updated": "January 21, 2026",
+      "expires": "April 20, 2027",
+      "views": "4559",
+      "description": "Beautiful 3BR Family Community available for rent in Ellicott City, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20508",
+      "sub": "mobile-homes-for-rent",
+      "title": "2BR Newer 2020 Model",
+      "price": "$2,434",
+      "summary": "2BR Newer 2020 Model in Catonsville, MD. Great condition. Serious inquiries only.",
+      "city": "Catonsville, MD",
+      "phone": "(410) 555-9556",
+      "created": "January 21, 2026",
+      "updated": "April 4, 2026",
+      "expires": "July 3, 2027",
+      "views": "4696",
+      "description": "Beautiful 2BR Newer 2020 Model available for rent in Catonsville, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20509",
+      "sub": "mobile-homes-for-rent",
+      "title": "1BR Affordable Starter",
+      "price": "$2,507",
+      "summary": "1BR Affordable Starter in Silver Spring, MD. Great condition. Serious inquiries only.",
+      "city": "Silver Spring, MD",
+      "phone": "(301) 555-9563",
+      "created": "April 4, 2026",
+      "updated": "July 15, 2026",
+      "expires": "October 14, 2027",
+      "views": "4833",
+      "description": "Beautiful 1BR Affordable Starter available for rent in Silver Spring, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20510",
+      "sub": "mobile-homes-for-rent",
+      "title": "2BR Lake Community",
+      "price": "$2,580",
+      "summary": "2BR Lake Community in Bethesda, MD. Great condition. Serious inquiries only.",
+      "city": "Bethesda, MD",
+      "phone": "(240) 555-9570",
+      "created": "July 15, 2026",
+      "updated": "October 26, 2026",
+      "expires": "January 25, 2027",
+      "views": "4970",
+      "description": "Beautiful 2BR Lake Community available for rent in Bethesda, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20511",
+      "sub": "mobile-homes-for-rent",
+      "title": "3BR Manufactured 55+",
+      "price": "$2,653",
+      "summary": "3BR Manufactured 55+ in Hagerstown, MD. Great condition. Serious inquiries only.",
+      "city": "Hagerstown, MD",
+      "phone": "(302) 555-9577",
+      "created": "October 26, 2026",
+      "updated": "January 9, 2026",
+      "expires": "April 8, 2027",
+      "views": "107",
+      "description": "Beautiful 3BR Manufactured 55+ available for rent in Hagerstown, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20512",
+      "sub": "mobile-homes-for-rent",
+      "title": "2BR All Age Community",
+      "price": "$2,726",
+      "summary": "2BR All Age Community in Dundalk, MD. Great condition. Serious inquiries only.",
+      "city": "Dundalk, MD",
+      "phone": "(717) 555-9584",
+      "created": "January 9, 2026",
+      "updated": "April 20, 2026",
+      "expires": "July 19, 2027",
+      "views": "244",
+      "description": "Beautiful 2BR All Age Community available for rent in Dundalk, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20513",
+      "sub": "mobile-homes-for-rent",
+      "title": "3BR Manufactured Spacious",
+      "price": "$2,799",
+      "summary": "3BR Manufactured Spacious in Gaithersburg, MD. Great condition. Serious inquiries only.",
+      "city": "Gaithersburg, MD",
+      "phone": "(202) 555-9591",
+      "created": "April 20, 2026",
+      "updated": "July 3, 2026",
+      "expires": "October 2, 2027",
+      "views": "381",
+      "description": "Beautiful 3BR Manufactured Spacious available for rent in Gaithersburg, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20600",
+      "sub": "roommates",
+      "title": "Room 3BR House $800",
+      "price": "$4,700",
+      "summary": "Room 3BR House $800 in Baltimore, MD. Great condition. Serious inquiries only.",
+      "city": "Baltimore, MD",
+      "phone": "(240) 555-1200",
+      "created": "January 25, 2026",
+      "updated": "April 8, 2026",
+      "expires": "July 7, 2027",
+      "views": "2300",
+      "description": "Beautiful Room 3BR House $800 available for rent in Baltimore, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20601",
+      "sub": "roommates",
+      "title": "Private Room 2BR $950",
+      "price": "$4,773",
+      "summary": "Private Room 2BR $950 in Columbia, MD. Great condition. Serious inquiries only.",
+      "city": "Columbia, MD",
+      "phone": "(302) 555-1207",
+      "created": "April 8, 2026",
+      "updated": "July 19, 2026",
+      "expires": "October 18, 2027",
+      "views": "2437",
+      "description": "Beautiful Private Room 2BR $950 available for rent in Columbia, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20602",
+      "sub": "roommates",
+      "title": "Room Near University $700",
+      "price": "$4,846",
+      "summary": "Room Near University $700 in Annapolis, MD. Great condition. Serious inquiries only.",
+      "city": "Annapolis, MD",
+      "phone": "(717) 555-1214",
+      "created": "July 19, 2026",
+      "updated": "October 2, 2026",
+      "expires": "January 1, 2027",
+      "views": "2574",
+      "description": "Beautiful Room Near University $700 available for rent in Annapolis, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20603",
+      "sub": "roommates",
+      "title": "Master Bed Private Bath $1100",
+      "price": "$4,919",
+      "summary": "Master Bed Private Bath $1100 in Frederick, MD. Great condition. Serious inquiries only.",
+      "city": "Frederick, MD",
+      "phone": "(202) 555-1221",
+      "created": "October 2, 2026",
+      "updated": "January 13, 2026",
+      "expires": "April 12, 2027",
+      "views": "2711",
+      "description": "Beautiful Master Bed Private Bath $1100 available for rent in Frederick, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20604",
+      "sub": "roommates",
+      "title": "Room Quiet Home $650",
+      "price": "$4,992",
+      "summary": "Room Quiet Home $650 in Towson, MD. Great condition. Serious inquiries only.",
+      "city": "Towson, MD",
+      "phone": "(410) 555-1228",
+      "created": "January 13, 2026",
+      "updated": "April 24, 2026",
+      "expires": "July 23, 2027",
+      "views": "2848",
+      "description": "Beautiful Room Quiet Home $650 available for rent in Towson, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20605",
+      "sub": "roommates",
+      "title": "Furnished Room Downtown $1000",
+      "price": "$615",
+      "summary": "Furnished Room Downtown $1000 in Rockville, MD. Great condition. Serious inquiries only.",
+      "city": "Rockville, MD",
+      "phone": "(301) 555-1235",
+      "created": "April 24, 2026",
+      "updated": "July 7, 2026",
+      "expires": "October 6, 2027",
+      "views": "2985",
+      "description": "Beautiful Furnished Room Downtown $1000 available for rent in Rockville, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20606",
+      "sub": "roommates",
+      "title": "Room Family Home Private $750",
+      "price": "$688",
+      "summary": "Room Family Home Private $750 in Glen Burnie, MD. Great condition. Serious inquiries only.",
+      "city": "Glen Burnie, MD",
+      "phone": "(240) 555-1242",
+      "created": "July 7, 2026",
+      "updated": "October 18, 2026",
+      "expires": "January 17, 2027",
+      "views": "3122",
+      "description": "Beautiful Room Family Home Private $750 available for rent in Glen Burnie, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20607",
+      "sub": "roommates",
+      "title": "Room Senior Home 55+ $600",
+      "price": "$761",
+      "summary": "Room Senior Home 55+ $600 in Ellicott City, MD. Great condition. Serious inquiries only.",
+      "city": "Ellicott City, MD",
+      "phone": "(302) 555-1249",
+      "created": "October 18, 2026",
+      "updated": "January 1, 2026",
+      "expires": "April 28, 2027",
+      "views": "3259",
+      "description": "Beautiful Room Senior Home 55+ $600 available for rent in Ellicott City, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20608",
+      "sub": "roommates",
+      "title": "Large Room Washer/Dryer $900",
+      "price": "$834",
+      "summary": "Large Room Washer/Dryer $900 in Catonsville, MD. Great condition. Serious inquiries only.",
+      "city": "Catonsville, MD",
+      "phone": "(717) 555-1256",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "3396",
+      "description": "Beautiful Large Room Washer/Dryer $900 available for rent in Catonsville, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20609",
+      "sub": "roommates",
+      "title": "Room College Town $600",
+      "price": "$907",
+      "summary": "Room College Town $600 in Silver Spring, MD. Great condition. Serious inquiries only.",
+      "city": "Silver Spring, MD",
+      "phone": "(202) 555-1263",
+      "created": "April 12, 2026",
+      "updated": "July 23, 2026",
+      "expires": "October 22, 2027",
+      "views": "3533",
+      "description": "Beautiful Room College Town $600 available for rent in Silver Spring, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20610",
+      "sub": "roommates",
+      "title": "Room Pet Friendly Dog $750",
+      "price": "$980",
+      "summary": "Room Pet Friendly Dog $750 in Bethesda, MD. Great condition. Serious inquiries only.",
+      "city": "Bethesda, MD",
+      "phone": "(410) 555-1270",
+      "created": "July 23, 2026",
+      "updated": "October 6, 2026",
+      "expires": "January 5, 2027",
+      "views": "3670",
+      "description": "Beautiful Room Pet Friendly Dog $750 available for rent in Bethesda, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20611",
+      "sub": "roommates",
+      "title": "Room Professional Household $850",
+      "price": "$1,053",
+      "summary": "Room Professional Household $850 in Hagerstown, MD. Great condition. Serious inquiries only.",
+      "city": "Hagerstown, MD",
+      "phone": "(301) 555-1277",
+      "created": "October 6, 2026",
+      "updated": "January 17, 2026",
+      "expires": "April 16, 2027",
+      "views": "3807",
+      "description": "Beautiful Room Professional Household $850 available for rent in Hagerstown, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20612",
+      "sub": "roommates",
+      "title": "Room 3BR House $800",
+      "price": "$1,126",
+      "summary": "Room 3BR House $800 in Dundalk, MD. Great condition. Serious inquiries only.",
+      "city": "Dundalk, MD",
+      "phone": "(240) 555-1284",
+      "created": "January 17, 2026",
+      "updated": "April 28, 2026",
+      "expires": "July 27, 2027",
+      "views": "3944",
+      "description": "Beautiful Room 3BR House $800 available for rent in Dundalk, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20613",
+      "sub": "roommates",
+      "title": "Private Room 2BR $950",
+      "price": "$1,199",
+      "summary": "Private Room 2BR $950 in Gaithersburg, MD. Great condition. Serious inquiries only.",
+      "city": "Gaithersburg, MD",
+      "phone": "(302) 555-1291",
+      "created": "April 28, 2026",
+      "updated": "July 11, 2026",
+      "expires": "October 10, 2027",
+      "views": "4081",
+      "description": "Beautiful Private Room 2BR $950 available for rent in Gaithersburg, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20700",
+      "sub": "townhomes-for-rent",
+      "title": "3BR Garage Patio",
+      "price": "$3,100",
+      "summary": "3BR Garage Patio in Baltimore, MD. Great condition. Serious inquiries only.",
+      "city": "Baltimore, MD",
+      "phone": "(410) 555-1900",
+      "created": "January 5, 2026",
+      "updated": "April 16, 2026",
+      "expires": "July 15, 2027",
+      "views": "1000",
+      "description": "Beautiful 3BR Garage Patio available for rent in Baltimore, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20701",
+      "sub": "townhomes-for-rent",
+      "title": "2BR End Unit Upgraded",
+      "price": "$3,173",
+      "summary": "2BR End Unit Upgraded in Columbia, MD. Great condition. Serious inquiries only.",
+      "city": "Columbia, MD",
+      "phone": "(301) 555-1907",
+      "created": "April 16, 2026",
+      "updated": "July 27, 2026",
+      "expires": "October 26, 2027",
+      "views": "1137",
+      "description": "Beautiful 2BR End Unit Upgraded available for rent in Columbia, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20702",
+      "sub": "townhomes-for-rent",
+      "title": "3BR Pool Community",
+      "price": "$3,246",
+      "summary": "3BR Pool Community in Annapolis, MD. Great condition. Serious inquiries only.",
+      "city": "Annapolis, MD",
+      "phone": "(240) 555-1914",
+      "created": "July 27, 2026",
+      "updated": "October 10, 2026",
+      "expires": "January 9, 2027",
+      "views": "1274",
+      "description": "Beautiful 3BR Pool Community available for rent in Annapolis, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20703",
+      "sub": "townhomes-for-rent",
+      "title": "2BR Affordable Near Transit",
+      "price": "$3,319",
+      "summary": "2BR Affordable Near Transit in Frederick, MD. Great condition. Serious inquiries only.",
+      "city": "Frederick, MD",
+      "phone": "(302) 555-1921",
+      "created": "October 10, 2026",
+      "updated": "January 21, 2026",
+      "expires": "April 20, 2027",
+      "views": "1411",
+      "description": "Beautiful 2BR Affordable Near Transit available for rent in Frederick, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20704",
+      "sub": "townhomes-for-rent",
+      "title": "3BR Luxury Finishes",
+      "price": "$3,392",
+      "summary": "3BR Luxury Finishes in Towson, MD. Great condition. Serious inquiries only.",
+      "city": "Towson, MD",
+      "phone": "(717) 555-1928",
+      "created": "January 21, 2026",
+      "updated": "April 4, 2026",
+      "expires": "July 3, 2027",
+      "views": "1548",
+      "description": "Beautiful 3BR Luxury Finishes available for rent in Towson, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20705",
+      "sub": "townhomes-for-rent",
+      "title": "2BR New Construction",
+      "price": "$3,465",
+      "summary": "2BR New Construction in Rockville, MD. Great condition. Serious inquiries only.",
+      "city": "Rockville, MD",
+      "phone": "(202) 555-1935",
+      "created": "April 4, 2026",
+      "updated": "July 15, 2026",
+      "expires": "October 14, 2027",
+      "views": "1685",
+      "description": "Beautiful 2BR New Construction available for rent in Rockville, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20706",
+      "sub": "townhomes-for-rent",
+      "title": "3BR Corner Lot Extra Yard",
+      "price": "$3,538",
+      "summary": "3BR Corner Lot Extra Yard in Glen Burnie, MD. Great condition. Serious inquiries only.",
+      "city": "Glen Burnie, MD",
+      "phone": "(410) 555-1942",
+      "created": "July 15, 2026",
+      "updated": "October 26, 2026",
+      "expires": "January 25, 2027",
+      "views": "1822",
+      "description": "Beautiful 3BR Corner Lot Extra Yard available for rent in Glen Burnie, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20707",
+      "sub": "townhomes-for-rent",
+      "title": "4BR Spacious Family",
+      "price": "$3,611",
+      "summary": "4BR Spacious Family in Ellicott City, MD. Great condition. Serious inquiries only.",
+      "city": "Ellicott City, MD",
+      "phone": "(301) 555-1949",
+      "created": "October 26, 2026",
+      "updated": "January 9, 2026",
+      "expires": "April 8, 2027",
+      "views": "1959",
+      "description": "Beautiful 4BR Spacious Family available for rent in Ellicott City, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20708",
+      "sub": "townhomes-for-rent",
+      "title": "2BR Walk to Shops",
+      "price": "$3,684",
+      "summary": "2BR Walk to Shops in Catonsville, MD. Great condition. Serious inquiries only.",
+      "city": "Catonsville, MD",
+      "phone": "(240) 555-1956",
+      "created": "January 9, 2026",
+      "updated": "April 20, 2026",
+      "expires": "July 19, 2027",
+      "views": "2096",
+      "description": "Beautiful 2BR Walk to Shops available for rent in Catonsville, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20709",
+      "sub": "townhomes-for-rent",
+      "title": "3BR Quiet Community",
+      "price": "$3,757",
+      "summary": "3BR Quiet Community in Silver Spring, MD. Great condition. Serious inquiries only.",
+      "city": "Silver Spring, MD",
+      "phone": "(302) 555-1963",
+      "created": "April 20, 2026",
+      "updated": "July 3, 2026",
+      "expires": "October 2, 2027",
+      "views": "2233",
+      "description": "Beautiful 3BR Quiet Community available for rent in Silver Spring, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20710",
+      "sub": "townhomes-for-rent",
+      "title": "2BR Starter Home Rental",
+      "price": "$3,830",
+      "summary": "2BR Starter Home Rental in Bethesda, MD. Great condition. Serious inquiries only.",
+      "city": "Bethesda, MD",
+      "phone": "(717) 555-1970",
+      "created": "July 3, 2026",
+      "updated": "October 14, 2026",
+      "expires": "January 13, 2027",
+      "views": "2370",
+      "description": "Beautiful 2BR Starter Home Rental available for rent in Bethesda, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20711",
+      "sub": "townhomes-for-rent",
+      "title": "3BR Water Views",
+      "price": "$3,903",
+      "summary": "3BR Water Views in Hagerstown, MD. Great condition. Serious inquiries only.",
+      "city": "Hagerstown, MD",
+      "phone": "(202) 555-1977",
+      "created": "October 14, 2026",
+      "updated": "January 25, 2026",
+      "expires": "April 24, 2027",
+      "views": "2507",
+      "description": "Beautiful 3BR Water Views available for rent in Hagerstown, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20712",
+      "sub": "townhomes-for-rent",
+      "title": "3BR Garage Patio",
+      "price": "$3,976",
+      "summary": "3BR Garage Patio in Dundalk, MD. Great condition. Serious inquiries only.",
+      "city": "Dundalk, MD",
+      "phone": "(410) 555-1984",
+      "created": "January 25, 2026",
+      "updated": "April 8, 2026",
+      "expires": "July 7, 2027",
+      "views": "2644",
+      "description": "Beautiful 3BR Garage Patio available for rent in Dundalk, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20713",
+      "sub": "townhomes-for-rent",
+      "title": "2BR End Unit Upgraded",
+      "price": "$4,049",
+      "summary": "2BR End Unit Upgraded in Gaithersburg, MD. Great condition. Serious inquiries only.",
+      "city": "Gaithersburg, MD",
+      "phone": "(301) 555-1991",
+      "created": "April 8, 2026",
+      "updated": "July 19, 2026",
+      "expires": "October 18, 2027",
+      "views": "2781",
+      "description": "Beautiful 2BR End Unit Upgraded available for rent in Gaithersburg, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20800",
+      "sub": "vacation-homes",
+      "title": "Beach House 3BR Ocean Views",
+      "price": "$1,500",
+      "summary": "Beach House 3BR Ocean Views in Baltimore, MD. Great condition. Serious inquiries only.",
+      "city": "Baltimore, MD",
+      "phone": "(717) 555-2600",
+      "created": "January 13, 2026",
+      "updated": "April 24, 2026",
+      "expires": "July 23, 2027",
+      "views": "4700",
+      "description": "Beautiful Beach House 3BR Ocean Views available for rent in Baltimore, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20801",
+      "sub": "vacation-homes",
+      "title": "Mountain Cabin 2BR Hot Tub",
+      "price": "$1,573",
+      "summary": "Mountain Cabin 2BR Hot Tub in Columbia, MD. Great condition. Serious inquiries only.",
+      "city": "Columbia, MD",
+      "phone": "(202) 555-2607",
+      "created": "April 24, 2026",
+      "updated": "July 7, 2026",
+      "expires": "October 6, 2027",
+      "views": "4837",
+      "description": "Beautiful Mountain Cabin 2BR Hot Tub available for rent in Columbia, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20802",
+      "sub": "vacation-homes",
+      "title": "Lake House 4BR Dock",
+      "price": "$1,646",
+      "summary": "Lake House 4BR Dock in Annapolis, MD. Great condition. Serious inquiries only.",
+      "city": "Annapolis, MD",
+      "phone": "(410) 555-2614",
+      "created": "July 7, 2026",
+      "updated": "October 18, 2026",
+      "expires": "January 17, 2027",
+      "views": "4974",
+      "description": "Beautiful Lake House 4BR Dock available for rent in Annapolis, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20803",
+      "sub": "vacation-homes",
+      "title": "City Condo 1BR Downtown",
+      "price": "$1,719",
+      "summary": "City Condo 1BR Downtown in Frederick, MD. Great condition. Serious inquiries only.",
+      "city": "Frederick, MD",
+      "phone": "(301) 555-2621",
+      "created": "October 18, 2026",
+      "updated": "January 1, 2026",
+      "expires": "April 28, 2027",
+      "views": "111",
+      "description": "Beautiful City Condo 1BR Downtown available for rent in Frederick, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20804",
+      "sub": "vacation-homes",
+      "title": "Ski Lodge 2BR Slopeside",
+      "price": "$1,792",
+      "summary": "Ski Lodge 2BR Slopeside in Towson, MD. Great condition. Serious inquiries only.",
+      "city": "Towson, MD",
+      "phone": "(240) 555-2628",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "248",
+      "description": "Beautiful Ski Lodge 2BR Slopeside available for rent in Towson, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20805",
+      "sub": "vacation-homes",
+      "title": "Winery Cottage Vineyard",
+      "price": "$1,865",
+      "summary": "Winery Cottage Vineyard in Rockville, MD. Great condition. Serious inquiries only.",
+      "city": "Rockville, MD",
+      "phone": "(302) 555-2635",
+      "created": "April 12, 2026",
+      "updated": "July 23, 2026",
+      "expires": "October 22, 2027",
+      "views": "385",
+      "description": "Beautiful Winery Cottage Vineyard available for rent in Rockville, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20806",
+      "sub": "vacation-homes",
+      "title": "Beachfront Condo 2BR Pool",
+      "price": "$1,938",
+      "summary": "Beachfront Condo 2BR Pool in Glen Burnie, MD. Great condition. Serious inquiries only.",
+      "city": "Glen Burnie, MD",
+      "phone": "(717) 555-2642",
+      "created": "July 23, 2026",
+      "updated": "October 6, 2026",
+      "expires": "January 5, 2027",
+      "views": "522",
+      "description": "Beautiful Beachfront Condo 2BR Pool available for rent in Glen Burnie, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20807",
+      "sub": "vacation-homes",
+      "title": "Historic B&B Breakfast",
+      "price": "$2,011",
+      "summary": "Historic B&B Breakfast in Ellicott City, MD. Great condition. Serious inquiries only.",
+      "city": "Ellicott City, MD",
+      "phone": "(202) 555-2649",
+      "created": "October 6, 2026",
+      "updated": "January 17, 2026",
+      "expires": "April 16, 2027",
+      "views": "659",
+      "description": "Beautiful Historic B&B Breakfast available for rent in Ellicott City, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20808",
+      "sub": "vacation-homes",
+      "title": "Rustic Cabin Off Grid",
+      "price": "$2,084",
+      "summary": "Rustic Cabin Off Grid in Catonsville, MD. Great condition. Serious inquiries only.",
+      "city": "Catonsville, MD",
+      "phone": "(410) 555-2656",
+      "created": "January 17, 2026",
+      "updated": "April 28, 2026",
+      "expires": "July 27, 2027",
+      "views": "796",
+      "description": "Beautiful Rustic Cabin Off Grid available for rent in Catonsville, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20809",
+      "sub": "vacation-homes",
+      "title": "Resort Villa 3BR All-Incl",
+      "price": "$2,157",
+      "summary": "Resort Villa 3BR All-Incl in Silver Spring, MD. Great condition. Serious inquiries only.",
+      "city": "Silver Spring, MD",
+      "phone": "(301) 555-2663",
+      "created": "April 28, 2026",
+      "updated": "July 11, 2026",
+      "expires": "October 10, 2027",
+      "views": "933",
+      "description": "Beautiful Resort Villa 3BR All-Incl available for rent in Silver Spring, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20810",
+      "sub": "vacation-homes",
+      "title": "Coastal Cottage Near Beach",
+      "price": "$2,230",
+      "summary": "Coastal Cottage Near Beach in Bethesda, MD. Great condition. Serious inquiries only.",
+      "city": "Bethesda, MD",
+      "phone": "(240) 555-2670",
+      "created": "July 11, 2026",
+      "updated": "October 22, 2026",
+      "expires": "January 21, 2027",
+      "views": "1070",
+      "description": "Beautiful Coastal Cottage Near Beach available for rent in Bethesda, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20811",
+      "sub": "vacation-homes",
+      "title": "Dude Ranch Family Adventure",
+      "price": "$2,303",
+      "summary": "Dude Ranch Family Adventure in Hagerstown, MD. Great condition. Serious inquiries only.",
+      "city": "Hagerstown, MD",
+      "phone": "(302) 555-2677",
+      "created": "October 22, 2026",
+      "updated": "January 5, 2026",
+      "expires": "April 4, 2027",
+      "views": "1207",
+      "description": "Beautiful Dude Ranch Family Adventure available for rent in Hagerstown, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20812",
+      "sub": "vacation-homes",
+      "title": "Beach House 3BR Ocean Views",
+      "price": "$2,376",
+      "summary": "Beach House 3BR Ocean Views in Dundalk, MD. Great condition. Serious inquiries only.",
+      "city": "Dundalk, MD",
+      "phone": "(717) 555-2684",
+      "created": "January 5, 2026",
+      "updated": "April 16, 2026",
+      "expires": "July 15, 2027",
+      "views": "1344",
+      "description": "Beautiful Beach House 3BR Ocean Views available for rent in Dundalk, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "baltimore",
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gen20813",
+      "sub": "vacation-homes",
+      "title": "Mountain Cabin 2BR Hot Tub",
+      "price": "$2,449",
+      "summary": "Mountain Cabin 2BR Hot Tub in Gaithersburg, MD. Great condition. Serious inquiries only.",
+      "city": "Gaithersburg, MD",
+      "phone": "(202) 555-2691",
+      "created": "April 16, 2026",
+      "updated": "July 27, 2026",
+      "expires": "October 26, 2027",
+      "views": "1481",
+      "description": "Beautiful Mountain Cabin 2BR Hot Tub available for rent in Gaithersburg, MD. Clean, well-maintained, and move-in ready. Convenient location near shopping, dining, and transit. Contact for showing and application.",
+      "locations": [
+        "maryland",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00000",
+      "sub": "apartments",
+      "title": "Birmingham Sample Listing 1",
+      "price": "$31523",
+      "summary": "Sample listing in Birmingham, AL. Great condition. Contact for details.",
+      "city": "Birmingham, AL",
+      "phone": "(555) 555-1097",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "380",
+      "description": "Sample listing available in Birmingham, AL. Contact for more details.",
+      "locations": [
+        "birmingham",
+        "alabama",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00001",
+      "sub": "apartments",
+      "title": "Birmingham Sample Listing 2",
+      "price": "$4854",
+      "summary": "Sample listing in Birmingham, AL. Great condition. Contact for details.",
+      "city": "Birmingham, AL",
+      "phone": "(555) 555-1098",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "663",
+      "description": "Sample listing available in Birmingham, AL. Contact for more details.",
+      "locations": [
+        "birmingham",
+        "alabama",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00002",
+      "sub": "apartments",
+      "title": "Birmingham Sample Listing 3",
+      "price": "$18570",
+      "summary": "Sample listing in Birmingham, AL. Great condition. Contact for details.",
+      "city": "Birmingham, AL",
+      "phone": "(555) 555-1099",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "282",
+      "description": "Sample listing available in Birmingham, AL. Contact for more details.",
+      "locations": [
+        "birmingham",
+        "alabama",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00003",
+      "sub": "apartments",
+      "title": "Atlanta Sample Listing 1",
+      "price": "$28448",
+      "summary": "Sample listing in Atlanta, GA. Great condition. Contact for details.",
+      "city": "Atlanta, GA",
+      "phone": "(555) 555-1100",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "495",
+      "description": "Sample listing available in Atlanta, GA. Contact for more details.",
+      "locations": [
+        "atlanta",
+        "georgia",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00004",
+      "sub": "apartments",
+      "title": "Atlanta Sample Listing 2",
+      "price": "$31159",
+      "summary": "Sample listing in Atlanta, GA. Great condition. Contact for details.",
+      "city": "Atlanta, GA",
+      "phone": "(555) 555-1101",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "92",
+      "description": "Sample listing available in Atlanta, GA. Contact for more details.",
+      "locations": [
+        "atlanta",
+        "georgia",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00005",
+      "sub": "apartments",
+      "title": "Atlanta Sample Listing 3",
+      "price": "$14094",
+      "summary": "Sample listing in Atlanta, GA. Great condition. Contact for details.",
+      "city": "Atlanta, GA",
+      "phone": "(555) 555-1102",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "511",
+      "description": "Sample listing available in Atlanta, GA. Contact for more details.",
+      "locations": [
+        "atlanta",
+        "georgia",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00006",
+      "sub": "apartments",
+      "title": "Austin Sample Listing 1",
+      "price": "$45572",
+      "summary": "Sample listing in Austin, TX. Great condition. Contact for details.",
+      "city": "Austin, TX",
+      "phone": "(555) 555-1103",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "581",
+      "description": "Sample listing available in Austin, TX. Contact for more details.",
+      "locations": [
+        "austin",
+        "texas",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00007",
+      "sub": "apartments",
+      "title": "Austin Sample Listing 2",
+      "price": "$36176",
+      "summary": "Sample listing in Austin, TX. Great condition. Contact for details.",
+      "city": "Austin, TX",
+      "phone": "(555) 555-1104",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "326",
+      "description": "Sample listing available in Austin, TX. Contact for more details.",
+      "locations": [
+        "austin",
+        "texas",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00008",
+      "sub": "apartments",
+      "title": "Austin Sample Listing 3",
+      "price": "$48195",
+      "summary": "Sample listing in Austin, TX. Great condition. Contact for details.",
+      "city": "Austin, TX",
+      "phone": "(555) 555-1105",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "895",
+      "description": "Sample listing available in Austin, TX. Contact for more details.",
+      "locations": [
+        "austin",
+        "texas",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00009",
+      "sub": "apartments",
+      "title": "Boston Sample Listing 1",
+      "price": "$8861",
+      "summary": "Sample listing in Boston, MA. Great condition. Contact for details.",
+      "city": "Boston, MA",
+      "phone": "(555) 555-1106",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "635",
+      "description": "Sample listing available in Boston, MA. Contact for more details.",
+      "locations": [
+        "boston",
+        "massachusetts",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00010",
+      "sub": "apartments",
+      "title": "Boston Sample Listing 2",
+      "price": "$13114",
+      "summary": "Sample listing in Boston, MA. Great condition. Contact for details.",
+      "city": "Boston, MA",
+      "phone": "(555) 555-1107",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "373",
+      "description": "Sample listing available in Boston, MA. Contact for more details.",
+      "locations": [
+        "boston",
+        "massachusetts",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00011",
+      "sub": "apartments",
+      "title": "Boston Sample Listing 3",
+      "price": "$20856",
+      "summary": "Sample listing in Boston, MA. Great condition. Contact for details.",
+      "city": "Boston, MA",
+      "phone": "(555) 555-1108",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "834",
+      "description": "Sample listing available in Boston, MA. Contact for more details.",
+      "locations": [
+        "boston",
+        "massachusetts",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00012",
+      "sub": "apartments",
+      "title": "Chicago Sample Listing 1",
+      "price": "$20468",
+      "summary": "Sample listing in Chicago, IL. Great condition. Contact for details.",
+      "city": "Chicago, IL",
+      "phone": "(555) 555-1109",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "446",
+      "description": "Sample listing available in Chicago, IL. Contact for more details.",
+      "locations": [
+        "chicago",
+        "illinois",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00013",
+      "sub": "apartments",
+      "title": "Chicago Sample Listing 2",
+      "price": "$14988",
+      "summary": "Sample listing in Chicago, IL. Great condition. Contact for details.",
+      "city": "Chicago, IL",
+      "phone": "(555) 555-1110",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "251",
+      "description": "Sample listing available in Chicago, IL. Contact for more details.",
+      "locations": [
+        "chicago",
+        "illinois",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00014",
+      "sub": "apartments",
+      "title": "Chicago Sample Listing 3",
+      "price": "$27149",
+      "summary": "Sample listing in Chicago, IL. Great condition. Contact for details.",
+      "city": "Chicago, IL",
+      "phone": "(555) 555-1111",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "288",
+      "description": "Sample listing available in Chicago, IL. Contact for more details.",
+      "locations": [
+        "chicago",
+        "illinois",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00015",
+      "sub": "apartments",
+      "title": "Denver Sample Listing 1",
+      "price": "$21814",
+      "summary": "Sample listing in Denver, CO. Great condition. Contact for details.",
+      "city": "Denver, CO",
+      "phone": "(555) 555-1112",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "281",
+      "description": "Sample listing available in Denver, CO. Contact for more details.",
+      "locations": [
+        "denver",
+        "colorado",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00016",
+      "sub": "apartments",
+      "title": "Denver Sample Listing 2",
+      "price": "$31343",
+      "summary": "Sample listing in Denver, CO. Great condition. Contact for details.",
+      "city": "Denver, CO",
+      "phone": "(555) 555-1113",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "915",
+      "description": "Sample listing available in Denver, CO. Contact for more details.",
+      "locations": [
+        "denver",
+        "colorado",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00017",
+      "sub": "apartments",
+      "title": "Denver Sample Listing 3",
+      "price": "$4824",
+      "summary": "Sample listing in Denver, CO. Great condition. Contact for details.",
+      "city": "Denver, CO",
+      "phone": "(555) 555-1114",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "149",
+      "description": "Sample listing available in Denver, CO. Contact for more details.",
+      "locations": [
+        "denver",
+        "colorado",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00018",
+      "sub": "apartments",
+      "title": "Houston Sample Listing 1",
+      "price": "$25838",
+      "summary": "Sample listing in Houston, TX. Great condition. Contact for details.",
+      "city": "Houston, TX",
+      "phone": "(555) 555-1115",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "558",
+      "description": "Sample listing available in Houston, TX. Contact for more details.",
+      "locations": [
+        "houston",
+        "texas",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00019",
+      "sub": "apartments",
+      "title": "Houston Sample Listing 2",
+      "price": "$4215",
+      "summary": "Sample listing in Houston, TX. Great condition. Contact for details.",
+      "city": "Houston, TX",
+      "phone": "(555) 555-1116",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "390",
+      "description": "Sample listing available in Houston, TX. Contact for more details.",
+      "locations": [
+        "houston",
+        "texas",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00020",
+      "sub": "apartments",
+      "title": "Houston Sample Listing 3",
+      "price": "$26270",
+      "summary": "Sample listing in Houston, TX. Great condition. Contact for details.",
+      "city": "Houston, TX",
+      "phone": "(555) 555-1117",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "444",
+      "description": "Sample listing available in Houston, TX. Contact for more details.",
+      "locations": [
+        "houston",
+        "texas",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00021",
+      "sub": "apartments",
+      "title": "Las Vegas Sample Listing 1",
+      "price": "$28217",
+      "summary": "Sample listing in Las Vegas, NV. Great condition. Contact for details.",
+      "city": "Las Vegas, NV",
+      "phone": "(555) 555-1118",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "260",
+      "description": "Sample listing available in Las Vegas, NV. Contact for more details.",
+      "locations": [
+        "las-vegas",
+        "nevada",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00022",
+      "sub": "apartments",
+      "title": "Las Vegas Sample Listing 2",
+      "price": "$20268",
+      "summary": "Sample listing in Las Vegas, NV. Great condition. Contact for details.",
+      "city": "Las Vegas, NV",
+      "phone": "(555) 555-1119",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "495",
+      "description": "Sample listing available in Las Vegas, NV. Contact for more details.",
+      "locations": [
+        "las-vegas",
+        "nevada",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00023",
+      "sub": "apartments",
+      "title": "Las Vegas Sample Listing 3",
+      "price": "$46568",
+      "summary": "Sample listing in Las Vegas, NV. Great condition. Contact for details.",
+      "city": "Las Vegas, NV",
+      "phone": "(555) 555-1120",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "486",
+      "description": "Sample listing available in Las Vegas, NV. Contact for more details.",
+      "locations": [
+        "las-vegas",
+        "nevada",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00024",
+      "sub": "apartments",
+      "title": "Miami Sample Listing 1",
+      "price": "$12222",
+      "summary": "Sample listing in Miami, FL. Great condition. Contact for details.",
+      "city": "Miami, FL",
+      "phone": "(555) 555-1121",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "400",
+      "description": "Sample listing available in Miami, FL. Contact for more details.",
+      "locations": [
+        "miami",
+        "florida",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00025",
+      "sub": "apartments",
+      "title": "Miami Sample Listing 2",
+      "price": "$11667",
+      "summary": "Sample listing in Miami, FL. Great condition. Contact for details.",
+      "city": "Miami, FL",
+      "phone": "(555) 555-1122",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "526",
+      "description": "Sample listing available in Miami, FL. Contact for more details.",
+      "locations": [
+        "miami",
+        "florida",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00026",
+      "sub": "apartments",
+      "title": "Miami Sample Listing 3",
+      "price": "$18141",
+      "summary": "Sample listing in Miami, FL. Great condition. Contact for details.",
+      "city": "Miami, FL",
+      "phone": "(555) 555-1123",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "382",
+      "description": "Sample listing available in Miami, FL. Contact for more details.",
+      "locations": [
+        "miami",
+        "florida",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00027",
+      "sub": "apartments",
+      "title": "Nashville Sample Listing 1",
+      "price": "$40215",
+      "summary": "Sample listing in Nashville, TN. Great condition. Contact for details.",
+      "city": "Nashville, TN",
+      "phone": "(555) 555-1124",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "231",
+      "description": "Sample listing available in Nashville, TN. Contact for more details.",
+      "locations": [
+        "nashville",
+        "tennessee",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00028",
+      "sub": "apartments",
+      "title": "Nashville Sample Listing 2",
+      "price": "$26590",
+      "summary": "Sample listing in Nashville, TN. Great condition. Contact for details.",
+      "city": "Nashville, TN",
+      "phone": "(555) 555-1125",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "989",
+      "description": "Sample listing available in Nashville, TN. Contact for more details.",
+      "locations": [
+        "nashville",
+        "tennessee",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00029",
+      "sub": "apartments",
+      "title": "Nashville Sample Listing 3",
+      "price": "$30943",
+      "summary": "Sample listing in Nashville, TN. Great condition. Contact for details.",
+      "city": "Nashville, TN",
+      "phone": "(555) 555-1126",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "204",
+      "description": "Sample listing available in Nashville, TN. Contact for more details.",
+      "locations": [
+        "nashville",
+        "tennessee",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00030",
+      "sub": "apartments",
+      "title": "New York City: Manhattan Sample Listing 1",
+      "price": "$48318",
+      "summary": "Sample listing in New York City: Manhattan, NY. Great condition. Contact for details.",
+      "city": "New York City: Manhattan, NY",
+      "phone": "(555) 555-1127",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "942",
+      "description": "Sample listing available in New York City: Manhattan, NY. Contact for more details.",
+      "locations": [
+        "new-york-city-manhattan",
+        "new-york",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00031",
+      "sub": "apartments",
+      "title": "New York City: Manhattan Sample Listing 2",
+      "price": "$27106",
+      "summary": "Sample listing in New York City: Manhattan, NY. Great condition. Contact for details.",
+      "city": "New York City: Manhattan, NY",
+      "phone": "(555) 555-1128",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "454",
+      "description": "Sample listing available in New York City: Manhattan, NY. Contact for more details.",
+      "locations": [
+        "new-york-city-manhattan",
+        "new-york",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00032",
+      "sub": "apartments",
+      "title": "New York City: Manhattan Sample Listing 3",
+      "price": "$8309",
+      "summary": "Sample listing in New York City: Manhattan, NY. Great condition. Contact for details.",
+      "city": "New York City: Manhattan, NY",
+      "phone": "(555) 555-1129",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "574",
+      "description": "Sample listing available in New York City: Manhattan, NY. Contact for more details.",
+      "locations": [
+        "new-york-city-manhattan",
+        "new-york",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00033",
+      "sub": "apartments",
+      "title": "Phoenix Sample Listing 1",
+      "price": "$3624",
+      "summary": "Sample listing in Phoenix, AZ. Great condition. Contact for details.",
+      "city": "Phoenix, AZ",
+      "phone": "(555) 555-1130",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "918",
+      "description": "Sample listing available in Phoenix, AZ. Contact for more details.",
+      "locations": [
+        "phoenix",
+        "arizona",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00034",
+      "sub": "apartments",
+      "title": "Phoenix Sample Listing 2",
+      "price": "$38356",
+      "summary": "Sample listing in Phoenix, AZ. Great condition. Contact for details.",
+      "city": "Phoenix, AZ",
+      "phone": "(555) 555-1131",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "165",
+      "description": "Sample listing available in Phoenix, AZ. Contact for more details.",
+      "locations": [
+        "phoenix",
+        "arizona",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00035",
+      "sub": "apartments",
+      "title": "Phoenix Sample Listing 3",
+      "price": "$7008",
+      "summary": "Sample listing in Phoenix, AZ. Great condition. Contact for details.",
+      "city": "Phoenix, AZ",
+      "phone": "(555) 555-1132",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "886",
+      "description": "Sample listing available in Phoenix, AZ. Contact for more details.",
+      "locations": [
+        "phoenix",
+        "arizona",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00036",
+      "sub": "apartments",
+      "title": "Seattle Sample Listing 1",
+      "price": "$5497",
+      "summary": "Sample listing in Seattle, WA. Great condition. Contact for details.",
+      "city": "Seattle, WA",
+      "phone": "(555) 555-1133",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "81",
+      "description": "Sample listing available in Seattle, WA. Contact for more details.",
+      "locations": [
+        "seattle",
+        "washington",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00037",
+      "sub": "apartments",
+      "title": "Seattle Sample Listing 2",
+      "price": "$8199",
+      "summary": "Sample listing in Seattle, WA. Great condition. Contact for details.",
+      "city": "Seattle, WA",
+      "phone": "(555) 555-1134",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "799",
+      "description": "Sample listing available in Seattle, WA. Contact for more details.",
+      "locations": [
+        "seattle",
+        "washington",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00038",
+      "sub": "apartments",
+      "title": "Seattle Sample Listing 3",
+      "price": "$48176",
+      "summary": "Sample listing in Seattle, WA. Great condition. Contact for details.",
+      "city": "Seattle, WA",
+      "phone": "(555) 555-1135",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "933",
+      "description": "Sample listing available in Seattle, WA. Contact for more details.",
+      "locations": [
+        "seattle",
+        "washington",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00039",
+      "sub": "apartments",
+      "title": "Toronto Sample Listing 1",
+      "price": "$11361",
+      "summary": "Sample listing in Toronto, ON. Great condition. Contact for details.",
+      "city": "Toronto, ON",
+      "phone": "(555) 555-1136",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "481",
+      "description": "Sample listing available in Toronto, ON. Contact for more details.",
+      "locations": [
+        "toronto",
+        "canada"
+      ]
+    },
+    {
+      "id": "rnt00040",
+      "sub": "apartments",
+      "title": "Toronto Sample Listing 2",
+      "price": "$22806",
+      "summary": "Sample listing in Toronto, ON. Great condition. Contact for details.",
+      "city": "Toronto, ON",
+      "phone": "(555) 555-1137",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "184",
+      "description": "Sample listing available in Toronto, ON. Contact for more details.",
+      "locations": [
+        "toronto",
+        "canada"
+      ]
+    },
+    {
+      "id": "rnt00041",
+      "sub": "apartments",
+      "title": "Toronto Sample Listing 3",
+      "price": "$20838",
+      "summary": "Sample listing in Toronto, ON. Great condition. Contact for details.",
+      "city": "Toronto, ON",
+      "phone": "(555) 555-1138",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "365",
+      "description": "Sample listing available in Toronto, ON. Contact for more details.",
+      "locations": [
+        "toronto",
+        "canada"
+      ]
+    },
+    {
+      "id": "rnt00042",
+      "sub": "apartments",
+      "title": "Vancouver Sample Listing 1",
+      "price": "$44428",
+      "summary": "Sample listing in Vancouver, BC. Great condition. Contact for details.",
+      "city": "Vancouver, BC",
+      "phone": "(555) 555-1139",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "948",
+      "description": "Sample listing available in Vancouver, BC. Contact for more details.",
+      "locations": [
+        "vancouver",
+        "canada"
+      ]
+    },
+    {
+      "id": "rnt00043",
+      "sub": "apartments",
+      "title": "Vancouver Sample Listing 2",
+      "price": "$2994",
+      "summary": "Sample listing in Vancouver, BC. Great condition. Contact for details.",
+      "city": "Vancouver, BC",
+      "phone": "(555) 555-1140",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "163",
+      "description": "Sample listing available in Vancouver, BC. Contact for more details.",
+      "locations": [
+        "vancouver",
+        "canada"
+      ]
+    },
+    {
+      "id": "rnt00044",
+      "sub": "apartments",
+      "title": "Vancouver Sample Listing 3",
+      "price": "$15429",
+      "summary": "Sample listing in Vancouver, BC. Great condition. Contact for details.",
+      "city": "Vancouver, BC",
+      "phone": "(555) 555-1141",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "877",
+      "description": "Sample listing available in Vancouver, BC. Contact for more details.",
+      "locations": [
+        "vancouver",
+        "canada"
+      ]
+    },
+    {
+      "id": "rnt00045",
+      "sub": "apartments",
+      "title": "Montreal Sample Listing 1",
+      "price": "$32990",
+      "summary": "Sample listing in Montreal, QC. Great condition. Contact for details.",
+      "city": "Montreal, QC",
+      "phone": "(555) 555-1142",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "998",
+      "description": "Sample listing available in Montreal, QC. Contact for more details.",
+      "locations": [
+        "montreal",
+        "canada"
+      ]
+    },
+    {
+      "id": "rnt00046",
+      "sub": "apartments",
+      "title": "Montreal Sample Listing 2",
+      "price": "$20731",
+      "summary": "Sample listing in Montreal, QC. Great condition. Contact for details.",
+      "city": "Montreal, QC",
+      "phone": "(555) 555-1143",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "486",
+      "description": "Sample listing available in Montreal, QC. Contact for more details.",
+      "locations": [
+        "montreal",
+        "canada"
+      ]
+    },
+    {
+      "id": "rnt00047",
+      "sub": "apartments",
+      "title": "Montreal Sample Listing 3",
+      "price": "$28366",
+      "summary": "Sample listing in Montreal, QC. Great condition. Contact for details.",
+      "city": "Montreal, QC",
+      "phone": "(555) 555-1144",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "454",
+      "description": "Sample listing available in Montreal, QC. Contact for more details.",
+      "locations": [
+        "montreal",
+        "canada"
+      ]
+    },
+    {
+      "id": "rnt00048",
+      "sub": "apartments",
+      "title": "San Marcos Sample Listing 1",
+      "price": "$28089",
+      "summary": "Sample listing in San Marcos, TX. Great condition. Contact for details.",
+      "city": "San Marcos, TX",
+      "phone": "(555) 555-137",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "882",
+      "description": "Sample listing available in San Marcos, TX. Contact for more details.",
+      "locations": [
+        "san-marcos",
+        "texas",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00049",
+      "sub": "apartments",
+      "title": "San Marcos Sample Listing 2",
+      "price": "$16459",
+      "summary": "Sample listing in San Marcos, TX. Great condition. Contact for details.",
+      "city": "San Marcos, TX",
+      "phone": "(555) 555-138",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "644",
+      "description": "Sample listing available in San Marcos, TX. Contact for more details.",
+      "locations": [
+        "san-marcos",
+        "texas",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00050",
+      "sub": "apartments",
+      "title": "San Marcos Sample Listing 3",
+      "price": "$17808",
+      "summary": "Sample listing in San Marcos, TX. Great condition. Contact for details.",
+      "city": "San Marcos, TX",
+      "phone": "(555) 555-139",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "206",
+      "description": "Sample listing available in San Marcos, TX. Contact for more details.",
+      "locations": [
+        "san-marcos",
+        "texas",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00051",
+      "sub": "apartments",
+      "title": "Killeen - Temple - Fort Hood Sample Listing 1",
+      "price": "$5163",
+      "summary": "Sample listing in Killeen, TX. Great condition. Contact for details.",
+      "city": "Killeen, TX",
+      "phone": "(555) 555-140",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "467",
+      "description": "Sample listing available in Killeen, TX. Contact for more details.",
+      "locations": [
+        "killeen-temple-fort-hood",
+        "texas",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00052",
+      "sub": "apartments",
+      "title": "Killeen - Temple - Fort Hood Sample Listing 2",
+      "price": "$30499",
+      "summary": "Sample listing in Killeen, TX. Great condition. Contact for details.",
+      "city": "Killeen, TX",
+      "phone": "(555) 555-141",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "852",
+      "description": "Sample listing available in Killeen, TX. Contact for more details.",
+      "locations": [
+        "killeen-temple-fort-hood",
+        "texas",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00053",
+      "sub": "apartments",
+      "title": "Killeen - Temple - Fort Hood Sample Listing 3",
+      "price": "$42503",
+      "summary": "Sample listing in Killeen, TX. Great condition. Contact for details.",
+      "city": "Killeen, TX",
+      "phone": "(555) 555-142",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "962",
+      "description": "Sample listing available in Killeen, TX. Contact for more details.",
+      "locations": [
+        "killeen-temple-fort-hood",
+        "texas",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00054",
+      "sub": "apartments",
+      "title": "Corpus Christi Sample Listing 1",
+      "price": "$3431",
+      "summary": "Sample listing in Corpus Christi, TX. Great condition. Contact for details.",
+      "city": "Corpus Christi, TX",
+      "phone": "(555) 555-143",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "975",
+      "description": "Sample listing available in Corpus Christi, TX. Contact for more details.",
+      "locations": [
+        "corpus-christi",
+        "texas",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00055",
+      "sub": "apartments",
+      "title": "Corpus Christi Sample Listing 2",
+      "price": "$33635",
+      "summary": "Sample listing in Corpus Christi, TX. Great condition. Contact for details.",
+      "city": "Corpus Christi, TX",
+      "phone": "(555) 555-144",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "636",
+      "description": "Sample listing available in Corpus Christi, TX. Contact for more details.",
+      "locations": [
+        "corpus-christi",
+        "texas",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00056",
+      "sub": "apartments",
+      "title": "Corpus Christi Sample Listing 3",
+      "price": "$45020",
+      "summary": "Sample listing in Corpus Christi, TX. Great condition. Contact for details.",
+      "city": "Corpus Christi, TX",
+      "phone": "(555) 555-145",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "139",
+      "description": "Sample listing available in Corpus Christi, TX. Contact for more details.",
+      "locations": [
+        "corpus-christi",
+        "texas",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00057",
+      "sub": "apartments",
+      "title": "Laredo Sample Listing 1",
+      "price": "$24559",
+      "summary": "Sample listing in Laredo, TX. Great condition. Contact for details.",
+      "city": "Laredo, TX",
+      "phone": "(555) 555-146",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "317",
+      "description": "Sample listing available in Laredo, TX. Contact for more details.",
+      "locations": [
+        "laredo",
+        "texas",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00058",
+      "sub": "apartments",
+      "title": "Laredo Sample Listing 2",
+      "price": "$18803",
+      "summary": "Sample listing in Laredo, TX. Great condition. Contact for details.",
+      "city": "Laredo, TX",
+      "phone": "(555) 555-147",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "748",
+      "description": "Sample listing available in Laredo, TX. Contact for more details.",
+      "locations": [
+        "laredo",
+        "texas",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00059",
+      "sub": "apartments",
+      "title": "Laredo Sample Listing 3",
+      "price": "$25206",
+      "summary": "Sample listing in Laredo, TX. Great condition. Contact for details.",
+      "city": "Laredo, TX",
+      "phone": "(555) 555-148",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "936",
+      "description": "Sample listing available in Laredo, TX. Contact for more details.",
+      "locations": [
+        "laredo",
+        "texas",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00060",
+      "sub": "apartments",
+      "title": "College Station Sample Listing 1",
+      "price": "$32140",
+      "summary": "Sample listing in College Station, TX. Great condition. Contact for details.",
+      "city": "College Station, TX",
+      "phone": "(555) 555-149",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "110",
+      "description": "Sample listing available in College Station, TX. Contact for more details.",
+      "locations": [
+        "college-station",
+        "texas",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00061",
+      "sub": "apartments",
+      "title": "College Station Sample Listing 2",
+      "price": "$7410",
+      "summary": "Sample listing in College Station, TX. Great condition. Contact for details.",
+      "city": "College Station, TX",
+      "phone": "(555) 555-150",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "59",
+      "description": "Sample listing available in College Station, TX. Contact for more details.",
+      "locations": [
+        "college-station",
+        "texas",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00062",
+      "sub": "apartments",
+      "title": "College Station Sample Listing 3",
+      "price": "$2135",
+      "summary": "Sample listing in College Station, TX. Great condition. Contact for details.",
+      "city": "College Station, TX",
+      "phone": "(555) 555-151",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "568",
+      "description": "Sample listing available in College Station, TX. Contact for more details.",
+      "locations": [
+        "college-station",
+        "texas",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00063",
+      "sub": "apartments",
+      "title": "Waco Sample Listing 1",
+      "price": "$36537",
+      "summary": "Sample listing in Waco, TX. Great condition. Contact for details.",
+      "city": "Waco, TX",
+      "phone": "(555) 555-152",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "336",
+      "description": "Sample listing available in Waco, TX. Contact for more details.",
+      "locations": [
+        "waco",
+        "texas",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00064",
+      "sub": "apartments",
+      "title": "Waco Sample Listing 2",
+      "price": "$35888",
+      "summary": "Sample listing in Waco, TX. Great condition. Contact for details.",
+      "city": "Waco, TX",
+      "phone": "(555) 555-153",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "445",
+      "description": "Sample listing available in Waco, TX. Contact for more details.",
+      "locations": [
+        "waco",
+        "texas",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00065",
+      "sub": "apartments",
+      "title": "Waco Sample Listing 3",
+      "price": "$41675",
+      "summary": "Sample listing in Waco, TX. Great condition. Contact for details.",
+      "city": "Waco, TX",
+      "phone": "(555) 555-154",
+      "created": "January 1, 2026",
+      "updated": "April 12, 2026",
+      "expires": "July 11, 2027",
+      "views": "481",
+      "description": "Sample listing available in Waco, TX. Contact for more details.",
+      "locations": [
+        "waco",
+        "texas",
+        "united-states"
+      ]
+    },
+    {
+      "id": "orl20001",
+      "sub": "apartments",
+      "title": "Spacious 2BR Apartment in Downtown Orlando",
+      "price": ",850/mo",
+      "summary": "Beautiful 2-bedroom apartment in downtown Orlando, FL. Near dining and nightlife.",
+      "city": "Orlando, FL",
+      "phone": "(407) 555-2201",
+      "created": "January 10, 2026",
+      "updated": "July 1, 2026",
+      "expires": "January 10, 2027",
+      "views": "445",
+      "description": "Stunning 2-bedroom, 2-bathroom apartment in the heart of downtown Orlando. Features include granite countertops, stainless steel appliances, in-unit washer and dryer, walk-in closets, and a private balcony. Community amenities include pool, fitness center, and covered parking. Walking distance to restaurants, shops, and entertainment.",
+      "locations": [
+        "orlando",
+        "florida",
+        "united-states"
+      ]
+    },
+    {
+      "id": "orl20002",
+      "sub": "condos-for-rent",
+      "title": "Luxury Condo Near Lake Eola",
+      "price": ",200/mo",
+      "summary": "Upscale condo rental near Lake Eola in Orlando, FL. Water views.",
+      "city": "Orlando, FL",
+      "phone": "(407) 555-2202",
+      "created": "February 15, 2026",
+      "updated": "August 20, 2026",
+      "expires": "February 15, 2027",
+      "views": "378",
+      "description": "Elegant 3-bedroom, 2-bathroom condo overlooking Lake Eola in Orlando. Open floor plan with floor-to-ceiling windows, modern kitchen with quartz countertops, and hardwood flooring throughout. Resort-style pool, sundeck, and 24-hour concierge. Minutes from I-4 and the Orlando Science Center.",
+      "locations": [
+        "orlando",
+        "florida",
+        "united-states"
+      ]
+    },
+    {
+      "id": "orl20003",
+      "sub": "houses-for-rent",
+      "title": "4BR Family Home in Winter Park",
+      "price": ",800/mo",
+      "summary": "Spacious family home for rent in Winter Park near Orlando, FL. Great schools.",
+      "city": "Winter Park, FL",
+      "phone": "(407) 555-2203",
+      "created": "March 22, 2026",
+      "updated": "September 5, 2026",
+      "expires": "March 22, 2027",
+      "views": "289",
+      "description": "Charming 4-bedroom, 3-bathroom single-family home in Winter Park near Orlando. Features a large fenced backyard, two-car garage, updated kitchen with breakfast nook, and a spacious living room. Located in a top-rated school district. Close to parks, shopping, and dining.",
+      "locations": [
+        "orlando",
+        "florida",
+        "united-states"
+      ]
+    },
+    {
+      "id": "ocl20001",
+      "sub": "apartments",
+      "title": "Modern 2BR Apartment near Downtown Ocala",
+      "price": "$1,450/mo",
+      "summary": "Newly renovated 2BR apartment near downtown Ocala, FL.",
+      "city": "Ocala, FL",
+      "phone": "(352) 555-4201",
+      "created": "January 20, 2026",
+      "updated": "July 20, 2026",
+      "expires": "January 20, 2027",
+      "views": "345",
+      "description": "Freshly renovated 2BR apartment near downtown Ocala.",
+      "locations": [
+        "ocala",
+        "florida",
+        "united-states"
+      ]
+    },
+    {
+      "id": "ocl20002",
+      "sub": "houses-for-rent",
+      "title": "Country Cottage on 1 Acre in Ocala",
+      "price": "$1,800/mo",
+      "summary": "Charming 3BR cottage on 1 acre in Ocala, FL.",
+      "city": "Ocala, FL",
+      "phone": "(352) 555-4202",
+      "created": "February 25, 2026",
+      "updated": "August 25, 2026",
+      "expires": "February 25, 2027",
+      "views": "278",
+      "description": "Charming 3BR cottage on a full acre in Ocala horse country.",
+      "locations": [
+        "ocala",
+        "florida",
+        "united-states"
+      ]
+    },
+    {
+      "id": "ocl20003",
+      "sub": "commercial-lease",
+      "title": "Retail Space on State Road 200",
+      "price": "$2,200/mo",
+      "summary": "Prime retail location on SR 200 in Ocala, FL.",
+      "city": "Ocala, FL",
+      "phone": "(352) 555-4203",
+      "created": "March 22, 2026",
+      "updated": "September 22, 2026",
+      "expires": "March 22, 2027",
+      "views": "156",
+      "description": "1,800 sq ft retail space in Ocala.",
+      "locations": [
+        "ocala",
+        "florida",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gnv20001",
+      "sub": "apartments",
+      "title": "Student-Friendly 3BR near UF Campus",
+      "price": "$1,600/mo",
+      "summary": "3BR apartment near University of Florida campus.",
+      "city": "Gainesville, FL",
+      "phone": "(352) 555-5201",
+      "created": "January 25, 2026",
+      "updated": "July 25, 2026",
+      "expires": "January 25, 2027",
+      "views": "567",
+      "description": "Spacious 3BR apartment near UF campus.",
+      "locations": [
+        "gainesville",
+        "florida",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gnv20002",
+      "sub": "townhomes-for-rent",
+      "title": "Modern Townhome in Butler Plaza Area",
+      "price": "$2,000/mo",
+      "summary": "3BR townhome near Butler Plaza in Gainesville, FL.",
+      "city": "Gainesville, FL",
+      "phone": "(352) 555-5202",
+      "created": "February 18, 2026",
+      "updated": "August 18, 2026",
+      "expires": "February 18, 2027",
+      "views": "345",
+      "description": "Brand new 3BR townhome near Butler Plaza.",
+      "locations": [
+        "gainesville",
+        "florida",
+        "united-states"
+      ]
+    },
+    {
+      "id": "gnv20003",
+      "sub": "houses-for-rent",
+      "title": "Renovated Bungalow in Downtown Gainesville",
+      "price": "$2,200/mo",
+      "summary": "Charming 2BR bungalow in downtown Gainesville, FL.",
+      "city": "Gainesville, FL",
+      "phone": "(352) 555-5203",
+      "created": "March 30, 2026",
+      "updated": "September 30, 2026",
+      "expires": "March 30, 2027",
+      "views": "278",
+      "description": "Beautifully renovated 2BR bungalow in downtown Gainesville.",
+      "locations": [
+        "gainesville",
+        "florida",
+        "united-states"
+      ]
+    },
+    {
+      "id": "jax20001",
+      "sub": "apartments",
+      "title": "Luxury Apartment in San Marco, Jacksonville",
+      "price": "$2,400/mo",
+      "summary": "2BR luxury apartment in San Marco, Jacksonville, FL.",
+      "city": "Jacksonville, FL",
+      "phone": "(904) 555-6201",
+      "created": "January 20, 2026",
+      "updated": "July 20, 2026",
+      "expires": "January 20, 2027",
+      "views": "456",
+      "description": "Upscale 2BR apartment in San Marco, Jacksonville.",
+      "locations": [
+        "jacksonville",
+        "florida",
+        "united-states"
+      ]
+    },
+    {
+      "id": "jax20002",
+      "sub": "condos-for-rent",
+      "title": "Riverside Condo with River Views",
+      "price": "$2,800/mo",
+      "summary": "3BR condo in Riverside, Jacksonville, FL.",
+      "city": "Jacksonville, FL",
+      "phone": "(904) 555-6202",
+      "created": "February 28, 2026",
+      "updated": "August 28, 2026",
+      "expires": "February 28, 2027",
+      "views": "378",
+      "description": "Gorgeous 3BR condo in historic Riverside.",
+      "locations": [
+        "jacksonville",
+        "florida",
+        "united-states"
+      ]
+    },
+    {
+      "id": "jax20003",
+      "sub": "houses-for-rent",
+      "title": "4BR Pool Home in Mandarin",
+      "price": "$2,600/mo",
+      "summary": "Family home with pool in Mandarin area, Jacksonville, FL.",
+      "city": "Jacksonville, FL",
+      "phone": "(904) 555-6203",
+      "created": "March 25, 2026",
+      "updated": "September 25, 2026",
+      "expires": "March 25, 2027",
+      "views": "289",
+      "description": "Spacious 4BR home with screened-in pool in Mandarin.",
+      "locations": [
+        "jacksonville",
+        "florida",
+        "united-states"
+      ]
+    },
+    {
+      "id": "lak20001",
+      "sub": "apartments",
+      "title": "Modern Apartment in Downtown Lakeland",
+      "price": "$1,550/mo",
+      "summary": "2BR apartment in downtown Lakeland, FL.",
+      "city": "Lakeland, FL",
+      "phone": "(863) 555-7201",
+      "created": "January 18, 2026",
+      "updated": "July 18, 2026",
+      "expires": "January 18, 2027",
+      "views": "389",
+      "description": "Stylish 2BR apartment in downtown Lakeland.",
+      "locations": [
+        "lakeland",
+        "florida",
+        "united-states"
+      ]
+    },
+    {
+      "id": "lak20002",
+      "sub": "houses-for-rent",
+      "title": "3BR Pool Home in South Lakeland",
+      "price": "$2,100/mo",
+      "summary": "Family home with pool in South Lakeland, FL.",
+      "city": "Lakeland, FL",
+      "phone": "(863) 555-7202",
+      "created": "February 25, 2026",
+      "updated": "August 25, 2026",
+      "expires": "February 25, 2027",
+      "views": "278",
+      "description": "3BR home with screened-in pool in South Lakeland.",
+      "locations": [
+        "lakeland",
+        "florida",
+        "united-states"
+      ]
+    },
+    {
+      "id": "lak20003",
+      "sub": "mobile-homes-for-rent",
+      "title": "Furnished Mobile Home near Lake Hollingsworth",
+      "price": "$1,200/mo",
+      "summary": "Furnished 2BR mobile home in Lakeland, FL.",
+      "city": "Lakeland, FL",
+      "phone": "(863) 555-7203",
+      "created": "March 30, 2026",
+      "updated": "September 30, 2026",
+      "expires": "March 30, 2027",
+      "views": "156",
+      "description": "Furnished 2BR mobile home near Lake Hollingsworth.",
+      "locations": [
+        "lakeland",
+        "florida",
+        "united-states"
+      ]
+    },
+    {
+      "id": "spc20001",
+      "sub": "apartments",
+      "title": "2BR Apartment in Melbourne",
+      "price": "$1,400/month",
+      "summary": "2BR/2BA apartment. Pool, gym, near beaches. Pets welcome.",
+      "city": "Melbourne, FL",
+      "phone": "(321) 555-0009",
+      "created": "2026-01-15T10:00:00Z",
+      "updated": "2026-01-15T10:00:00Z",
+      "expires": "2026-02-15T10:00:00Z",
+      "views": 68,
+      "description": "Spacious 2BR/2BA apartment in Melbourne. Community pool and fitness center. 5 minutes to the beach. Cats and small dogs welcome.",
+      "locations": [
+        "space-coast",
+        "florida",
+        "united-states"
+      ]
+    },
+    {
+      "id": "spc20002",
+      "sub": "houses-for-rent",
+      "title": "3BR House in Palm Bay",
+      "price": "$1,800/month",
+      "summary": "3BR/2BA house. 2-car garage, fenced yard. Near schools.",
+      "city": "Palm Bay, FL",
+      "phone": "(321) 555-0010",
+      "created": "2026-01-16T10:00:00Z",
+      "updated": "2026-01-16T10:00:00Z",
+      "expires": "2026-02-16T10:00:00Z",
+      "views": 52,
+      "description": "3BR/2BA single family home with 2-car garage. Fenced backyard, screened porch. Great neighborhood near schools.",
+      "locations": [
+        "space-coast",
+        "florida",
+        "united-states"
+      ]
+    },
+    {
+      "id": "spc20003",
+      "sub": "roommates",
+      "title": "Room in Cocoa Beach",
+      "price": "$700/month",
+      "summary": "Private room in shared house. Near beach. Utilities included.",
+      "city": "Cocoa Beach, FL",
+      "phone": "(321) 555-0011",
+      "created": "2026-01-17T10:00:00Z",
+      "updated": "2026-01-17T10:00:00Z",
+      "expires": "2026-02-17T10:00:00Z",
+      "views": 41,
+      "description": "Private room in quiet shared house. Walking distance to beach. All utilities and WiFi included. Available now.",
+      "locations": [
+        "space-coast",
+        "florida",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00066",
+      "sub": "apartments",
+      "title": "Luxury 2BR/2BA Apartment in Downtown Orlando",
+      "price": "$2,100/mo",
+      "summary": "Modern 2-bedroom apartment in the heart of downtown Orlando. In-unit washer/dryer, granite counters, resort-style pool. Pet friendly.",
+      "city": "Miami, FL",
+      "phone": "(305) 555-8131",
+      "created": "June 9, 2026",
+      "updated": "June 22, 2026",
+      "expires": "January 16, 2027",
+      "views": "181",
+      "description": "This stunning 2-bedroom, 2-bathroom apartment is located in a luxury community in downtown Orlando. The open floor plan features 9-foot ceilings, hardwood-style flooring throughout, and floor-to-ceiling windows.\n\nThe kitchen includes granite countertops, stainless steel appliances, a tile backsplash, and a breakfast bar. The master bedroom has an en-suite bathroom with dual vanities and a walk-in closet.\n\nCommunity amenities include a resort-style swimming pool with sundeck, fitness center, dog park, business center, and covered parking. The community is walking distance to restaurants, nightlife, and the Orlando Creative Village.\n\n12-month lease. $500 security deposit. Pet friendly with a $250 pet deposit. Available August 1.",
+      "locations": [
+        "miami",
+        "fl",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00067",
+      "sub": "houses-for-rent",
+      "title": "3BR/2BA Pool Home in Winter Park - Great Schools",
+      "price": "$2,800/mo",
+      "summary": "Spacious 3-bedroom pool home in the Winter Park school district. Fenced yard, 2-car garage, updated kitchen. Close to shops and dining.",
+      "city": "Miami, FL",
+      "phone": "(305) 555-5781",
+      "created": "July 8, 2026",
+      "updated": "July 12, 2026",
+      "expires": "January 16, 2027",
+      "views": "491",
+      "description": "This beautiful 3-bedroom, 2-bathroom home is located in a quiet neighborhood in Winter Park, within walking distance of top-rated schools. The home features a heated swimming pool and a fully fenced backyard.\n\nThe open-concept floor plan includes a living room, dining room, and an updated kitchen with quartz countertops, soft-close cabinets, and stainless steel appliances. The master suite is separate from the other bedrooms and includes a walk-in closet and en-suite bathroom.\n\nAdditional features include a 2-car garage, indoor laundry room, covered patio, and mature landscaping. The home is minutes from Park Avenue shopping and dining, Rollins College, and the 417 Expressway.\n\n12-month lease minimum. Pool maintenance included in rent. Available September 1.",
+      "locations": [
+        "miami",
+        "fl",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00068",
+      "sub": "roommates",
+      "title": "Room Available in 3BR House Near UCF - $900/mo",
+      "price": "$900/mo",
+      "summary": "Private room available in a shared 3-bedroom house near UCF. Shared bathroom and common areas. Utilities included up to $100.",
+      "city": "Tallahassee, FL",
+      "phone": "(850) 555-2206",
+      "created": "June 24, 2026",
+      "updated": "June 29, 2026",
+      "expires": "January 16, 2027",
+      "views": "187",
+      "description": "A private room is available in a comfortable 3-bedroom house located just 5 minutes from the University of Central Florida. The room is approximately 12x14 feet with a closet and ceiling fan.\n\nThe house has 2 full bathrooms (one shared), a living room, kitchen, and a backyard. Common areas are cleaned weekly. The kitchen is fully stocked with cookware and dishes.\n\nUtilities are included up to $100 per month (electric, water, internet). Internet is high-speed fiber with speeds up to 500 Mbps.\n\nLooking for a responsible, quiet housemate who is either a student or young professional. No smoking, no pets. Month-to-month lease after an initial 6-month commitment. Available immediately.",
+      "locations": [
+        "tallahassee",
+        "fl",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00069",
+      "sub": "condos-for-rent",
+      "title": "Oceanfront 1BR Condo in Cocoa Beach",
+      "price": "$1,850/mo",
+      "summary": "Beachfront 1-bedroom condo with direct ocean access. Balcony with ocean views. Resort amenities including pool and hot tub.",
+      "city": "Orlando, FL",
+      "phone": "(407) 555-1014",
+      "created": "June 23, 2026",
+      "updated": "June 29, 2026",
+      "expires": "January 16, 2027",
+      "views": "71",
+      "description": "Wake up to the sound of waves in this gorgeous oceanfront 1-bedroom condo in Cocoa Beach. The unit features a private balcony with direct ocean views, perfect for morning coffee or evening sunsets.\n\nThe open floor plan includes a living area, dining area, and a kitchen with granite countertops and modern appliances. The bedroom has a king-size bed, walk-in closet, and en-suite bathroom.\n\nThe community offers a heated oceanfront pool, hot tub, fitness center, and direct beach access through a private walkway. The unit includes one assigned parking space in the covered garage.\n\nThis is a popular vacation destination so the rental rate varies by season. The listed rate is for a 12-month lease. Short-term leases available at a higher rate. No pets, no smoking.",
+      "locations": [
+        "orlando",
+        "fl",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00070",
+      "sub": "townhomes-for-rent",
+      "title": "New Construction 3BR Townhome in Lake Nona",
+      "price": "$2,400/mo",
+      "summary": "Brand new 3-bedroom townhome in Lake Nona's Town Center. Modern design, 2-car garage, community amenities. Never lived in.",
+      "city": "St. Petersburg, FL",
+      "phone": "(727) 555-3419",
+      "created": "June 5, 2026",
+      "updated": "June 7, 2026",
+      "expires": "January 16, 2027",
+      "views": "26",
+      "description": "Be the first to live in this brand new 3-bedroom, 2.5-bathroom townhome in the heart of Lake Nona's Town Center. The modern design features an open-concept main floor with a gourmet kitchen, dining area, and living room.\n\nThe kitchen includes quartz countertops, a large island, soft-close cabinets, and stainless steel appliances. The second floor has all three bedrooms, including a master suite with an en-suite bathroom and walk-in closet.\n\nThe townhome includes a 2-car garage and a private patio. Community amenities include a pool, fitness center, walking trails, and a dog park. Located near the USTA National Campus, Nemours Children's Hospital, and the Orlando International Airport.\n\n12-month lease. Lawn maintenance included. Smart home features including a smart thermostat and keyless entry.",
+      "locations": [
+        "st.-petersburg",
+        "fl",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00071",
+      "sub": "commercial-lease",
+      "title": "Retail Space for Lease in Busy Shopping Plaza",
+      "price": "$22/sq ft",
+      "summary": "1,500 sq ft retail space in a high-traffic shopping plaza. Great visibility, ample parking. Former restaurant space available for quick build-out.",
+      "city": "Jacksonville, FL",
+      "phone": "(904) 555-7050",
+      "created": "June 5, 2026",
+      "updated": "June 11, 2026",
+      "expires": "January 16, 2027",
+      "views": "143",
+      "description": "This 1,500 square foot retail space is available for lease in one of Central Florida's busiest shopping plazas. The space is located on the main road with excellent visibility and over 30,000 vehicles passing daily.\n\nThe space was formerly a restaurant and includes existing infrastructure for a commercial kitchen, including grease trap, hood ventilation, and appropriate electrical and gas connections. This makes it ideal for a restaurant, café, or food-related business.\n\nThe plaza has ample parking with over 200 spaces, and is anchored by a major grocery store. Co-tenants include a pharmacy, bank, and fitness center.\n\nTriple net lease. Tenant responsible for taxes, insurance, and maintenance. Landlord willing to offer a tenant improvement allowance for qualified tenants. Available for immediate occupancy.",
+      "locations": [
+        "jacksonville",
+        "fl",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00072",
+      "sub": "vacation-homes",
+      "title": "4BR Pool Home Near Disney World - Sleeps 10",
+      "price": "$350/night",
+      "summary": "Luxury 4-bedroom vacation home with private pool, game room, and themed bedrooms. 10 minutes to Disney World.",
+      "city": "Jacksonville, FL",
+      "phone": "(904) 555-6068",
+      "created": "June 9, 2026",
+      "updated": "June 14, 2026",
+      "expires": "January 16, 2027",
+      "views": "339",
+      "description": "This stunning 4-bedroom, 3-bathroom vacation home is located just 10 minutes from the Walt Disney World entrance. It features a private screened-in pool and spa, a game room with pool table, and themed bedrooms that kids absolutely love.\n\nThe home comfortably sleeps 10 guests with a master king suite, two queen bedrooms, and a bunk room with four twin beds. The open-concept living area includes a fully equipped kitchen, dining area, and spacious living room with a 65-inch smart TV.\n\nCommunity amenities include a clubhouse, community pool, playground, and sports courts. The home is professionally managed and cleaned between each guest stay. Fresh linens and towels are provided.\n\nWeekly and monthly discounts available. Rates vary by season. Cleaning fee and taxes are additional. Minimum stay of 3 nights.",
+      "locations": [
+        "jacksonville",
+        "fl",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00073",
+      "sub": "apartments",
+      "title": "Cozy Studio Apartment in Gainesville - UF Area",
+      "price": "$1,100/mo",
+      "summary": "Furnished studio apartment near the University of Florida. All utilities included. Walking distance to campus.",
+      "city": "St. Petersburg, FL",
+      "phone": "(727) 555-4019",
+      "created": "June 16, 2026",
+      "updated": "June 22, 2026",
+      "expires": "January 16, 2027",
+      "views": "145",
+      "description": "This fully furnished studio apartment is perfect for a UF student or young professional. Located just two blocks from the University of Florida campus, you can walk to class in minutes.\n\nThe apartment includes a full-size bed, desk and chair, dresser, mini kitchen with a microwave, mini fridge, and coffee maker. The bathroom has a walk-in shower. All utilities including high-speed internet are included in the rent.\n\nThe building features controlled entry, on-site laundry, and a shared study lounge. Parking is available for an additional $50/month.\n\nThis is a great option for someone who wants a simple, affordable living situation close to campus. Available August 1 for the academic year. 12-month lease preferred.",
+      "locations": [
+        "st.-petersburg",
+        "fl",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00074",
+      "sub": "houses-for-rent",
+      "title": "2BR/1BA Bungalow in Historic St. Augustine",
+      "price": "$1,650/mo",
+      "summary": "Charming 2-bedroom bungalow in the historic district of St. Augustine. Original hardwood floors, screened porch. Walk to everything.",
+      "city": "Miami, FL",
+      "phone": "(305) 555-3087",
+      "created": "June 6, 2026",
+      "updated": "June 9, 2026",
+      "expires": "January 16, 2027",
+      "views": "183",
+      "description": "This charming 2-bedroom, 1-bathroom bungalow is located in the heart of historic St. Augustine. The home was built in the 1920s and retains its original hardwood floors, built-in bookshelves, and vintage character.\n\nThe updated kitchen includes butcher block countertops, a farmhouse sink, and modern appliances while maintaining the home's historic charm. The screened front porch is perfect for relaxing and watching the world go by.\n\nThe backyard is a private oasis with mature oak trees and a small garden. The location is unbeatable - walk to restaurants, shops, St. George Street, and the beaches.\n\nPets considered on a case-by-case basis with additional deposit. No smoking. 12-month lease. Available October 1.",
+      "locations": [
+        "miami",
+        "fl",
+        "united-states"
+      ]
+    },
+    {
+      "id": "rnt00075",
+      "sub": "roommates",
+      "title": "Private Room in Quiet Tampa Neighborhood - $750/mo",
+      "price": "$750/mo",
+      "summary": "Furnished private room in a quiet 2-bedroom apartment. Shared with one female roommate. All utilities and internet included.",
+      "city": "Miami, FL",
+      "phone": "(305) 555-6106",
+      "created": "June 1, 2026",
+      "updated": "June 7, 2026",
+      "expires": "January 16, 2027",
+      "views": "323",
+      "description": "A private furnished room is available in a quiet 2-bedroom apartment in the Carrollwood area of Tampa. The room includes a full-size bed, dresser, desk, and closet.\n\nThe apartment has 1 full bathroom shared between two residents, a living room, kitchen, and a small balcony. All utilities including high-speed internet and streaming services are included in the rent.\n\nLooking for a female roommate who is responsible, clean, and respectful of shared spaces. No overnight guests more than 2 nights per week. No smoking, no pets.\n\nThe apartment complex has a pool, fitness center, and laundry facility. There is one assigned parking space. The location is convenient to Tampa International Airport, International Mall, and major highways.\n\nAvailable August 1. Month-to-month after initial 6-month lease.",
+      "locations": [
+        "miami",
+        "fl",
+        "united-states"
+      ]
+    }
+  ]
+}
