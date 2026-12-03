@@ -1,10 +1,33 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useDispatch, useSelector } from "react-redux";
 import { clearAuthError, loginUser } from "../store/authSlice.js";
+
+const FACEBOOK_ERROR_MESSAGES = {
+  not_configured:
+    "Facebook sign-in is not configured yet. Please use email and password or contact support.",
+  cancelled: "Facebook sign-in was cancelled.",
+  invalid_state: "Your Facebook sign-in session expired. Please try again.",
+  missing_code: "Facebook did not return a sign-in code. Please try again.",
+  token_failed: "We could not complete Facebook sign-in. Please try again.",
+  profile_failed: "We could not read your Facebook profile. Please try again.",
+  email_required:
+    "Facebook did not share a verified email address. Please create an account with email instead.",
+  account_conflict:
+    "This Facebook account is already linked to another account. Please contact support.",
+  pending:
+    "Your Facebook account has been created and is awaiting admin approval. Please try again once it has been approved.",
+  rejected:
+    "Your account registration was rejected. Please contact support if you believe this is a mistake.",
+  blocked:
+    "Your account has been blocked. Please contact support if you believe this is a mistake.",
+  inactive: "Your account is not active. Please contact support.",
+  rate_limited: "Too many sign-in attempts. Please try again later.",
+  server_error: "Something went wrong during Facebook sign-in. Please try again."
+};
 
 export default function LoginPage() {
   const dispatch = useDispatch();
@@ -14,6 +37,25 @@ export default function LoginPage() {
 
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
+  const [facebookError, setFacebookError] = useState("");
+
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    const code = params.get("facebookError");
+    if (!code) return;
+
+    setFacebookError(
+      FACEBOOK_ERROR_MESSAGES[code] || FACEBOOK_ERROR_MESSAGES.server_error
+    );
+
+    params.delete("facebookError");
+    const query = params.toString();
+    window.history.replaceState(
+      null,
+      "",
+      `${window.location.pathname}${query ? `?${query}` : ""}`
+    );
+  }, []);
 
   const handleSubmit = async (event) => {
     event.preventDefault();
@@ -47,6 +89,15 @@ export default function LoginPage() {
       <section>
         <h1 className="text-[20px] font-normal m-0 mb-[13px] text-[var(--color-heading-dark)] dark:text-white">Returning user?</h1>
 
+        {facebookError && (
+          <div
+            role="alert"
+            className="mb-[16px] px-3 py-2 rounded-sm border border-[var(--border-error)] bg-[var(--bg-error)] text-[12px] text-[var(--text-error)]"
+          >
+            {facebookError}
+          </div>
+        )}
+
         {user ? (
           <div className="mb-[24px] p-4 border border-[var(--border-primary)] bg-[var(--bg-page-subtle)]">
             <p className="m-0 mb-2 text-[13px] text-[var(--text-page)]">
@@ -59,7 +110,7 @@ export default function LoginPage() {
         ) : (
           <form className="mb-[24px]" onSubmit={handleSubmit} noValidate>
             {error && (
-              <div className="mb-[16px] px-3 py-2 rounded-sm border border-[rgba(198,40,40,0.35)] bg-[rgba(198,40,40,0.1)] text-[12px] text-[#c62828]">
+              <div className="mb-[16px] px-3 py-2 rounded-sm border border-[var(--border-error)] bg-[var(--bg-error)] text-[12px] text-[var(--text-error)]">
                 {error}
               </div>
             )}
@@ -109,10 +160,13 @@ export default function LoginPage() {
           — OR —
         </div>
 
-        <button type="button" className="font-bold h-[38px] w-[210px] flex items-center justify-center gap-[10px] mb-[16px] cursor-pointer border-none rounded-sm bg-[#39579b] text-[var(--text-header)] hover:bg-[#2d4373]">
-          <span className="w-[18px] h-[18px] flex items-center justify-center font-bold text-[14px] bg-[var(--bg-page)] text-[#39579b]">f</span>
+        <a
+          href="/api/auth/facebook"
+          className="font-bold h-[38px] w-[210px] flex items-center justify-center gap-[10px] mb-[16px] no-underline rounded-sm bg-[#39579b] text-white hover:bg-[#2d4373]"
+        >
+          <span className="w-[18px] h-[18px] flex items-center justify-center font-bold text-[14px] bg-white text-[#39579b]">f</span>
           Log in with Facebook
-        </button>
+        </a>
 
         <p className="text-[12px] m-0 text-[var(--text-page)]">
           We will never post anything without permission.

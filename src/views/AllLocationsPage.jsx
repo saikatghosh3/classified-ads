@@ -23,7 +23,7 @@ function LocationCategory({ category, locations, first = false }) {
   const columns = splitIntoColumns(locations, cols);
   return (
     <div className="flex-1">
-      <h2 className={`text-[20px] font-normal mx-0 mb-[10px] max-[900px]:text-[17px] ${first ? "mt-0" : "mt-5"}`}>{category}</h2>
+      <h2 className={`text-[var(--color-heading)] text-[20px] font-normal mx-0 mb-[10px] max-[900px]:text-[17px] ${first ? "mt-0" : "mt-5"}`}>{category}</h2>
       <div className="flex gap-[30px] max-[900px]:flex-col max-[900px]:gap-[10px]">
         {columns.map((col, i) => (
           <ul key={i} className="list-none p-0 m-0 flex-1">

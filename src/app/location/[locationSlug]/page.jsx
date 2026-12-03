@@ -1,3 +1,5 @@
+export const dynamic = "force-dynamic";
+
 import LocationListingsPage from "@/views/LocationListingsPage.jsx";
 import {
   getListingsByLocation,

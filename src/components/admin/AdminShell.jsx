@@ -9,6 +9,7 @@ import {
   FiPlusSquare,
   FiFolder,
   FiMapPin,
+  FiUsers,
   FiClock,
   FiLogOut,
   FiMenu,
@@ -37,6 +38,17 @@ const sections = [
     ]
   },
   {
+    title: "Customers",
+    items: [
+      {
+        href: "/admin/users",
+        label: "Registered customers",
+        icon: FiUsers,
+        pendingUsers: true
+      }
+    ]
+  },
+  {
     title: "Content",
     items: [
       { href: "/admin/categories", label: "Categories", icon: FiFolder },
@@ -45,7 +57,12 @@ const sections = [
   }
 ];
 
-export default function AdminShell({ username, pendingCount = 0, children }) {
+export default function AdminShell({
+  username,
+  pendingCount = 0,
+  pendingUserCount = 0,
+  children
+}) {
   const pathname = usePathname();
   const searchParams = useSearchParams();
   const [open, setOpen] = useState(false);
@@ -170,6 +187,11 @@ export default function AdminShell({ username, pendingCount = 0, children }) {
                       {item.pending && pendingCount > 0 && (
                         <span className="min-w-[20px] h-[20px] px-1.5 rounded-full bg-[var(--color-orange)] text-white text-[11px] font-bold inline-flex items-center justify-center">
                           {pendingCount}
+                        </span>
+                      )}
+                      {item.pendingUsers && pendingUserCount > 0 && (
+                        <span className="min-w-[20px] h-[20px] px-1.5 rounded-full bg-[var(--color-orange)] text-white text-[11px] font-bold inline-flex items-center justify-center">
+                          {pendingUserCount}
                         </span>
                       )}
                     </Link>

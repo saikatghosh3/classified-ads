@@ -23,7 +23,7 @@ export const registerUser = createAsyncThunk(
     if (!result?.ok) {
       return rejectWithValue(result?.error || "Unable to create your account.");
     }
-    return result.user;
+    return result;
   }
 );
 
@@ -77,7 +77,11 @@ const authSlice = createSlice({
       .addCase(loginUser.fulfilled, handleFulfilledAuth)
       .addCase(loginUser.rejected, handleRejectedAuth)
       .addCase(registerUser.pending, handlePending)
-      .addCase(registerUser.fulfilled, handleFulfilledAuth)
+      .addCase(registerUser.fulfilled, (state) => {
+        state.user = null;
+        state.status = "registered";
+        state.error = null;
+      })
       .addCase(registerUser.rejected, handleRejectedAuth)
       .addCase(logoutUser.fulfilled, (state) => {
         state.user = null;

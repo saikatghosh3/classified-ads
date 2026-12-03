@@ -3,7 +3,7 @@
 import { redirect } from "next/navigation";
 import { revalidatePath } from "next/cache";
 import { prisma } from "@/lib/prisma";
-import { requireAdmin } from "@/lib/auth";
+import { hashPassword, requireAdmin } from "@/lib/auth";
 
 function slugify(value) {
   return String(value || "")
@@ -46,8 +46,20 @@ function withFlag(path, flag) {
   return `${path}${separator}ok=${flag}`;
 }
 
+function withError(path, code) {
+  const separator = path.includes("?") ? "&" : "?";
+  return `${path}${separator}error=${encodeURIComponent(code)}`;
+}
+
 function refreshPublic() {
   revalidatePath("/", "layout");
+  revalidatePath("/");
+  revalidatePath("/search");
+  revalidatePath("/locations");
+  revalidatePath("/category/[categorySlug]", "page");
+  revalidatePath("/category/[categorySlug]/[subCategorySlug]", "page");
+  revalidatePath("/location/[locationSlug]", "page");
+  revalidatePath("/ad/[adId]", "page");
 }
 
 async function knownLocationSlugs(slugs) {
@@ -398,4 +410,148 @@ export async function deleteCityStateAction(formData) {
   }
   refreshPublic();
   redirect(withFlag("/admin/locations", "city-deleted"));
+}
+
+// ---------------------------------------------------------------------------
+// Registered customers
+// ---------------------------------------------------------------------------
+const USER_STATUSES = ["PENDING", "APPROVED", "REJECTED", "BLOCKED"];
+const USER_STATUS_FLAGS = {
+  PENDING: "pending",
+  APPROVED: "approved",
+  REJECTED: "rejected",
+  BLOCKED: "blocked"
+};
+const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+async function applyUserStatus(formData, forcedStatus) {
+  await requireAdmin();
+  const id = num(formData, "id", 0);
+  const status = forcedStatus || str(formData, "status");
+  const fallback = "/admin/users";
+
+  if (!id || !USER_STATUSES.includes(status)) {
+    redirect(withError(returnPath(formData, fallback), "invalid-status"));
+  }
+
+  const updated = await prisma.user
+    .update({ where: { id }, data: { status } })
+    .catch(() => null);
+
+  if (!updated) {
+    redirect(withError(returnPath(formData, fallback), "missing"));
+  }
+
+  revalidatePath("/admin");
+  revalidatePath("/admin/users");
+  revalidatePath(`/admin/users/${id}`);
+  redirect(
+    withFlag(returnPath(formData, fallback), USER_STATUS_FLAGS[status] || "updated")
+  );
+}
+
+export async function updateUserAction(formData) {
+  await requireAdmin();
+  const id = num(formData, "id", 0);
+  const fallback = id ? `/admin/users/${id}` : "/admin/users";
+  const returnTo = returnPath(formData, fallback);
+
+  if (!id) redirect(withError(returnTo, "missing"));
+
+  const name = str(formData, "name");
+  const email = str(formData, "email").toLowerCase();
+  const password = String(formData.get("password") || "");
+
+  if (name.length < 2 || name.length > 120) {
+    redirect(withError(returnTo, "invalid-name"));
+  }
+  if (email.length > 190 || !EMAIL_RE.test(email)) {
+    redirect(withError(returnTo, "invalid-email"));
+  }
+  if (
+    password &&
+    (password.length < 8 || Buffer.byteLength(password, "utf8") > 72)
+  ) {
+    redirect(withError(returnTo, "invalid-password"));
+  }
+
+  const existing = await prisma.user.findUnique({
+    where: { id },
+    select: { id: true }
+  });
+  if (!existing) redirect(withError(returnTo, "missing"));
+
+  const emailOwner = await prisma.user.findUnique({
+    where: { email },
+    select: { id: true }
+  });
+  if (emailOwner && emailOwner.id !== id) {
+    redirect(withError(returnTo, "email-taken"));
+  }
+
+  const data = { name, email };
+  if (password) data.passwordHash = await hashPassword(password);
+
+  let failure = "";
+  try {
+    await prisma.user.update({ where: { id }, data });
+  } catch (error) {
+    failure = error?.code === "P2002" ? "email-taken" : "update-failed";
+  }
+
+  if (failure) redirect(withError(returnTo, failure));
+
+  revalidatePath("/admin");
+  revalidatePath("/admin/users");
+  revalidatePath(`/admin/users/${id}`);
+  redirect(withFlag(returnTo, "updated"));
+}
+
+export async function deleteUserAction(formData) {
+  await requireAdmin();
+  const id = num(formData, "id", 0);
+  const fallback = "/admin/users";
+  const returnTo = returnPath(formData, fallback);
+
+  if (!id) redirect(withError(returnTo, "missing"));
+
+  const existing = await prisma.user.findUnique({
+    where: { id },
+    select: { id: true }
+  });
+  if (!existing) redirect(withError(returnTo, "missing"));
+
+  let failure = false;
+  try {
+    await prisma.user.delete({ where: { id } });
+  } catch {
+    failure = true;
+  }
+
+  if (failure) redirect(withError(returnTo, "delete-failed"));
+
+  revalidatePath("/admin");
+  revalidatePath("/admin/users");
+  revalidatePath(`/admin/users/${id}`);
+  redirect(withFlag(returnTo, "deleted"));
+}
+
+export async function approveUserAction(formData) {
+  return applyUserStatus(formData, "APPROVED");
+}
+
+export async function rejectUserAction(formData) {
+  return applyUserStatus(formData, "REJECTED");
+}
+
+export async function pendingUserAction(formData) {
+  return applyUserStatus(formData, "PENDING");
+}
+
+export async function blockUserAction(formData) {
+  return applyUserStatus(formData, "BLOCKED");
+}
+
+export async function updateUserStatusAction(formData) {
+  return applyUserStatus(formData);
 }

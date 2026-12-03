@@ -79,7 +79,7 @@ export default async function EditCategoryPage({ params, searchParams }) {
       </div>
 
       {message && (
-        <div className="mb-4 px-4 py-2 rounded bg-green-100 text-green-800 border border-green-300 text-[13px]">
+        <div className="mb-4 px-4 py-2.5 rounded-lg border border-[rgba(26,127,55,0.35)] bg-[rgba(26,127,55,0.1)] text-[13px] text-[#1a7f37] dark:text-[#5ddc8b]">
           {message}
         </div>
       )}

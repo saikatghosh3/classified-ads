@@ -1,3 +1,5 @@
+export const dynamic = "force-dynamic";
+
 import ChooseCityPage from "@/views/ChooseCityPage.jsx";
 import { getLocationsData } from "@/services/classifiedsApi.js";
 

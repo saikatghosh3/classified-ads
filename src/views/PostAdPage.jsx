@@ -77,7 +77,7 @@ export default function PostAdPage({ city, state, categories = [] }) {
       </div>
 
       {error && (
-        <div className="mb-4 px-4 py-2.5 rounded-sm text-[13px]" style={{ border: "1px solid rgba(198,40,40,0.35)", backgroundColor: "rgba(198,40,40,0.1)", color: "#c62828" }}>
+        <div className="mb-4 px-4 py-2.5 rounded-sm text-[13px]" style={{ border: "1px solid var(--border-error)", backgroundColor: "var(--bg-error)", color: "var(--text-error)" }}>
           {error}
         </div>
       )}

@@ -1,3 +1,5 @@
+export const dynamic = "force-dynamic";
+
 import AdDetailsPage from "@/views/AdDetailsPage.jsx";
 import { getAdById } from "@/services/classifiedsApi.js";
 

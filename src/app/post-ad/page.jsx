@@ -1,3 +1,5 @@
+export const dynamic = "force-dynamic";
+
 import PostAdPage from "@/views/PostAdPage.jsx";
 import { getCategories } from "@/services/classifiedsApi.js";
 

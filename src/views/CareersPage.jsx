@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Footer from "../components/Footer.jsx";
 
-const h2Base = "text-[var(--bg-header)] text-[18px] font-normal mb-[10px] max-[500px]:text-[16px]";
+const h2Base = "text-[var(--color-heading)] text-[18px] font-normal mb-[10px] max-[500px]:text-[16px]";
 const body = "mt-0 mb-[14px] leading-[1.35]";
 
 export default function CareersPage() {

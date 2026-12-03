@@ -1,3 +1,5 @@
+export const dynamic = "force-dynamic";
+
 import RegisterPage from "@/views/RegisterPage.jsx";
 
 export const metadata = {

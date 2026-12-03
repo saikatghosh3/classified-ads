@@ -1,3 +1,5 @@
+export const dynamic = "force-dynamic";
+
 import HelpPage from "@/views/HelpPage.jsx";
 
 export const metadata = {

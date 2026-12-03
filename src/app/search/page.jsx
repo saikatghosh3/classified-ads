@@ -1,3 +1,5 @@
+export const dynamic = "force-dynamic";
+
 import SearchResultsPage from "@/views/SearchResultsPage.jsx";
 import { searchListings } from "@/services/classifiedsApi.js";
 

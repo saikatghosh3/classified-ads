@@ -61,7 +61,7 @@ export default function ChooseCityPage({ locationsData = {} }) {
               <select
                 value={selectedState}
                 onChange={(event) => setSelectedState(event.target.value)}
-                className="w-full h-[46px] px-4 rounded-xl text-[15px] outline-none transition-colors appearance-none cursor-pointer border border-[var(--border-light)] bg-[var(--bg-page-subtle)] text-[var(--text-page-dim)] focus:border-[var(--color-orange)] focus:shadow-[0_0_0_1px_var(--color-orange)] focus:bg-[var(--bg-input)]"
+                className="w-full h-[46px] px-4 rounded-xl text-[15px] outline-none transition-colors appearance-none cursor-pointer border border-[var(--border-light)] bg-[var(--bg-page-subtle)] text-[var(--text-input)] focus:border-[var(--color-orange)] focus:shadow-[0_0_0_1px_var(--color-orange)] focus:bg-[var(--bg-input)]"
               >
                 {states.map((state) => (
                   <option key={state} value={state}>
@@ -81,7 +81,7 @@ export default function ChooseCityPage({ locationsData = {} }) {
               <select
                 value={selectedCity}
                 onChange={(event) => setSelectedCity(event.target.value)}
-                className="w-full h-[46px] px-4 rounded-xl text-[15px] outline-none transition-colors appearance-none cursor-pointer border border-[var(--border-medium)] bg-[var(--bg-input)] text-[var(--text-page-dim)] focus:border-[var(--color-orange)] focus:shadow-[0_0_0_1px_var(--color-orange)]"
+                className="w-full h-[46px] px-4 rounded-xl text-[15px] outline-none transition-colors appearance-none cursor-pointer border border-[var(--border-medium)] bg-[var(--bg-input)] text-[var(--text-input)] focus:border-[var(--color-orange)] focus:shadow-[0_0_0_1px_var(--color-orange)]"
               >
                 {cityOptions.map((city) => (
                   <option key={city} value={city}>

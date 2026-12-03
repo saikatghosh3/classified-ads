@@ -1,3 +1,5 @@
+export const dynamic = "force-dynamic";
+
 import PrivacyPage from "@/views/PrivacyPage.jsx";
 
 export const metadata = {

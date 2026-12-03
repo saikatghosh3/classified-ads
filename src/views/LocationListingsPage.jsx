@@ -8,7 +8,7 @@ export default function LocationListingsPage({ locationName, listings, currentPa
     <main className="w-[1025px] mx-auto max-[900px]:w-[calc(100%_-_20px)] max-[900px]:max-w-[760px] max-[900px]:overflow-x-hidden">
       <div className="grid grid-cols-[765px_235px] gap-[28px] max-[900px]:grid-cols-1">
         <section className="pt-[3px]">
-          <h1>{locationName}</h1>
+          <h1 className="text-[var(--color-heading)]">{locationName}</h1>
           <ListingRows listings={listings} withImages />
           <Pagination currentPage={currentPage} totalPages={totalPages} totalListings={totalListings} />
         </section>

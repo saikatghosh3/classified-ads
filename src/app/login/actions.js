@@ -24,8 +24,22 @@ function publicUser(user) {
   return {
     id: user.id,
     name: user.name,
-    email: user.email
+    email: user.email,
+    status: user.status
   };
+}
+
+function statusMessage(status) {
+  switch (status) {
+    case "PENDING":
+      return "Your account is awaiting admin approval. Please try again once it has been approved.";
+    case "REJECTED":
+      return "Your account registration was rejected. Please contact support if you believe this is a mistake.";
+    case "BLOCKED":
+      return "Your account has been blocked. Please contact support if you believe this is a mistake.";
+    default:
+      return "Your account is not active. Please contact support.";
+  }
 }
 
 export async function registerUserAction(input) {
@@ -69,13 +83,18 @@ export async function registerUserAction(input) {
   try {
     const passwordHash = await hashPassword(password);
     const user = await prisma.user.create({
-      data: { name, email, passwordHash }
+      data: { name, email, passwordHash, status: "PENDING" }
     });
 
     await resetRateLimit(rateKey);
-    await setUserSession(user);
 
-    return { ok: true, user: publicUser(user) };
+    return {
+      ok: true,
+      pending: true,
+      user: publicUser(user),
+      message:
+        "Your account has been created. An administrator will review and approve it before you can sign in."
+    };
   } catch (error) {
     if (error?.code === "P2002") {
       return { ok: false, error: "An account with this email already exists." };
@@ -111,15 +130,31 @@ export async function loginUserAction(input) {
     return { ok: false, error: "Invalid email or password." };
   }
 
+  if (!user.passwordHash) {
+    return {
+      ok: false,
+      error:
+        "This account uses Facebook sign-in. Please use the \"Log in with Facebook\" button."
+    };
+  }
+
   const valid = await verifyPassword(password, user.passwordHash);
   if (!valid) {
     return { ok: false, error: "Invalid email or password." };
   }
 
-  await resetRateLimit(rateKey);
-  await setUserSession(user);
+  if (user.status !== "APPROVED") {
+    return { ok: false, error: statusMessage(user.status) };
+  }
 
-  return { ok: true, user: publicUser(user) };
+  await resetRateLimit(rateKey);
+  const updated = await prisma.user.update({
+    where: { id: user.id },
+    data: { lastLoginAt: new Date() }
+  });
+  await setUserSession(updated);
+
+  return { ok: true, user: publicUser(updated) };
 }
 
 export async function logoutUserAction() {

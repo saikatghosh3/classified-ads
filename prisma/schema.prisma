@@ -13,14 +13,20 @@ datasource db {
 // ---------------------------------------------------------------------------
 // Registered site users
 // ---------------------------------------------------------------------------
+// status: PENDING (awaiting admin approval), APPROVED (can sign in),
+//         REJECTED (registration declined), BLOCKED (access revoked).
 model User {
-  id           Int      @id @default(autoincrement())
-  name         String   @db.VarChar(120)
-  email        String   @unique @db.VarChar(190)
-  passwordHash String   @db.VarChar(255)
-  createdAt    DateTime @default(now())
-  updatedAt    DateTime @updatedAt
+  id           Int       @id @default(autoincrement())
+  name         String    @db.VarChar(120)
+  email        String    @unique @db.VarChar(190)
+  passwordHash String?   @db.VarChar(255)
+  facebookId   String?   @unique @db.VarChar(64)
+  status       String    @default("APPROVED") @db.VarChar(20)
+  lastLoginAt  DateTime?
+  createdAt    DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
 
+  @@index([status])
   @@map("user")
 }
 

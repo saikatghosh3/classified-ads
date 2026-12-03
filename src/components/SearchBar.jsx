@@ -131,7 +131,7 @@ export default function SearchBar({ categories = [], locationsData = {} }) {
 
   const desktopFilterInput = "h-[30px] w-full p-[7px_10px] border-2 border-[var(--color-orange)] rounded-[3px] text-[13px] outline-none bg-[var(--bg-input)] text-[var(--text-input)]";
   const mobileFilterInput = "w-full p-[7px_10px] border-2 border-[var(--color-orange)] rounded-[3px] text-[13px] outline-none bg-[var(--bg-input)] text-[var(--text-input)]";
-  const locationItem = "p-[6px_14px] text-[13px] text-[var(--text-page-muted)] cursor-pointer hover:bg-[var(--bg-dropdown-hover)] hover:text-[var(--text-header)]";
+  const locationItem = "p-[6px_14px] text-[13px] text-[var(--text-dropdown)] cursor-pointer hover:bg-[var(--bg-dropdown-hover)] hover:text-[var(--text-header)]";
   const moreButton = "w-full text-center p-[6px_0] border-none bg-[var(--bg-location-more)] text-[var(--text-header)] cursor-pointer text-[13px] font-medium hover:bg-[var(--bg-dropdown-hover)] hover:text-[var(--text-header)]";
   const mobileSelect = `${fieldBase} w-full box-border rounded-none text-[14px] [border-top-width:0] hover:bg-[var(--bg-mobile-filter-hover)] hover:text-[var(--text-header)]`;
   const mobileDropdown = "absolute top-full left-0 right-0 w-[200px] min-w-full max-h-[300px] overflow-y-auto z-[1001] bg-[var(--bg-dropdown)] border border-[var(--border-dropdown)] flex flex-col p-[5px_0] box-border";
@@ -185,7 +185,7 @@ export default function SearchBar({ categories = [], locationsData = {} }) {
           value={query}
           onChange={(e) => setQuery(e.target.value)}
           onFocus={() => { if (window.innerWidth <= 900) setShowMobileFilters(true); }}
-          className="flex-1 h-[30px] border-[var(--border-input)] [border-width:1px_0] p-[3px_13px] text-[var(--text-page-dim)] text-[17px] max-[900px]:[border-left-width:1px] min-[901px]:focus:[outline:2px_solid_var(--color-orange)] min-[901px]:focus:[outline-offset:-1px] min-[901px]:focus:z-[2] min-[901px]:focus:relative"
+          className="flex-1 h-[30px] border-[var(--border-input)] [border-width:1px_0] p-[3px_13px] bg-[var(--bg-input)] text-[var(--text-input)] text-[17px] max-[900px]:[border-left-width:1px] min-[901px]:focus:[outline:2px_solid_var(--color-orange)] min-[901px]:focus:[outline-offset:-1px] min-[901px]:focus:z-[2] min-[901px]:focus:relative"
         />
 
         <div className="relative hidden min-[901px]:block" ref={dropdownRef}>

@@ -1,4 +1,5 @@
 import { cookies } from "next/headers";
+import { prisma } from "@/lib/prisma";
 import { AUTH_COOKIES, AUTH_ROLES, AUTH_TTL_SECONDS } from "./constants";
 import { signAdminToken, signUserToken, verifyAuthToken } from "./jwt";
 
@@ -22,6 +23,15 @@ export async function setUserSession(user) {
   store.set(AUTH_COOKIES.USER, await signUserToken(user), cookieOptions());
 }
 
+export async function setUserSessionCookie(response, user) {
+  response.cookies.set(
+    AUTH_COOKIES.USER,
+    await signUserToken(user),
+    cookieOptions()
+  );
+  return response;
+}
+
 export async function getUserSession() {
   const store = await cookies();
   const payload = await verifyAuthToken(
@@ -31,10 +41,20 @@ export async function getUserSession() {
 
   if (!payload) return null;
 
+  const id = toSessionUserId(payload.sub);
+  if (typeof id !== "number") return null;
+
+  const user = await prisma.user.findUnique({
+    where: { id },
+    select: { id: true, name: true, email: true, status: true }
+  });
+
+  if (!user || user.status !== "APPROVED") return null;
+
   return {
-    id: toSessionUserId(payload.sub),
-    name: payload.name || "",
-    email: payload.email || ""
+    id: user.id,
+    name: user.name || "",
+    email: user.email || ""
   };
 }
 

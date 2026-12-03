@@ -2,7 +2,6 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { useRouter } from "next/navigation";
 import { useDispatch, useSelector } from "react-redux";
 import { clearAuthError, registerUser } from "../store/authSlice.js";
 
@@ -11,9 +10,9 @@ const inputClass =
 
 export default function RegisterPage() {
   const dispatch = useDispatch();
-  const router = useRouter();
   const { status, error } = useSelector((state) => state.auth);
   const loading = status === "loading";
+  const [success, setSuccess] = useState(null);
 
   const [form, setForm] = useState({
     name: "",
@@ -31,9 +30,11 @@ export default function RegisterPage() {
     dispatch(clearAuthError());
 
     try {
-      await dispatch(registerUser(form)).unwrap();
-      router.push("/");
-      router.refresh();
+      const result = await dispatch(registerUser(form)).unwrap();
+      setSuccess(
+        result?.message ||
+          "Your account has been created. An administrator will review and approve it before you can sign in."
+      );
     } catch {
       // Error message is surfaced through the Redux store.
     }
@@ -57,9 +58,25 @@ export default function RegisterPage() {
       <section>
         <h1 className="text-[20px] font-normal m-0 mb-[13px] text-[var(--color-heading-dark)] dark:text-white">Create your account</h1>
 
+        {success ? (
+          <div className="mb-[24px]">
+            <div className="mb-[16px] px-3 py-2 rounded-sm border border-[var(--border-success)] bg-[var(--bg-success)] text-[12px] text-[var(--text-success)]">
+              {success}
+            </div>
+            <p className="text-[12px] m-0 mb-[16px] text-[var(--text-page)]">
+              You will be able to sign in once an administrator approves your account.
+            </p>
+            <Link
+              href="/login"
+              className="inline-flex items-center justify-center text-[14px] h-[34px] px-[24px] no-underline rounded-sm bg-[var(--color-orange)] text-[var(--text-header)] hover:bg-[var(--color-orange-hover)]"
+            >
+              Go to sign in
+            </Link>
+          </div>
+        ) : (
         <form className="mb-[24px]" onSubmit={handleSubmit} noValidate>
           {error && (
-            <div className="mb-[16px] px-3 py-2 rounded-sm border border-[rgba(198,40,40,0.35)] bg-[rgba(198,40,40,0.1)] text-[12px] text-[#c62828]">
+            <div className="mb-[16px] px-3 py-2 rounded-sm border border-[var(--border-error)] bg-[var(--bg-error)] text-[12px] text-[var(--text-error)]">
               {error}
             </div>
           )}
@@ -127,6 +144,7 @@ export default function RegisterPage() {
             {loading ? "Creating account..." : "Create account"}
           </button>
         </form>
+        )}
 
         <p className="text-[12px] m-0 text-[var(--text-page)]">
           By creating an account you agree to our{" "}

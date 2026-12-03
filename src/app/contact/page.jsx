@@ -1,3 +1,5 @@
+export const dynamic = "force-dynamic";
+
 import ContactPage from "@/views/ContactPage.jsx";
 
 export const metadata = {

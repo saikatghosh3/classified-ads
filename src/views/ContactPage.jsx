@@ -22,7 +22,7 @@ export default function ContactPage() {
           <select
             id="subject"
             name="subject"
-            className="w-full max-w-[200px] px-2 py-1 text-sm border border-[var(--border-medium)]"
+            className="w-full max-w-[200px] px-2 py-1 text-sm border border-[var(--border-medium)] bg-[var(--bg-input)] text-[var(--text-input)]"
           >
             <option value="">-- Select --</option>
             <option value="password-help">Password Help</option>
@@ -51,7 +51,7 @@ export default function ContactPage() {
             id="message"
             name="message"
             rows="6"
-            className="w-full max-w-[400px] px-2 py-1 text-sm border border-[var(--border-medium)]"
+            className="w-full max-w-[400px] px-2 py-1 text-sm border border-[var(--border-medium)] bg-[var(--bg-input)] text-[var(--text-input)]"
           />
         </div>
 

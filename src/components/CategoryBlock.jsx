@@ -51,7 +51,7 @@ export default function CategoryBlock({ category, compact = false }) {
       </div>
       <div className={linksClasses}>
         {subcategories.filter((item) => item.name !== "All Vehicles").map((item) => (
-          <Link key={item.slug} href={`/category/${category.slug}/${item.slug}`} className={`text-[navy] no-underline hover:underline ${compact ? "inline-block mr-[20px]" : ""}`}>{item.name}</Link>
+          <Link key={item.slug} href={`/category/${category.slug}/${item.slug}`} className={`text-[var(--color-category-link)] no-underline hover:underline ${compact ? "inline-block mr-[20px]" : ""}`}>{item.name}</Link>
         ))}
       </div>
     </section>

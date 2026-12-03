@@ -28,8 +28,13 @@ export default async function RootLayout({ children }) {
     getUserSession()
   ]);
 
+  const themeScript = `(function(){try{var t=localStorage.getItem("ca-theme");if(t!=="light"&&t!=="dark"){t=window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";}document.documentElement.setAttribute("data-theme",t);document.documentElement.style.colorScheme=t;}catch(e){}})();`;
+
   return (
     <html lang="en" suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+      </head>
       <body suppressHydrationWarning>
         <StoreProvider initialUser={user}>
           <ThemeProvider>
