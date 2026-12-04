@@ -107,26 +107,26 @@ export default function SearchBar({ categories = [], locationsData = {} }) {
 
   useEffect(() => {
     const handleClickOutside = (event) => {
-      if (dropdownRef.current && !dropdownRef.current.contains(event.target) &&
-          mobileLocRef.current && !mobileLocRef.current.contains(event.target)) {
-        setShowLocationDropdown(false);
-      }
-      if (catRef.current && !catRef.current.contains(event.target) &&
-          mobileCatRef.current && !mobileCatRef.current.contains(event.target)) {
-        setShowCatDropdown(false);
-      }
-      if (subcatRef.current && !subcatRef.current.contains(event.target)) {
-        setShowSubcatDropdown(false);
-      }
-      if (mobileCatRef.current && !mobileCatRef.current.contains(event.target) &&
-          mobileLocRef.current && !mobileLocRef.current.contains(event.target) &&
-          searchInputRef.current && !searchInputRef.current.contains(event.target)) {
+      const t = event.target;
+      const inDesktopLoc = dropdownRef.current?.contains(t);
+      const inMobileLoc = mobileLocRef.current?.contains(t);
+      const inDesktopCat = catRef.current?.contains(t);
+      const inMobileCat = mobileCatRef.current?.contains(t);
+      const inSubcat = subcatRef.current?.contains(t);
+
+      if (!inDesktopLoc && !inMobileLoc) setShowLocationDropdown(false);
+      if (!inDesktopCat && !inMobileCat) setShowCatDropdown(false);
+      if (!inSubcat) setShowSubcatDropdown(false);
+      if (!inDesktopLoc && !inMobileLoc && !inDesktopCat && !inMobileCat && !inSubcat) {
         setShowMobileFilters(false);
       }
     };
-
     document.addEventListener("mousedown", handleClickOutside);
-    return () => document.removeEventListener("mousedown", handleClickOutside);
+    document.addEventListener("touchstart", handleClickOutside);
+    return () => {
+      document.removeEventListener("mousedown", handleClickOutside);
+      document.removeEventListener("touchstart", handleClickOutside);
+    };
   }, []);
 
   const desktopFilterInput = "h-[30px] w-full p-[7px_10px] border-2 border-[var(--color-orange)] rounded-[3px] text-[13px] outline-none bg-[var(--bg-input)] text-[var(--text-input)]";

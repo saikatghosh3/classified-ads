@@ -3,10 +3,12 @@ import { NextResponse } from "next/server";
 import {
   FACEBOOK_STATE_COOKIE,
   buildFacebookAuthUrl,
-  getFacebookConfig
+  getFacebookConfig,
+  getRequestOrigin
 } from "@/lib/auth/facebook";
 
 export const dynamic = "force-dynamic";
+export const runtime = "nodejs";
 
 function loginError(request, code) {
   return NextResponse.redirect(
@@ -15,8 +17,7 @@ function loginError(request, code) {
 }
 
 export async function GET(request) {
-  const origin = new URL(request.url).origin;
-  const config = getFacebookConfig(origin);
+  const config = getFacebookConfig(getRequestOrigin(request));
 
   if (!config) {
     return loginError(request, "not_configured");

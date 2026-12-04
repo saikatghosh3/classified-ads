@@ -19,6 +19,26 @@ function normalizeGraphVersion(value) {
   return /^v\d+\.\d+$/.test(version) ? version : DEFAULT_GRAPH_VERSION;
 }
 
+export function getRequestOrigin(request) {
+  const configured = String(
+    process.env.APP_URL || process.env.NEXT_PUBLIC_APP_URL || ""
+  )
+    .trim()
+    .replace(/\/$/, "");
+  if (configured) return configured;
+
+  const fallback = new URL(request.url);
+  const proto =
+    request.headers.get("x-forwarded-proto")?.split(",")[0]?.trim() ||
+    fallback.protocol.replace(":", "");
+  const host =
+    request.headers.get("x-forwarded-host")?.split(",")[0]?.trim() ||
+    request.headers.get("host") ||
+    fallback.host;
+
+  return `${proto}://${host}`;
+}
+
 export function getFacebookConfig(origin) {
   const appId = String(process.env.FACEBOOK_APP_ID || "").trim();
   const appSecret = String(process.env.FACEBOOK_APP_SECRET || "").trim();
@@ -26,8 +46,12 @@ export function getFacebookConfig(origin) {
   if (!appId || !appSecret) return null;
 
   const configuredRedirect = String(process.env.FACEBOOK_REDIRECT_URI || "").trim();
+  const baseOrigin = String(origin || "").trim().replace(/\/$/, "");
   const redirectUri =
-    configuredRedirect || new URL("/api/auth/facebook/callback", origin).toString();
+    configuredRedirect ||
+    (baseOrigin ? `${baseOrigin}/api/auth/facebook/callback` : "");
+
+  if (!redirectUri) return null;
 
   return {
     appId,

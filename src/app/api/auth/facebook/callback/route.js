@@ -5,7 +5,8 @@ import {
   FacebookAuthError,
   exchangeFacebookCode,
   fetchFacebookProfile,
-  getFacebookConfig
+  getFacebookConfig,
+  getRequestOrigin
 } from "@/lib/auth/facebook";
 import {
   RATE_LIMIT_POLICIES,
@@ -17,6 +18,7 @@ import {
 } from "@/lib/auth";
 
 export const dynamic = "force-dynamic";
+export const runtime = "nodejs";
 
 const STATUS_ERROR_CODES = {
   PENDING: "pending",
@@ -57,7 +59,7 @@ export async function GET(request) {
       return errorRedirect(request, "missing_code");
     }
 
-    const config = getFacebookConfig(new URL(request.url).origin);
+    const config = getFacebookConfig(getRequestOrigin(request));
     if (!config) {
       return errorRedirect(request, "not_configured");
     }
