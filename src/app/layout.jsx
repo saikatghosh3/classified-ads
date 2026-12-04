@@ -2,6 +2,7 @@ import "./globals.css";
 import { ThemeProvider } from "../context/ThemeContext.jsx";
 import StoreProvider from "../store/StoreProvider.jsx";
 import Header from "../components/Header.jsx";
+import LiveUpdates from "../components/LiveUpdates.jsx";
 import { getCategories, getLocationsData } from "../services/classifiedsApi.js";
 import { getUserSession } from "@/lib/auth";
 
@@ -39,6 +40,7 @@ export default async function RootLayout({ children }) {
         <StoreProvider initialUser={user}>
           <ThemeProvider>
             <Header categories={categories} locationsData={locationsData} />
+            <LiveUpdates />
             {children}
           </ThemeProvider>
         </StoreProvider>

@@ -1,9 +1,10 @@
-"use server";
+﻿"use server";
 
 import { redirect } from "next/navigation";
 import { revalidatePath } from "next/cache";
 import { prisma } from "@/lib/prisma";
 import { hashPassword, requireAdmin } from "@/lib/auth";
+import { publishLiveUpdate } from "@/lib/live";
 
 function slugify(value) {
   return String(value || "")
@@ -51,7 +52,7 @@ function withError(path, code) {
   return `${path}${separator}error=${encodeURIComponent(code)}`;
 }
 
-function refreshPublic() {
+function refreshPublic(reason = "admin:change") {
   revalidatePath("/", "layout");
   revalidatePath("/");
   revalidatePath("/search");
@@ -60,6 +61,7 @@ function refreshPublic() {
   revalidatePath("/category/[categorySlug]/[subCategorySlug]", "page");
   revalidatePath("/location/[locationSlug]", "page");
   revalidatePath("/ad/[adId]", "page");
+  publishLiveUpdate(reason);
 }
 
 async function knownLocationSlugs(slugs) {
@@ -128,7 +130,7 @@ export async function createListingAction(formData) {
 
   await syncLocationLinks(id, formData.getAll("locations").map(String));
 
-  refreshPublic();
+  refreshPublic("admin:change");
   redirect(withFlag("/admin/listings", "created"));
 }
 
@@ -163,7 +165,7 @@ export async function updateListingAction(formData) {
   await prisma.listing.update({ where: { id }, data });
   await syncLocationLinks(id, formData.getAll("locations").map(String));
 
-  refreshPublic();
+  refreshPublic("admin:change");
   redirect(withFlag("/admin/listings", "updated"));
 }
 
@@ -173,7 +175,7 @@ export async function deleteListingAction(formData) {
   if (id) {
     await prisma.listing.delete({ where: { id } }).catch(() => {});
   }
-  refreshPublic();
+  refreshPublic("admin:change");
   redirect(returnPath(formData, "/admin/listings"));
 }
 
@@ -187,7 +189,7 @@ export async function approveListingAction(formData) {
       data: { status: "APPROVED", priority: (max._max.priority ?? 0) + 1 }
     });
   }
-  refreshPublic();
+  refreshPublic("admin:change");
   redirect(returnPath(formData, "/admin/listings"));
 }
 
@@ -197,7 +199,7 @@ export async function rejectListingAction(formData) {
   if (id) {
     await prisma.listing.update({ where: { id }, data: { status: "REJECTED" } });
   }
-  refreshPublic();
+  refreshPublic("admin:change");
   redirect(returnPath(formData, "/admin/listings"));
 }
 
@@ -208,7 +210,7 @@ export async function setListingPriorityAction(formData) {
   if (id) {
     await prisma.listing.update({ where: { id }, data: { priority } });
   }
-  refreshPublic();
+  refreshPublic("admin:change");
   redirect(returnPath(formData, "/admin/listings"));
 }
 
@@ -231,7 +233,7 @@ export async function createCategoryAction(formData) {
     }
   });
 
-  refreshPublic();
+  refreshPublic("admin:change");
   redirect(withFlag("/admin/categories", "created"));
 }
 
@@ -253,7 +255,7 @@ export async function updateCategoryAction(formData) {
     }
   });
 
-  refreshPublic();
+  refreshPublic("admin:change");
   redirect(withFlag("/admin/categories", "updated"));
 }
 
@@ -267,7 +269,7 @@ export async function deleteCategoryAction(formData) {
       await prisma.category.delete({ where: { id } });
     }
   }
-  refreshPublic();
+  refreshPublic("admin:change");
   redirect(withFlag("/admin/categories", "deleted"));
 }
 
@@ -282,7 +284,7 @@ export async function createSubcategoryAction(formData) {
     data: { categoryId, name, slug, orderIndex: num(formData, "orderIndex", 0) }
   });
 
-  refreshPublic();
+  refreshPublic("admin:change");
   redirect(withFlag(`/admin/categories/${categoryId}`, "sub-created"));
 }
 
@@ -298,7 +300,7 @@ export async function updateSubcategoryAction(formData) {
     data: { name, slug, orderIndex: num(formData, "orderIndex", 0) }
   });
 
-  refreshPublic();
+  refreshPublic("admin:change");
   redirect(withFlag(`/admin/categories/${sub.categoryId}`, "sub-updated"));
 }
 
@@ -309,7 +311,7 @@ export async function deleteSubcategoryAction(formData) {
   if (id) {
     await prisma.subcategory.delete({ where: { id } }).catch(() => {});
   }
-  refreshPublic();
+  refreshPublic("admin:change");
   redirect(withFlag(`/admin/categories/${categoryId}`, "sub-deleted"));
 }
 
@@ -340,7 +342,7 @@ export async function createLocationAction(formData) {
     }
   });
 
-  refreshPublic();
+  refreshPublic("admin:change");
   redirect(withFlag("/admin/locations", "created"));
 }
 
@@ -369,7 +371,7 @@ export async function updateLocationAction(formData) {
     }
   });
 
-  refreshPublic();
+  refreshPublic("admin:change");
   redirect(withFlag("/admin/locations", "updated"));
 }
 
@@ -379,7 +381,7 @@ export async function deleteLocationAction(formData) {
   if (id) {
     await prisma.location.delete({ where: { id } }).catch(() => {});
   }
-  refreshPublic();
+  refreshPublic("admin:change");
   redirect(withFlag("/admin/locations", "deleted"));
 }
 
@@ -398,7 +400,7 @@ export async function createCityStateAction(formData) {
     }
   }).catch(() => {});
 
-  refreshPublic();
+  refreshPublic("admin:change");
   redirect(withFlag("/admin/locations", "city-created"));
 }
 
@@ -408,7 +410,7 @@ export async function deleteCityStateAction(formData) {
   if (id) {
     await prisma.cityState.delete({ where: { id } }).catch(() => {});
   }
-  refreshPublic();
+  refreshPublic("admin:change");
   redirect(withFlag("/admin/locations", "city-deleted"));
 }
 
